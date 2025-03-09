@@ -1,4 +1,6 @@
-## Ability List
+[Main Table of Contents](..)
+
+## Ability Lists
 
 * [Unarmed](unarmed.md)
 * [Bladecraft](bladecraft.md)

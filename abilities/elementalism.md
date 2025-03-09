@@ -1,3 +1,5 @@
+[Ability Lists](../abilities)
+
 ### Elementalism
 
 #### Fire Burst

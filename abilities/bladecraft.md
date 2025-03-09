@@ -1,3 +1,5 @@
+[Ability Lists](../abilities)
+
 ### Bladecraft
 
 #### Hack and Slash

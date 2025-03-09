@@ -1,3 +1,5 @@
+[Ability Lists](../abilities)
+
 ### Infusion
 
 #### Infuse Weapon

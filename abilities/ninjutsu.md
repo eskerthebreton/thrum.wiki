@@ -1,3 +1,5 @@
+[Ability Lists](../abilities)
+
 ### Ninjutsu
 
 #### Assassinate
