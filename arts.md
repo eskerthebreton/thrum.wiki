@@ -23,38 +23,16 @@ Elementalism |  REA    |    FOC    |   High   |   Low   |  Moderate   | Moderate
 
 Like Combat Arts, the Utility Arts also have a primary and secondary **Specific Attribute** associated with them. These are listed here.
 
-#### Construction (MIG, END)
+Art            | Primary  | Secondary | Function
+---------------|----------|-----------|-----------
+Construction   |   MIG    |    END    | Creation and repair of static structures such as fortifications  
+Athletics      |   MIG    |    REF    | Feats of physical prowess such as breaking down barriers or leaping long distances  
+Leadership     |   MIG    |    FOC    | Rallying groups to a cause or intimidating them into submission  
+Craft          |   FIN    |    END    | Creation and repair of portable items requiring fine motor control  
+Stealth        |   FIN    |    REF    | Moving without being detected, blending in to a crowd  
+Influence      |   FIN    |    FOC    | Persuading or deceiving individuals by argument and/or performance  
+Research       |   REA    |    END    | Obtaining relevant information and discovering new knowledge    
+Reconnaissance |   REA    |    REF    | Gathering information through observation  
+Problem-Solving|   REA    |    FOC    | Piecing together evidence, solving puzzles  
 
-Creation and repair of static structures such as fortifications
-    
-#### Athletics (MIG, REF)
 
-Feats of physical prowess such as breaking down barriers or leaping long distances
-    
-#### Craft (FIN, END)
-
-Creation and repair of portable items requiring fine motor control
-    
-#### Stealth (FIN, REF)
-
-Moving without being detected, blending in to a crowd
-    
-#### Reconaissance (REA, REF)
-
-Gathering information through observation
-    
-#### Influence (FIN, FOC)
-
-Persuading or deceiving individuals by argument and/or performance
-
-#### Problem-Solving (REA, FOC)
-
-Piecing together evidence, solving puzzles
-   
-#### Leadership (MIG, FOC)
-
-Rallying groups to a cause or intimidating them into submission
-   
-#### Research (REA, END)
-
-Obtaining relevant information and discovering new knowledge    
