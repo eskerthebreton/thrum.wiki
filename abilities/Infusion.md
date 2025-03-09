@@ -1,4 +1,4 @@
-[Ability Lists](../abilities)
+[Ability Lists](Ability-Lists)
 
 #### Infuse Weapon
 
