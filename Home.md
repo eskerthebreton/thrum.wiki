@@ -1,8 +1,8 @@
 # Table of Contents
 
-* [Character Attributes](attributes)
-* [Combat and Utility Arts](arts)
-* [Dice Rolls](dice-rolls)
-* [Rules for Combat](combat)
-* [Character Creation and Progression](character-creation)
-* [Combat Abilities](abilities)
+* [Character Attributes](Character-Attributes)
+* [Combat and Utility Arts](Combat-And-Utility-Arts)
+* [Dice Rolls](Dice-Rolls)
+* [Rules for Combat](Combat)
+* [Character Creation and Progression](Character-Creation)
+* [Combat Abilities](Ability-Lists)

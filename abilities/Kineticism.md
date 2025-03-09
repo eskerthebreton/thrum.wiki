@@ -1,7 +1,5 @@
 [Ability Lists](../abilities)
 
-### Kineticism
-
 #### Three Body Problem
 
 **Type:** Action (Physical Attack)  

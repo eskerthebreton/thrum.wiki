@@ -1,7 +1,5 @@
 [Main Table of Contents](Home)
 
-## Combat
-
 ### The Flow of Combat
 
 #### Rounds and Turns

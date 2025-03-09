@@ -1,7 +1,5 @@
 [Ability Lists](../abilities)
 
-### Unarmed
-
 #### Chokehold
 
 **Type:** Action (Physical Attack)  

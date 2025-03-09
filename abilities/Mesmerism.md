@@ -1,7 +1,5 @@
 [Ability Lists](../abilities)
 
-### Mesmerism
-
 #### Compulsion
 
 **Type:** Action (Mental Attack)  

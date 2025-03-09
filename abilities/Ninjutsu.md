@@ -1,7 +1,5 @@
 [Ability Lists](../abilities)
 
-### Ninjutsu
-
 #### Assassinate
 
 **Type:** Action (Physical Attack)  

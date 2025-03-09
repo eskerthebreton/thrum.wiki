@@ -1,7 +1,5 @@
 [Ability Lists](../abilities)
 
-### Bladecraft
-
 #### Hack and Slash
 
 **Type:** Action (Physical Attack)  

@@ -1,7 +1,5 @@
 [Ability Lists](../abilities)
 
-### Archery
-
 #### Piercing Shot
 
 **Type:** Action (Physical Attack)  

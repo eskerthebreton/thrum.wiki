@@ -1,4 +1,4 @@
-## Character Creation
+[Main Table of Contents](Home)
 
 Players begin with a pool of 1 General Attribute points, 2 Specific Atribute points, 3 Combat Arts points and 3 Utility Arts points. 
 

@@ -1,7 +1,5 @@
 [Ability Lists](../abilities)
 
-### Infusion
-
 #### Infuse Weapon
 
 **Type:** Action  

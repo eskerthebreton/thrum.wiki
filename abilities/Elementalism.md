@@ -1,8 +1,6 @@
 [Ability Lists](../abilities)
 
-### Elementalism
-
-#### Fire Burst
+### Fire Burst
 
 **Type:** Action (Physical Attack)  
 **Range:** 4  
