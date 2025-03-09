@@ -1,6 +1,6 @@
 [Ability Lists](Ability-Lists)
 
-#### Compulsion
+## Compulsion
 
 **Type:** Action (Mental Attack)  
 **Range:** 4  
@@ -8,7 +8,7 @@
 **Success:** Force the target to move up to their speed to any other space within range  
 **Critical:** Deal **Stress**
 
-#### Addle
+## Addle
 
 **Type:** Action (Mental Attack)  
 **Range:** 4  
@@ -16,7 +16,7 @@
 **Success:** The target is **Disoriented**. (Tier > 1: They also gain +1 **Slowed** for each Tier above 1).  
 **Critical:** Deal **Stress**
 
-#### Puppet
+## Puppet
 
 **Type:** Action (Mental Attack)  
 **Range:** 4  
@@ -24,23 +24,23 @@
 **Success:** The target makes a **Basic Attack** against a valid target.  
 **Critical:** If the target is an enemy, deal **Stress**  
 
-#### The Prestige
+## The Prestige
 
 **Type:** Stance  
 **Trigger:** You are targeted by an enemy attack  
 **Effect:** If there is another character adjacent to you, you may swap places with them, causing them to be targeted by the triggering attack instead of you. If the other character is an enemy, roll Mesmerism contested by their Resolve. If they succeed this effect fails but you may contest the triggering attack normally. Alternatively, or if there is no adjacent character, you may move to an adjacent space before the triggering attack resolves. If this puts you out of its range, it automatically fails. Otherwise, contest it normally.
 
-#### Mind Over Matter
+## Mind Over Matter
 
 **Type:** Stance  
 **Effect:** If you would take **Fatigue**, you may choose to take **Stress** instead. If you do, end this stance.  
 
-#### Composed
+## Composed
 
 **Type:** Passive  
 **Effect:** Increase your maximum **Stress Tolerance** by 1+[Tier]
 
-#### Disappearing Act
+## Disappearing Act
 
 **Type:** Passive  
 **Effect:** Whenever you successfully defend against an enemy attack, become **Hidden** until the start of your next turn.

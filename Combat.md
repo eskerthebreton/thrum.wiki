@@ -1,8 +1,8 @@
 [Main Table of Contents](Home)
 
-### The Flow of Combat
+## The Flow of Combat
 
-#### Rounds and Turns
+### Rounds and Turns
 
 Combat is divided into **Rounds**, in which each character (PC and NPC) participating in the combat (that round) takes a **Turn**. When a combatant enters the fight, they make a REF roll (rolling 2d6 and adding their REF modifier). This total determines their **Initiative**. 
 
@@ -10,35 +10,35 @@ Turns within a round take place in descending order of initiative. This order re
 
 At the start of combat a special **Round Zero** occurs, in which characters take no actions, but on their turn can position themselves within the **Deployment Zone** designated by the GM, and enter a **Stance** (see Action Economy).
 
-#### The Structure of a Turn
+### The Structure of a Turn
 
 On a normal turn (i.e., after the setup round), a character can **Move**, **Act**, and take a **Stance**, in that order. Once a character stops moving to take an action, they cannot continue moving afterwards unless their action tells them they can. Following the resolution of their action, they can choose to remain in their current stance or switch to a different one. All characters have access to several **Basic Actions** and **Basic Stances**, in addition to those granted by abilities they choose during character creation and leveling up.
 
-### The Grid, Movement, and Targeting
+## The Grid, Movement, and Targeting
 
 Combat takes place on a grid consisting of squares. 
 
-#### Movement
+### Movement
 
 Movement is measured in **squares**, and orthogonal and diagonal steps count the same (1 square each).
 
-#### Range 
+### Range 
 
 A square counts as **adjacent** to another square if it is one step away (i.e., each square has 8 adjacent squares surrouding it). The distance between two squares is equal to the movement that would be needed to travel from one square to the other when moving unhampered. This produces a simple rule: The disttance between any two squares is always the longer of the two of the horizontal and vertical separation between them: if a square is 7 squares to the "west" and 4 squares to the "north", it is 7 squares away, because the shortest path to it requires 7 steps. A target is valid for an ability with Range X if the distance between them is X or less.
 
-#### Areas of Effect
+### Areas of Effect
 
 When something targets an area, its area of effect is either listed as **Area X** or as an **Aura X** (where X is an integer). An **Area X** consists of a square on the grid which is X unit squares on a side. So, an Area 2 is a 2x2 square, Area 3 is a 3x3, and so on. The area must have at least one of its spaces within the range of the ability that places it.
 
 An **Aura X** area consists of all squares at a distance X or less from the ability user and remains centered on the target even if they move. So, an Aura 1 effect impacts a 3x3 square centered on the source, an Aura 2 effect impacts a 5x5 square, etc.
 
-### Terrain Effects and Buffs
+## Terrain Effects and Buffs
 
 Some abilities create **Terrain Effects**, which are areas that exert an ongoing influence on characters in or passing through them but do not directly target characters. A particular character can only have one Terrain Effect in place at a time: if they create a new one any previously placed Terrain Effects disappear.
 
 Other abilities are tagged as **Buffs**. These generally target the ability user themselves or an allied character and persist until the end of combat unless they specify a condition under which they end sooner. A particular character can have any number of buffs created by their abilities active at a time, but a particular target can benefit from only one at a time. If a target who is already benefitting from a Buff effect is targeted by another one, they may choose whether to end the previous one or decline the new one.
 
-### Incapacity and Death
+## Incapacity and Death
 
 Unlike in many other games, characters do not have hit points (or a health pool). Instead, when a foe is successful in hitting them with an attack, offensive spell, or similar, the target often receives a point of either **Fatigue** or **Stress**. Whenever Fatigue or Stress is added, the GM rolls 2d6, adding the total points of Fatigue or Stress carried by the character (including the new source). If the total exceeds (not ties) the character's corresponding **Tolerance**, they are **Incapacitated (Fatigue)** or **Incapacitated (Stress)** and cannot move, act, or take stances until they are no longer Incapacitated.
 
@@ -48,21 +48,21 @@ Incapacity ends if the corresponding load score (Fatigue/Stress) is reduced to z
 
 Although current Fatigue and Stress are relatively easy to reduce, diminished Tolerance scores can only be restored by an extended period convalescence or by powerful magic.
 
-### Physical and Mental Attacks
+## Physical and Mental Attacks
 
 When a character is targeted by an ability with the Attack type, they always have the chance to defend themselves using either a standard defensive roll (their choice of **Resilience** or **Evasion** for Physical Attacks, or **Resolve** for Mental Attacks), or an ability that provides an alternative defensive option. This is the only time characters act outside their turn, unless their current stance has a **Triggered Effect** that can occur outside their turn.
 
-### Standard Defensive Rolls
+## Standard Defensive Rolls
 
 When a character is targeted by a Physical Attack they may choose to defend using their choice of **Resilience** or **Evasion**, but must choose which to use before the offensive roll is made. This choice involves tradeoffs, with Evasion presenting a binary contrast between success and failure, while choosing Resilience provides for a range of outcomes including mitigated success and mitigated failure.
 
 When targeted by a Mental Attack, **Resolve** is the standard defense.
 
-#### Evasion 
+### Evasion 
 
 Evasion rolls use your **REF** modifier. Evasion is all or nothing: a successful roll avoids the effect entirely, whereas a failed roll results in taking the full effect. 
 
-#### Resilience
+### Resilience
 
 Resilience uses your **END** modifier. In contrast to Evasion, Resilience has a gradation of outcomes: 
 
@@ -70,73 +70,73 @@ Resilience uses your **END** modifier. In contrast to Evasion, Resilience has a 
 * **Success**: Take Fatigue (but no more than one point) but skip the roll to become **Incapacitated**
 * **Failure**: Take Fatigue, but unless the roll against you is a Critical, delay the incapacity roll until the end of your next turn
 
-#### Resolve
+### Resolve
 
 Resolve rolls use your **FOC** modifier. Unless the offensive ability specifies otherwise, the outcome is simply success or failure, similar to Evasion for Physical attacks.
 
-### Triggered Effects
+## Triggered Effects
 
 In some cases, an ability may list a **Trigger**. In these cases any effect listed after the trigger occurs only when the triggering condition is satisfied. In the event multiple characters have effects triggered by a common trigger, they resolve in initiative order (from the top of the order down). If an effect is triggered by the effect of another triggered effect, they resolve in **last-in-first-out** order (i.e., as a "stack"). In other words, triggered effects preempt the remaining resolution of any abilities that create their trigger.
 
-### Basic Abilities
+## Basic Abilities
 
 All characters have access to the following abilities in addition to the ones they choose during character creation or level-up.
 
-#### Basic Attack
+### Basic Attack
 
 **Type:** Action (Physical Attack)  
 **Range:** 3  
 **Target:** One enemy  
 **Success:** Deal **Fatigue**  
 
-#### Dash
+### Dash
 
 **Type:** Action  
 **Effect:** Move a number of spaces up to your speed  
 
-#### Recover
+### Recover
 
 **Type:** Action  
 **Target:** Self  
 **Effect:** Reduce current **Fatigue** or **Stress** by 1  
 
-#### Resuscitate
+### Resuscitate
 
 **Type:** Action  
 **Range:** 1  
 **Target:** One ally who is **Incapacitated**  
 **Effect:** The target is no longer **Incapacitated**, their **Fatigue** and **Stress** are halved (round down), and they clear any negative **statuses**
 
-#### Coup de Grace
+### Coup de Grace
 
 **Type:** Action  
 **Range:** 1  
 **Target:** One enemy who is **Incapacitated**  
 **Effect:** The enemy is removed from combat
 
-#### Brace
+### Brace
 
 **Type:** Stance  
 **Effect:** Gain +1 on Resilience rolls  
 
-#### Dodge
+### Dodge
 
 **Type:** Stance  
 **Effect:** Gain +1 on Evasion rolls  
 
-#### Concentrate
+### Concentrate
 
 **Type:** Stance  
 **Effect:** Gain +1 on Resolve rolls  
 
-#### Assist
+### Assist
 
 **Type:** Stance  
 **Range:** 1  
 **Trigger:** An ally targets an enemy within range  
 **Effect:** The ally gains +1 Boon on their offensive roll  
 
-#### Protect
+### Protect
 
 **Type:** Stance  
 **Range:** 1  
