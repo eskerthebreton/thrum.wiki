@@ -6,10 +6,6 @@ Most rolls consist of a contest between an active and reactive participant, thou
 
 Some abilities specify an additional effect that occurs on a **Critical**. These effects occur when the character using the ability rolls 5 or more above the opposing roll.
 
-### Triggered Effects
-
-In some cases, an ability may list a **Trigger**. In these cases any effect listed after the trigger occurs only when the triggering condition is satisfied. In the event multiple characters have effects triggered by a common trigger, they resolve in initiative order (from the top of the order down). If an effect is triggered by the effect of another triggered effect, they resolve in **last-in-first-out** order (i.e., as a "stack"). In other words, triggered effects preempt the remaining resolution of any abilities that create their trigger.
-
 ### Banes and Boons
 
 Equipment and situational factors can confer **Boons** or impose **Banes** on the roll of the attacker or defender. Each Bane cancels one Boon and vice versa. For each net Boon or Bane an additional d6 is rolled. For each net Boon, the lowest d6 result is dropped, and for each net Bane the highest is dropped. For instance, if a roll has two Boons and one Bane, the bane cancels with one of the Boons, leaving one net Boon. So a total of 3d6 would be rolled, with the lowest result dropped, and the remaining two results added together with the modifier to obtain the result. So if the outcomes were 3,4,6, the 3 would be dropped and the 4 and 6 added, leaving a total (before the modifier) of 10.

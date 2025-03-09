@@ -74,6 +74,10 @@ Resilience uses your **END** modifier. In contrast to Evasion, Resilience has a 
 
 Resolve rolls use your **FOC** modifier. Unless the offensive ability specifies otherwise, the outcome is simply success or failure, similar to Evasion for Physical attacks.
 
+### Triggered Effects
+
+In some cases, an ability may list a **Trigger**. In these cases any effect listed after the trigger occurs only when the triggering condition is satisfied. In the event multiple characters have effects triggered by a common trigger, they resolve in initiative order (from the top of the order down). If an effect is triggered by the effect of another triggered effect, they resolve in **last-in-first-out** order (i.e., as a "stack"). In other words, triggered effects preempt the remaining resolution of any abilities that create their trigger.
+
 ### Basic Abilities
 
 All characters have access to the following abilities in addition to the ones they choose during character creation or level-up.
