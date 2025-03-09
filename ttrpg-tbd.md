@@ -175,7 +175,7 @@ Movement is measured in **squares**, and orthogonal and diagonal steps count the
 
 #### Range 
 
-A square counts as **adjacent** to another square if it is one step away (i.e., each square has 8 adjacent squares surrouding it). Additional squares adjacent to an adjacent square are at  and so on. The distance between two squares is equal to the movement that would be needed to travel from one square to the other when moving unhampered. This produces a simple rule: The disttance between any two squares is always the longer of the two of the horizontal and vertical separation between them: if a square is 7 squares to the "west" and 4 squares to the "north", it is 7 squares away, because the shortest path to it requires 7 steps. A target is valid for an ability with Range X if the distance between them is X or less.
+A square counts as **adjacent** to another square if it is one step away (i.e., each square has 8 adjacent squares surrouding it). The distance between two squares is equal to the movement that would be needed to travel from one square to the other when moving unhampered. This produces a simple rule: The disttance between any two squares is always the longer of the two of the horizontal and vertical separation between them: if a square is 7 squares to the "west" and 4 squares to the "north", it is 7 squares away, because the shortest path to it requires 7 steps. A target is valid for an ability with Range X if the distance between them is X or less.
 
 #### Areas of Effect
 
