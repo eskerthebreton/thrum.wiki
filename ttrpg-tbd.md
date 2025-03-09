@@ -40,7 +40,7 @@ The force of a character's mental resolve. The primary attribute governing one's
 
 ## Attributes and Arts
 
-The special actions characters take during play are organized into **combat arts** for use during violent conflict, and **utility arts**, used the rest of the time. Both combat and utility arts are cateogorized by **disciplines**, each of which is linked to a primary attribute, which is one of the three active specific attributes, and a secondary character attribute, one of the three reactive/passive specific attributes. A character's facility with arts in each discipline is influenced by both of its corresponding attributes, though the active attribute has a greater influence.
+The special actions characters take during play are organized into **Combat Arts** for use during violent conflict, and **Utility Arts**, used the rest of the time. Both combat and utility arts are linked to a **Primary Attribute**, which is one of the three active Specific Attributes, and a **Secondary Attribute**, one of the three reactive/passive Specific Attributes. A character's facility with an art is influenced by both of its corresponding attributes, though the active attribute has a greater influence.
 
 ## Combat Arts
 
