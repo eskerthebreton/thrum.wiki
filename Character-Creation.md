@@ -18,16 +18,6 @@ Following the example character above who raised **PHY**, **MIG** and **REF**, s
 
 The same process is followed for Utility Arts, with the modifier consisting of direct allocation, the full primary attribute modifier and half the secondary modifier (rounded down).
 
-## Defensive Modifiers and Tolerance
-
-Defensive modifiers are not added to directly, but are directly inherited from one of the three "passive" attributes (**END**, **REF**, and **FOC**).
-
-The END and FOC modifiers also determine a character's **Fatigue Tolerance** and **Stress Tolerance** respectively (see Incapacity and Death), which start out equal to 10 plus the corresponding modifier. There is no corresponding tolerance score related to Reflex; instead, Reflex contributes to reaction time via **Initiative** (see Rounds, Turns and Actions).
-
-## Speed
-
-All characters start with a Speed of 4, though some abilities may modify this.
-
 ## Ability Selection
 
 Finally, abilities associated with Combat Arts and Utility Arts are selected. The number of abilities selected across all Combat Arts is equal to the direct point investment in Combat Arts, and similarly for Utility Arts. This number starts at 3 and increases as characters level up. These picks can be distributed across any Arts in which at least 1 point has been invested. So, the example character who put +1 in **Bladecraft** and +2 in **Kineticism** would choose three abilities split any way they choose between Bladecraft and Kineticism. Some abilities can be upgraded by foregoing the selection of a different ability in that discipline. These abilities refer to [Tier] in their description. When initially selected abilities have a Tier equal to 1. Each upgrade increases their Tier by 1. 

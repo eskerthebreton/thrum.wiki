@@ -53,3 +53,14 @@ Avoiding damaging effects by moving out of the way
 ### Resolve (FOC)
 
 Resisting mental drain or coercion
+
+## Defensive Modifiers and Tolerance
+
+Defensive modifiers are not added to directly, but are directly inherited from one of the three "passive" attributes (**END**, **REF**, and **FOC**).
+
+The END and FOC modifiers also determine a character's **Fatigue Tolerance** and **Stress Tolerance** respectively (see Incapacity and Death), which start out equal to 10 plus the corresponding modifier. There is no corresponding tolerance score related to Reflex; instead, Reflex contributes to reaction time via **Initiative** (see Rounds, Turns and Actions).
+
+## Speed
+
+All characters start with a Speed of 4, though some abilities may modify this.
+
