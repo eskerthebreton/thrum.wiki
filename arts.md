@@ -4,95 +4,20 @@ The special actions characters take during play are organized into **Combat Arts
 
 ### Combat Arts
 
-The nine combat arts are listed here along with their primary and secondary associated **Specific Attributes** in parentheses.
+The nine combat arts are listed here along with their primary and secondary associated **Specific Attributes** power profiles, and signature mechanics.
 
-#### Unarmed (MIG,END)
+Art          | Primary | Secondary | Damage   | Defense | Flexibility | Control | Signature  
+-------------|---------|-----------|----------|---------|-------------|---------|----------  
+Unarmed      |  MIG    |    END    | Moderate |  High   |    Low      | Moderate| Movement Restriction, Resisting Damage and Physical Statuses  
+Bladecraft   |  MIG    |    REF    |   High   | Moderate|    Low      |   Low   | Counterattacks, Inflicting Statuses  
+Animism      |  MIG    |    FOC    |   Low    |  High   |  Moderate   | Moderate| Buffs, Healing, Summoning  
+Archery      |  FIN    |    END    | Moderate | Moderate|    High     |   Low   | Range  
+Ninjutsu     |  FIN    |    REF    | Low-High | Low-High|  Moderate   | Moderate| Mobility, Prepared Kill Shots  
+Mesmerism    |  FIN    |    FOC    | Low-Mid  | Moderate|  Moderate   | Mid-High| Debuffs, Redirection  
+Infusion     |  REA    |    END    | Moderate | Moderate|    High     |   Low   | Balanced, Adaptable Fighting Style  
+Kineticism   |  REA    |    REF    |   Low    |   Low   |    High     |   High  | Terrain Effects, Movement Manipulation  
+Elementalism |  REA    |    FOC    |   High   |   Low   |  Moderate   | Moderate| Area of Effect Damage, Damage over Time  
 
-* **Damage:** Moderate
-* **Defense:** High
-* **Flexibility:** Low
-* **Control:** Moderate
-* **Signatures:** Movement Restriction, Resisting Damage and Physical Statuses
-   
-#### Bladecraft (MIG,REF)
-
-* **Damage:** High
-* **Defense:** Moderate
-* **Flexibility:** Moderate
-* **Control:** Low
-* **Signatures:** Counterattacks, Inflicting Offensive Statuses
-   
-#### Archery (FIN,END)
-
-* **Damage:** Moderate
-* **Defense:** Moderate
-* **Flexibility:** High
-* **Control:** Low
-* **Signatures:** Range
-   
-#### Ninjutsu (FIN,REF)
-
-* **Damage:** Low to High
-* **Defense:** Low to High
-* **Flexibility:** Moderate
-* **Control:** Moderate
-* **Signatures:** Deception, Mobility
-   
-#### Kineticism (REA,REF)
-
-* **Damage:** Low
-* **Defense:** Low
-* **Flexibility:** High
-* **Control:** High
-* **Signatures:** Terrain Effects
-   
-#### Mesmerism (FIN,FOC)
-
-* **Damage:** Low to Moderate
-* **Defense:** Moderate
-* **Flexibility:** Moderate
-* **Control:** Moderate to High
-* **Signatures:** Debuffs, Redirection
-   
-#### Elementalism (REA,FOC)
-
-* **Damage:** High
-* **Defense:** Low
-* **Flexibility:** Moderate
-* **Control:** Moderate
-* **Signatures:** Area of Effect Damage, Damage over Time
-   
-#### Animism (MIG,FOC)
-
-* **Damage:** Low
-* **Defense:** High
-* **Flexibility:** Moderate
-* **Control:** Moderate
-* **Signature:** Buffing, Healing, Summoning
-   
-#### Infusion (REA,END)
-
-* **Damage:** Moderate
-* **Defense:** Moderate
-* **Flexibility:** High
-* **Control:** Low
-* **Signature:** Balanced, Adaptable Fighting Style
-
-### Defenses
-
-Each of the three "passive" attributes are associated with a mode of self-defense, as follows.
-
-#### Resilience (END)
-
-Mitigating damage from physical attacks, shrugging off toxins
-    
-#### Evasion (REF)
-
-Avoiding damaging effects by moving out of the way
-    
-#### Resolve (FOC)
-
-Resisting mental drain or coercion
 
 ### Utility Arts
 

@@ -37,3 +37,19 @@ The ability to synthesize information and predict the consequences of actions. G
 #### Focus (FOC)
 
 The force of a character's mental resolve. The primary attribute governing one's ability to resist mental manipulation or fatigue. The secondary attribute for the magical disciplines concerned with energy and souls, and of the non-combat disciplines of reconnaissance and problem solving.
+
+### Defenses
+
+Each of the three "passive" attributes are associated with a mode of self-defense, as follows.
+
+#### Resilience (END)
+
+Mitigating damage from physical attacks, shrugging off toxins
+    
+#### Evasion (REF)
+
+Avoiding damaging effects by moving out of the way
+    
+#### Resolve (FOC)
+
+Resisting mental drain or coercion
