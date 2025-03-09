@@ -1,4 +1,4 @@
-[Main Table of Contents](..)
+[Main Table of Contents](Home)
 
 ## The Fundamental Dice Mechanic
 

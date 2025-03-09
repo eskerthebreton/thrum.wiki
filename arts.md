@@ -1,4 +1,4 @@
-[Main Table of Contents](..)
+[Main Table of Contents](Home)
 
 ## Combat and Utility Arts
 
