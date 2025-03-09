@@ -1,0 +1,51 @@
+### Animism
+
+**Definition: Minion** Some Animism abilities refer to a **Minion**. This is a creature that counts as an ally of you and your other allies for the purpose of other abilities, but it does not take a turn or have its own statistics. It is immune to Mental Attacks as well as to **Stress** and all statuses. If it is targeted with a Physical Attack, its controller contest with their **Resolve**. If it would take **Fatigue** its controller may choose to take **Stress** instead. If they don't, it disappears.
+
+#### Ameliorate
+
+**Type:** Action  
+**Range:** [Tier]  
+**Target:** One ally  
+**Effect:** Reduce the target's **Fatigue** or **Stress** by 1  
+
+#### Spirit Armor
+
+**Type:** Action (Buff)  
+**Range:** 2  
+**Target:** One ally  
+**Effect:** If the target fails a roll to avoid being **Incapacitated** they may reroll. Succeed or fail this effect then ends.
+
+#### Command Aggressor
+
+**Type:** Action (Physical Attack)  
+**Range:** 4  
+**Effect:** When you take this action, if you do not already have a **Minion** in play, place a **Minion** in a space in range. If you already have a Minion in play, instead move it up to 4. You may then have your minion make a Physical Attack against an enemy adjacent to it.  
+**Success:** Deal **Fatigue**, and push the enemy up to [Tier] spaces in any direction.  
+**Critical:** Push the enemy an additional [Tier] spaces.  
+
+#### Command Protector
+
+**Type:** Stance  
+**Range:** 4  
+**Effect:** When you take or renew this stance, if you do not already have a **Minion** in play, place a **Minion** in a space in range. If you already have a Minion in play, instead move it up to 4.  
+**Trigger:** An enemy exits a space within [Tier] of your minion.  
+**Effect:** Make a physical attack against the triggering enemy.  
+**Success:** Deal **Fatigue**  
+
+#### Bolster
+
+**Type:** Stance  
+**Range:** 4  
+**Effect:** When you take or renew this stance, if you do not already have a **Minion** in play, place a **Minion** in a space in range. If you already have a Minion in play, instead move it up to 4.  
+**Effect:** Allies have +1 to all defensive rolls while within [Tier] of your Minion  
+
+#### Channel Will
+
+**Type:** Passive  
+**Effect:** When you take the **Basic Attack**, **Resuscitate** or **Coup de Grace** action or the **Assist** or **Protect** stances, you may use your **Minion**'s space instead of your own for the purpose of determining whether a target is in Range. You may also select targets for other abilities you have as if you were in your Minion's space, but if they have a Range greater than [Tier], they are treated as if they had a Range of [Tier] instead (this does not apply to basic actions and stances).
+
+#### Enhanced Recovery
+
+**Type:** Passive  
+**Effect:** When you take the **Recovery** action, you may reduce your **Fatigue** or **Stress** by 2 rather than 1, or you may reduce both of them by 1.  
