@@ -6,7 +6,7 @@
 **Range:** 4  
 **Target:** One enemy  
 **Success:** Force the target to move up to their speed to any other space within range  
-**Critical:** Deal **Stress**
+**Critical:** Deal **Stress**  
 **Overexert:** The target is **Immobilized** until the end of their turn. You may choose to pay the **Overexert** cost after the roll.
 
 ## Addle
@@ -23,7 +23,7 @@
 **Range:** 4  
 **Target:** One character in range  
 **Success:** The target makes a **Basic Attack** against a valid target.  
-**Overexert:** You may direct the target to use a different action you have access to instead of a **Basic Attack**
+**Overexert:** You may direct the target to use a different action you have access to instead of a **Basic Attack**  
 **Critical:** If the target is an enemy, deal **Stress**  
 
 ## The Prestige
