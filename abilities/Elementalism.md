@@ -4,25 +4,25 @@
 
 **Type:** Action (Physical Attack)  
 **Range:** 4  
-**Target:** Area 3+[Tier]  
-**Success:** Characters in the area take **Fatigue** and are **Burning**. You take 1 **Stress** for each character in the area beyond the first.  
-**Critical:** Reduce the **Stress** you take by 1 (can stack)
+**Target:** Area 1+[Tier]  
+**Success:** Characters in the area take **Fatigue** and are **Burning**  
+**Overexert:** Increase the area to Area 3+[Tier]
 
 ## Blizzard
 
 **Type:** Action (Terrain Effect)  
 **Range:** 4  
 **Target:** Area 3+[Tier]  
-**Effect:** Take **Stress**. Create a Terrain Effect. Entering any space in the area costs +1 square of movement. Whenever a character starts their turn in the area or enters it for the first time on a turn, roll Elementalism contested by their **Resilience**. If you succeed, they take **Fatigue**. At the start of your turn you may maintain the terrain effect by taking **Stress**.
+**Effect:** Entering any space in the area costs +1 square of movement  
+**Overexert:** Whenever a character starts their turn in the area or enters it for the first time on a turn, roll Elementalism contested by their **Resilience**. If you succeed, they take **Fatigue**. At the start of your turn you may maintain this effect by paying the **Overexert** cost again.
 
 ## Unlimited Power
 
 **Type:** Action (Mental Attack)  
 **Range:** Self  
-**Target:** All creatures in an Aura 1+[Tier]  
-**Effect:** Take **Stress** for each creature in the area beyond the first  
+**Target:** One adjacent enemy  
 **Success:** Target takes **Fatigue** and gainst +1 **Dazed**  
-**Critical:** Reduce the **Stress** you take by 1 (can stack)
+**Overexert:** The target becomes **Aura 1+[Tier]** and for each success you may repeat the attack against another creature adjacent to the first. This effect can chain arbitrarily many times but you must pay the **Overexert** cost each time you repeat the attack.
 
 ## Earthen Hide
 

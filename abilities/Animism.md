@@ -8,6 +8,7 @@
 **Range:** [Tier]  
 **Target:** One ally  
 **Effect:** Reduce the target's **Fatigue** or **Stress** by 1  
+**Overexert:** Reduce the target's **Fatigue** or **Stress** by 2 instead, or reduce each by 1.
 
 ## Spirit Armor
 
@@ -15,6 +16,7 @@
 **Range:** 2  
 **Target:** One ally  
 **Effect:** If the target fails a roll to avoid being **Incapacitated** they may reroll. Succeed or fail this effect then ends.
+**Overexert:** The effect ends only on a success.
 
 ## Command Aggressor
 
@@ -48,4 +50,4 @@
 ## Enhanced Recovery
 
 **Type:** Passive  
-**Effect:** When you take the **Recovery** action, you may reduce your **Fatigue** or **Stress** by 2 rather than 1, or you may reduce both of them by 1.  
+**Effect:** Whenever you take the **Recovery** action, you may reduce your **Fatigue** or **Stress** by 2 rather than 1, or you may reduce both of them by 1.  

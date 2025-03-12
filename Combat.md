@@ -78,6 +78,10 @@ Resolve rolls use your **FOC** modifier. Unless the offensive ability specifies 
 
 In some cases, an ability may list a **Trigger**. In these cases any effect listed after the trigger occurs only when the triggering condition is satisfied. In the event multiple characters have effects triggered by a common trigger, they resolve in initiative order (from the top of the order down). If an effect is triggered by the effect of another triggered effect, they resolve in **last-in-first-out** order (i.e., as a "stack"). In other words, triggered effects preempt the remaining resolution of any abilities that create their trigger.
 
+## Overexert
+
+Some abilities allow the ability user to voluntarily take **Stress** in order to increase the impact of the ability. The additional effects or enhanced effects are tagged with **Overexert** in the ability description.
+
 ## Basic Abilities
 
 All characters have access to the following abilities in addition to the ones they choose during character creation or level-up.
