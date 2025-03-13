@@ -91,6 +91,7 @@ All characters have access to the following abilities in addition to the ones th
 **Type:** Action (Physical Attack)  
 **Range:** 3  
 **Target:** One enemy  
+**Effect:** Roll an attack using your highest Discipline modifier  
 **Success:** Deal **Fatigue**  
 
 ### Dash
@@ -138,14 +139,14 @@ All characters have access to the following abilities in addition to the ones th
 **Type:** Stance  
 **Range:** 1  
 **Trigger:** An ally targets an enemy within range  
-**Effect:** The ally gains +1 Boon on their offensive roll  
+**Effect:** You may grant the ally gains +1 Boon on their offensive roll. If you do, end this stance.  
 
 ### Protect
 
 **Type:** Stance  
 **Range:** 1  
 **Trigger:** An ally within range is targeted by an enemy  
-**Effect:** The ally gains +1 Boon on their defensive roll  
+**Effect:** You may grant the ally +1 Boon on their defensive roll. If you do, end this stance.  
 
 ## Statuses, Buffs and Other Conditions
 
@@ -175,3 +176,10 @@ If X is reduced to 0 the status ends.
 **Hidden:** Abilities targeting the affected character have their range halved (rounded up) and abilities targeting them from nonadjacent spaces are at **+1 Bane**. The condition ends if the affected character targets an enemy with any ability or is targeted by an enemy from an ajdacent space.
 
 **Hastened:** Affected character has +2 Speed and **+1 Boon** on **REF** rolls
+
+### Other Conditions
+
+**Scouted:** At the end of the affected character's turn, they gain **+1 Mark** and this effect ends. 
+
+**Mark X:** Does not have any inherent effect, but some offensive abilities behave differently against targets with this condition. Unlike statuses this does not tick down on its own at the end of the affected character's turns.
+

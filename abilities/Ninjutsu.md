@@ -14,7 +14,7 @@
 **Type:** Action  
 **Range:** 3  
 **Target:** One enemy  
-**Effect:** Apply **+1 Mark** to the enemy and become **Hidden**  
+**Effect:** The target is **Scouted** and you become **Hidden**  
 
 ## Flashbang
 
