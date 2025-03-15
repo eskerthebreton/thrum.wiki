@@ -54,25 +54,32 @@ When a character is targeted by an ability with the Attack type, they always hav
 
 ## Standard Defensive Rolls
 
-When a character is targeted by a Physical Attack they may choose to defend using their choice of **Resilience** or **Evasion**, but must choose which to use before the offensive roll is made. This choice involves tradeoffs, with Evasion presenting a binary contrast between success and failure, while choosing Resilience provides for a range of outcomes including mitigated success and mitigated failure.
+When a character is targeted by a Physical Attack they may choose to defend using their choice of **Resilience** or **Evasion**, but must choose which to use before the offensive roll is made. This choice involves tradeoffs, with Evasion representing more of a "gamble" whereas Resilience provides more of a "hedge".
 
-When targeted by a Mental Attack, **Resolve** is the standard defense.
-
-### Evasion 
-
-Evasion rolls use your **REF** modifier. Evasion is all or nothing: a successful roll avoids the effect entirely, whereas a failed roll results in taking the full effect. 
+When targeted by a Mental Attack, **Resolve** is analogous to **Resilience**, whereas **Evasion** presents the same "high-risk, high reward" tradeoff.
 
 ### Resilience
 
-Resilience uses your **END** modifier. In contrast to Evasion, Resilience has a gradation of outcomes: 
+Resilience uses your **END** modifier.
 
-* **Critical**: Avoid the effects
-* **Success**: Take Fatigue (but no more than one point) but skip the roll to become **Incapacitated**
-* **Failure**: Take Fatigue, but unless the roll against you is a Critical, delay the incapacity roll until the end of your next turn
+* **Success**: Avoid the effect.
+* **Failure**: Take the effect, but unless the roll against you is a Critical, delay the incapacity roll until the end of your next turn.
 
 ### Resolve
 
-Resolve rolls use your **FOC** modifier. Unless the offensive ability specifies otherwise, the outcome is simply success or failure, similar to Evasion for Physical attacks.
+Resolve uses your **FOC** modifier.
+
+* **Success**: Avoid the effect
+* **Failure**: Take the effect, but unless the roll against you is a Critical, delay the incapacity roll until the end of your next turn.
+
+### Evasion 
+
+Evasion rolls use your **REF** modifier and is made with **+1 Boon** but also confers **+1 Vulnerable** unless the result is a **Critical**
+
+* **Critical**: Avoid the effect
+* **Success**: Avoid the effect but take **+1 Vulnerable**
+* **Failure**: Take the effect and take **+1 Vulnerable**
+
 
 ## Triggered Effects
 
@@ -122,17 +129,17 @@ All characters have access to the following abilities in addition to the ones th
 ### Brace
 
 **Type:** Stance  
-**Effect:** Gain +1 on Resilience rolls  
+**Effect:** Gain **+1 Boon** on **Resilience** rolls  
 
 ### Dodge
 
 **Type:** Stance  
-**Effect:** Gain +1 on Evasion rolls  
+**Effect:** Gain **+1 Boon** on **Evasion** rolls  
 
 ### Concentrate
 
 **Type:** Stance  
-**Effect:** Gain +1 on Resolve rolls  
+**Effect:** Gain **+1 Boon** on **Resolve** rolls  
 
 ### Assist
 
@@ -155,21 +162,23 @@ All characters have access to the following abilities in addition to the ones th
 Some statuses have a parameter X. When a character is affected by one of these statuses, reduce X by 1 at the end of each of their turns after any other "end of turn" effects resolve. 
 If X is reduced to 0 the status ends.
 
-**Immobilized:** Affected character cannot move except via teleportation or being moved by another effect.
+**Vulnerable X:** When the affected character takes **Fatigue** or **Stress**, they take an additional X **Fatigue** or **Stress** (respectively) and this status ends.
 
 **Slowed X:** Affected character has -2 Speed and cannot take stances.
 
-**Bleed X:** At the start of the affected character's turn, they must roll against their fatigue tolerance as if taking damage. On a fail they are Incapacitated.
+**Bleed X:** At the start of the affected character's turn, they must roll against their Fatigue Tolerance as if from taking Fatigue.
 
-**Dazed X:** Target suffers **+1 Bane** on all defensive rolls.
-
-**Burning:** The affected character takes **Fatigue** at the end of their turn. They may choose to forego their normal **Move** or take the **Recover** action to end the status.
+**Dazed X:** The affected character has **+1 Bane** on all defensive rolls.
 
 **Blinded X:** Abilities used by the affected character have their range halved (rounded up) and attacks targeting enemies in nonadjacent spaces are at **+1 Bane**.
 
-**Disoriented:** When the affected character tries to move to an adjacent space, they must roll 2d6. On a result of 7 they move as intended and this effect ends. If the result is greater than 7, count a number of spaces clockwise from their starting position equal to the difference starting with the intended destination. They move instead to the resulting space. If the result is less than 7, instead proceed counterclockwise.
+**Burning:** The affected character takes **Fatigue** at the end of their turn and then end this status. They may forego their normal **Move** or take the **Recover** action to end the status without taking Fatigue.
 
-**Stunned:** The affected character can Move or Act on their turn, but not both. At the end of their turn, this effect ends.
+**Immobilized:** Affected character cannot move except via teleportation or being moved by another effect.
+
+**Disoriented:** When the affected character tries to move to an adjacent space, they must roll 2d6. On a result of 7 they move as intended and this effect ends. If the result is greater than 7, count a number of spaces clockwise around them equal to the difference beginning with the intended destination as the first space. They move instead to the resulting space (so, on an 8 they move to the intended position). If the result is less than 7, instead proceed similarly counterclockwise.
+
+**Stunned:** The affected character can Move, Act or take a Stance on their turn, but only one. At the end of their turn, this effect ends.
 
 ### Buffs
 
@@ -181,5 +190,5 @@ If X is reduced to 0 the status ends.
 
 **Scouted:** At the end of the affected character's turn, they gain **+1 Mark** and this effect ends. 
 
-**Mark X:** Does not have any inherent effect, but some offensive abilities behave differently against targets with this condition. Unlike statuses this does not tick down on its own at the end of the affected character's turns.
+**Mark X:** Does not have any inherent effect, but some offensive abilities behave differently against targets with this condition. Does not count as a status and unlike statuses this does not tick down on its own at the end of the affected character's turns.
 

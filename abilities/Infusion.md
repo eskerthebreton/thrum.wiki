@@ -3,7 +3,7 @@
 ## Infuse Weapon
 
 **Type:** Action  
-**Effect:** Make a Basic Attack against a valid target. If you succeed, choose one of the following statuses to apply to the target: **Burning**, +1 **Slowed**, +1 **Blinded** or +1 **Dazed**  
+**Effect:** Make a Basic Attack against a valid target resolved using Infusion. If you succeed, choose one of the following statuses to apply to the target: **Burning**, +1 **Slowed**, +1 **Blinded** or +1 **Dazed**  
 
 ## Selective Ward
 
@@ -37,7 +37,7 @@ If you critically succeed, push them an additional [Tier] spaces. The attack oth
 ## Transmuter
 
 **Type:** Passive  
-**Effect:** Whenever you or one of your allies afflicts an enemy within range [Tier] with one of the following statuses: **Burning**, **Slowed**, **Blinded**, **Dazed**, 
+**Effect:** Whenever you or one of your allies afflicts an enemy within Range [Tier] with one of the following statuses: **Burning**, **Slowed**, **Blinded**, **Dazed**, 
 you may replace that application of the status with a different status from the same list.
 
 ## Resonance

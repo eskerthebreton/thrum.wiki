@@ -15,8 +15,7 @@
 **Type:** Action (Buff)  
 **Range:** 2  
 **Target:** One ally  
-**Effect:** If the target fails a roll to avoid being **Incapacitated** they may reroll. Succeed or fail this effect then ends.
-**Overexert:** The effect ends only on a success.
+**Effect:** If the target fails an **Resilience** roll, they may treat the result as a success. Alternatively if they fail a roll to become **Incapacitated** they may reroll. Either way, end this Buff after it is used.  
 
 ## Command Aggressor
 
@@ -50,4 +49,4 @@
 ## Enhanced Recovery
 
 **Type:** Passive  
-**Effect:** Whenever you take the **Recovery** action, you may reduce your **Fatigue** or **Stress** by 2 rather than 1, or you may reduce both of them by 1.  
+**Effect:** Whenever you take the **Recover** action, you may reduce your **Fatigue** or **Stress** by 2 rather than 1, or you may reduce both of them by 1.  
