@@ -8,14 +8,14 @@ The nine combat arts are listed here along with their primary and secondary asso
 
 Art          | Primary | Secondary | Damage   | Defense | Flexibility | Control | Signature  
 -------------|---------|-----------|----------|---------|-------------|---------|----------  
-Unarmed      |  MIG    |    END    | Moderate |  High   |    Low      | Moderate| Movement Restriction, Resisting Damage and Physical Statuses  
-Bladecraft   |  MIG    |    REF    |   High   | Moderate|    Low      |   Low   | Counterattacks, Inflicting Statuses  
-Animism      |  MIG    |    FOC    |   Low    |  High   |  Moderate   | Moderate| Buffs, Healing, Summoning  
-Archery      |  FIN    |    END    | Moderate | Moderate|    High     |   Low   | Range  
-Ninjutsu     |  FIN    |    REF    | Low-High | Low-High|  Moderate   | Moderate| Mobility, Prepared Kill Shots  
-Mesmerism    |  FIN    |    FOC    | Low-Mid  | Moderate|  Moderate   | Mid-High| Debuffs, Redirection  
+Brawling     |  MIG    |    END    | Moderate |  High   |    Low      | Moderate| Movement Restriction, Resisting Damage and Physical Statuses  
+Dueling      |  FIN    |    END    |   High   | Moderate|    Low      |   Low   | Counterattacks, Inflicting Statuses  
 Infusion     |  REA    |    END    | Moderate | Moderate|    High     |   Low   | Balanced, Adaptable Fighting Style  
+Archery      |  MIG    |    REF    | Moderate | Moderate|    High     |   Low   | Range  
+Ninjutsu     |  FIN    |    REF    | Low-High | Low-High|  Moderate   | Moderate| Mobility, Prepared Kill Shots  
 Kineticism   |  REA    |    REF    |   Low    |   Low   |    High     |   High  | Terrain Effects, Movement Manipulation  
+Animism      |  MIG    |    FOC    |   Low    |  High   |  Moderate   | Moderate| Buffs, Healing, Summoning  
+Mesmerism    |  FIN    |    FOC    | Low-Mid  | Moderate|  Moderate   | Mid-High| Debuffs, Redirection  
 Elementalism |  REA    |    FOC    |   High   |   Low   |  Moderate   | Moderate| Area of Effect Damage, Damage over Time  
 
 
@@ -26,13 +26,13 @@ Like Combat Arts, the Utility Arts also have a primary and secondary **Specific 
 Art            | Primary  | Secondary | Function
 ---------------|----------|-----------|-----------
 Construction   |   MIG    |    END    | Creation and repair of static structures such as fortifications  
-Athletics      |   MIG    |    REF    | Feats of physical prowess such as breaking down barriers or leaping long distances  
-Leadership     |   MIG    |    FOC    | Rallying groups to a cause or intimidating them into submission  
 Craft          |   FIN    |    END    | Creation and repair of portable items requiring fine motor control  
-Stealth        |   FIN    |    REF    | Moving without being detected, blending in to a crowd  
-Influence      |   FIN    |    FOC    | Persuading or deceiving individuals by argument and/or performance  
 Research       |   REA    |    END    | Obtaining relevant information and discovering new knowledge    
+Athletics      |   MIG    |    REF    | Feats of physical prowess such as breaking down barriers or leaping long distances  
+Stealth        |   FIN    |    REF    | Moving without being detected, blending in to a crowd  
 Reconnaissance |   REA    |    REF    | Gathering information through observation  
+Leadership     |   MIG    |    FOC    | Rallying groups to a cause or intimidating them into submission  
+Influence      |   FIN    |    FOC    | Persuading or deceiving individuals by argument and/or performance  
 Problem-Solving|   REA    |    FOC    | Piecing together evidence, solving puzzles  
 
 

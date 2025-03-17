@@ -22,7 +22,7 @@
 **Type:** Action (Mental Attack)  
 **Range:** 4  
 **Target:** One character in range  
-**Success:** The target makes a **Basic Attack** against a valid target.  
+**Success:** The target makes a **Basic Attack** against a valid target, resolved using your Mesmerism.  
 **Overexert:** You may direct the target to use a different action you have access to instead of a **Basic Attack**  
 **Critical:** If the target is an enemy, deal **Stress**  
 

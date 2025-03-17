@@ -39,7 +39,7 @@
 **Type:** Stance  
 **Range:** 4  
 **Effect:** When you take or renew this stance, if you do not already have a **Minion** in play, place a **Minion** in a space in range. If you already have a Minion in play, instead move it up to 4.  
-**Effect:** Allies have +1 to all defensive rolls while within [Tier] of your Minion  
+**Effect:** The minion gains **Aura [Tier]**. You and your allies have +1 to all defensive rolls while in the aura.  
 
 ## Channel Will
 

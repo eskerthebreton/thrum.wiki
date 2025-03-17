@@ -6,7 +6,7 @@
 **Range:** 3  
 **Target:** One enemy  
 **Succeed:** Deal **Fatigue** equal to one plus the number of stacks of **Mark** on the target. If the target becomes incapacitated, clear all stacks of **Mark** and become **Hidden**. Otherwise, reduce their **Mark** by one.  
-**Effect:** You may move up to half your speed (round up) after this ability resolves, hit or miss. (Tier > 1: You may move an additional [Tier] spaces)  
+**Effect:** You may move up to half your speed (round up) (plus [Tier]-1 additional spaces) after this ability resolves, hit or miss.
 **Critical:** If the target becomes incapacitated, they retain half their stacks of **Mark** (round up). Otherwise, they retain all of them.  
 
 ## Study
@@ -18,7 +18,7 @@
 
 ## Flashbang
 
-**Type:** Action (Physical Attack)  
+**Type:** Action (Mental Attack)  
 **Range:** 3  
 **Target:** Area 2  
 **Succeed:** Deal **Stress**, and target gains +[Tier] **Blinded**.  

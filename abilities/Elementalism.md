@@ -13,7 +13,7 @@
 **Type:** Action (Terrain Effect)  
 **Range:** 4  
 **Target:** Area 3+[Tier]  
-**Effect:** Entering any space in the area costs +1 square of movement  
+**Effect:** The area is **Difficult Terrain**.
 **Overexert:** Whenever a character starts their turn in the area or enters it for the first time on a turn, roll Elementalism contested by their **Resilience**. If you succeed, they take **Fatigue**. At the start of your turn you may maintain this effect by paying the **Overexert** cost again.
 
 ## Unlimited Power

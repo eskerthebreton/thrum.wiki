@@ -1,6 +1,6 @@
 [Ability Lists](Ability-Lists)
 
-## Hack and Slash
+## Precision Slash
 
 **Type:** Action (Physical Attack)  
 **Range:** 1  
@@ -8,27 +8,27 @@
 **Succeed:** Deal **Fatigue**. The target gains +[Tier] **Bleed**.  
 **Critical:** The target gains +2[Tier] **Bleed** instead  
 
-## Bash
+## Pressure Points
 
 **Type:** Action (Physical Attack)  
 **Range:** 1  
 **Target:** One enemy  
 **Succeed:** Deal **Fatigue**. The target gains +[Tier] **Dazed**.  
-**Critical:** The target also gains +1 **Blinded**.
+**Critical:** The target also gains +1 **Vulnerable**.
 
-## Sweeping Attack
+## Whirling Slice
 
 **Type:** Action (Physical Attack)  
 **Range:** 1  
 **Target:** 1+[Tier] enemies within range  
 **Succeed:** Deal **Fatigue**  
 
-## Riposte
+## Parry and Riposte
 
 **Type:** Stance  
 **Range:** 1  
-**Trigger:** An enemy in range targets you with an ability that can be contested by Evasion  
-**Effect:** Roll Evasion. On a **Critical**, make a Physical Attack against the triggering enemy, dealing **Fatigue** on a success.
+**Trigger:** An enemy in range targets you with an attack.  
+**Effect:** You may contest using Bladecraft, resolving as with Resilience. On a **Critical**, make a Physical Attack against the triggering enemy, dealing **Fatigue** on a success.
 
 ## Pivot
 

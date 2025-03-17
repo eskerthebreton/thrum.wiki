@@ -1,8 +1,10 @@
 [Main Table of Contents](Home)
 
-## [Unarmed](Unarmed)
+## [Brawling](Brawling)
 
-## [Bladecraft](Bladecraft)
+## [Dueling](Dueling)
+
+## [Infusion](Infusion)
 
 ## [Archery](Archery)
 
@@ -10,10 +12,9 @@
 
 ## [Kineticism](Kineticism)
 
+## [Animism](Animism)
+
 ## [Mesmerism](Mesmerism)
 
 ## [Elementalism](Elementalism)
 
-## [Animism](Animism)
-
-## [Infusion](Infusion)
