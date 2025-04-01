@@ -1,11 +1,15 @@
 # THRUM
 
+[Main Table of Contents](Home)
+
 It wasn't an apocalypse so much as a steady process of appropriation. 
 Civic institutions were coopted by the corporations who seized control of infrastructure, replacing public law enforcement by contracted mercenaries. With no recognized government, commercial competition gave way to open violence, with everyone else caught in the middle. Some responded by trying to carve out and defend their slice of the pie. Others withdrew, whether to physical isolation or via mind-altering magic. Still others formed sects driven by ideology. But most are just trying to get through each day. Will you try to take advantage of the system? Will you retreat from it? Perhaps you'll align with one of the sects seeking revolution? Or will you forge your own path?
 
 ## What Is THRUM About?
 
 THRUM is designed with an urban fantasy setting in mind, where the Player Characters (PCs) stand out not on the basis of being destined "chosen ones" or because they are unusually powerful, but because they believe the world is worth fighting for. The word "thrum" refers to both a resonating background vibration of plucked strings, and to pieces of thread in weaving left behind after the main structure was removed. In music, thrumming can fade into the background or it can create forward momentum; in weaving, the thrum can be tossed aside, or it can be used to form something new.
+
+The default setting for THRUM has elements of various "-punk" genres, blending some dystopian political elements of Cyberpunk into a magic-infused Steampunk aesthetic -- think Mad Max in Ravnica, or Shadowrun without cyberspace. However, despite the dystopian environment, the intended tone is optimistic,  with the PCs working to spark hope that things can change for the better if people are willing to work together.
 
 ## Gameplay
 

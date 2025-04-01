@@ -2,14 +2,18 @@
 
 ## [Introduction](Introduction)
 
-## [Character Attributes](Character-Attributes)
+## Basic Mechanics
 
-## [Combat and Utility Arts](Combat-And-Utility-Arts)
+### [Character Attributes](Character-Attributes)
 
-## [Dice Rolls](Dice-Rolls)
+### [Combat and Utility Arts](Combat-And-Utility-Arts)
+
+### [Dice Rolls](Dice-Rolls)
 
 ## [Combat](Combat)
 
+## Making a Character
+
 ## [Character Creation and Progression](Character-Creation)
 
-## [Combat Abilities](Ability-Lists)
+### [Combat Abilities](Ability-Lists)
