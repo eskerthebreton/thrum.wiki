@@ -10,7 +10,14 @@
 
 ### [Dice Rolls](Dice-Rolls)
 
-## [Combat](Combat)
+## Combat
+
+### [Rules of Combat](Combat-Flow)
+
+### [Basic Abilities](Basic-Abilities)
+
+### [Conditions](Conditions)
+
 
 ## Making a Character
 

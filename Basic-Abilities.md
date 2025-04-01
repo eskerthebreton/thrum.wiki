@@ -1,4 +1,4 @@
-[Combat](Combat)
+[Main Table of Contents](Home)
 
 ## Basic Abilities
 
