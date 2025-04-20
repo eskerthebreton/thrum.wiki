@@ -18,7 +18,7 @@ Once GM and players have a consensus on the Arc objective, they should identify 
 
 ### Progress and Threat Clocks
 
-
+TODO
 
 ### Gambits
 
@@ -39,12 +39,13 @@ When a player tries to do something in a (non-combat) Scene that has a degree of
 7. The outcome is determined by the difference between the player's roll and the GM's roll. There are four relevant ranges, though not every roll needs to have different results for every range (this is determined by the GM's assessment of the **Risk Profile**)
 
 
-Player "Net Roll" |     Outcome       |  Description
-------------------|-------------------|--------------
-        5+        | Critical Success  |  The objective is achieved, with enhanced effect if the Gambit is **Powerful**, with no negative side effects    
-     +1 to +4     |     Success       |  The objective is achieved, with a concurrent drawback if the Gambit is **Costly**    
-     -4 to 0      |     Fumble        |  The objective is only achieved if the Gambit is **Controlled**, and the attempt backfires in some way    
-     -5 or less   | Critical Fumble   |  The objective is not achieved and backfires in some way, with a magnified consequence if the Gambit is **Risky**    
+Player "Net Roll" |     Outcome       |  Description  
+------------------|-------------------|--------------  
+        5+        | Critical Success  |  The objective is achieved, with enhanced effect if the Gambit is **Powerful**, with no negative side effects  
+     +1 to +4     |     Success       |  The objective is achieved, with a concurrent drawback if the Gambit is **Costly**  
+     -4 to 0      |     Fumble        |  The objective is only achieved if the Gambit is **Controlled**, and the attempt backfires in some way  
+     -5 or less   | Critical Fumble   |  The objective is not achieved and backfires in some way, with a magnified consequence if the Gambit is **Risky**  
+     
 
 #### Kinds of Consequences
 
