@@ -25,7 +25,7 @@ Like Combat Arts, the Utility Arts also have a primary and secondary **Specific 
 
 Art            | Primary  | Secondary | Function
 ---------------|----------|-----------|-----------
-Construction   |   MIG    |    END    | Creation and repair of static structures such as fortifications  
+Construction   |   MIG    |    END    | Creation and repair of static structures such as buildings and fortifications  
 Craft          |   FIN    |    END    | Creation and repair of portable items requiring fine motor control  
 Research       |   REA    |    END    | Obtaining relevant information and discovering new knowledge    
 Athletics      |   MIG    |    REF    | Feats of physical prowess such as breaking down barriers or leaping long distances  

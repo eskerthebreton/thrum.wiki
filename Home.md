@@ -18,9 +18,8 @@
 
 ### [Conditions](Conditions)
 
-
 ## Making a Character
 
-## [Character Creation and Progression](Character-Creation)
+### [Character Creation and Progression](Character-Creation)
 
 ### [Combat Abilities](Ability-Lists)
