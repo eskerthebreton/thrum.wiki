@@ -10,6 +10,10 @@
 
 ### [Dice Rolls](Dice-Rolls)
 
+## Narrative Play
+
+### [Narrative Mechanics](Narrative-Play)
+
 ## Combat
 
 ### [Rules of Combat](Combat-Flow)
@@ -23,3 +27,5 @@
 ### [Character Creation and Progression](Character-Creation)
 
 ### [Combat Abilities](Ability-Lists)
+
+### Utility Abilities (TBD)
