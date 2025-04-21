@@ -38,3 +38,9 @@ Civic institutions were coopted by the corporations who seized control of infras
 ### [Combat Abilities](Ability-Lists)
 
 ### Utility Abilities (TODO)
+
+## Allies and Adversaries
+
+### Faction Overview (TODO)
+
+### Combat Stat Blocks (TODO)
