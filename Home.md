@@ -43,4 +43,4 @@ Civic institutions were coopted by the corporations who seized control of infras
 
 ### Faction Overview (TODO)
 
-### Combat Stat Blocks (TODO)
+### [Combat Stat Blocks](Combat-Stat-Blocks)

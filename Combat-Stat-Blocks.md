@@ -1,20 +1,24 @@
 [Main Table of Contents](Home)
 
-## [Brawling](Brawling)
+TODO
 
-## [Dueling](Dueling)
+### Generic or Unaligned Enemies
 
-## [Infusion](Infusion)
+### Condottieri
 
-## [Archery](Archery)
+### Confederation
 
-## [Ninjutsu](Ninjutsu)
+### Brokers
 
-## [Kineticism](Kineticism)
+### Molokoi
 
-## [Animism](Animism)
+### Eremites
 
-## [Mesmerism](Mesmerism)
+### Extropians
 
-## [Elementalism](Elementalism)
+### Ketumati
+
+### The Gestalt
+
+### Mezzoramians
 
