@@ -2,6 +2,8 @@
 
 ## [Introduction](Introduction)
 
+## [Narrative Structures](Narrative-Play)
+
 ## Basic Mechanics
 
 ### [Character Attributes](Character-Attributes)
@@ -9,10 +11,6 @@
 ### [Combat and Utility Arts](Combat-And-Utility-Arts)
 
 ### [Dice Rolls](Dice-Rolls)
-
-## Narrative Play
-
-### [Narrative Mechanics](Narrative-Play)
 
 ## Combat
 
@@ -28,4 +26,4 @@
 
 ### [Combat Abilities](Ability-Lists)
 
-### Utility Abilities (TBD)
+### Utility Abilities (TODO)

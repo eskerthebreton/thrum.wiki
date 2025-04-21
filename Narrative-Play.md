@@ -18,7 +18,15 @@ Once GM and players have a consensus on the Arc objective, they should identify 
 
 ### Progress and Threat Clocks
 
-TODO
+Whereas Arc-level goals are explicitly broken down into subgoals, and Gambit-level goals are resolved in a single contested roll, Episode- and Scene-sized goals are too broad to resolve in a single Gambit, but may not always be explicitly decomposed into parts. For these "medium-sized" objectives, **Clocks** are a useful go-to tool. A "clock" mechanic first appeared in _Apocalypse World_, though _Forged in the Dark_ used the term differently, and THRUM's Clocks are ported more or less wholesale from the latter (to give credit where credit's due).
+
+The narrative **Clock** is an incredibly versatile tool to give a tangible representation of all sorts of narrative progression, on multiple time scales. The idea is that the GM defines some sort of event that the narrative is building toward, which could be desirable or undesirable -- the party finds the missing person they are searching for, say, or the armed bandits they are fleeing from catch up to them. Rather than define specific subgoals ahead of time, which can feel overly rigid, or having the event occur after some hidden conditions are met, which can feel arbitrary from the player perspective, the GM simply defines a **Clock** with a specified number of segments (usually somewhere between 4 and 12) representing how close the event is to happening, and as the party takes action, one or more segments are filled in. 
+
+This visible representation serves two main purposes. For one, it allows some details of the possible means to an end to be abstracted away. From a player perspective, this preserves their ability to pursue goals as they see fit rather than feeling like they need to check a prescribed set of boxes. From a GM perspective, they are freed from a sense of obligation to either plan out a set of possible branching paths ahead of time, while also avoiding creating an impression that they are simply improvising their way toward a predetermined conclusion. Secondly, giving the players a visible indicator of narrative progress helps create a concrete sense that their actions matter, while also helping to build drama and tension.
+
+One especially common and useful way to employ **Clocks** is to create a pair of clocks attached to a Scene or Episode, a **Progress Clock** representing the party's progress toward a goal, and a **Threat Clock** representing some sort of "failure state" or complication. As the players take actions, and especially as they engage in Gambits, one or the other or both clocks tick one or more segments, depending on the result. Ticking up a Threat Clock is often a reasonable "default consequence" for fumbled Gambits, though by no means the only one. 
+
+Note that it is not necessary for every action that impacts a clock to be a Gambit, i.e., not every meaningful action has to have a roll attached. Many Gambit rolls likely will have some impact on one or both of these clocks, but it is also completely reasonable for some player actions tick a clock segment without any roll involved.
 
 ### Gambits
 
@@ -49,13 +57,15 @@ Player "Net Roll" |     Outcome       |  Description
 
 #### Kinds of Consequences
 
-In some cases, the Risk associated with a Gambit may be purely narrative in nature, whereas in others a more specific mechanical Risk may be appropriate. These can also be mixed and matched.
+In some cases, the Consequence associated with a fumbled Gambit may be purely narrative in nature (new obstacles appear or opportunities evaporate), 
+whereas in others a more specific character-side mechanical result may be appropriate (loss of a resource or buff, a debuff). Or, if a narrative consequence is most appropriate but a specific in-fiction implication isn't apparent or desired, a **Threat Clock** might tick up. These can also be mixed and matched.
 
 Some (non-exhaustive) examples of kinds of Risk that might be attached to a Gambit:
 
 * A new obstacle presents itself between the party and its goals (possibly of a sort that the party has to react to immediately)
 * A previously available avenue of progress is foreclosed
 * The degree of opposition associated with some future gambits becomes greater
+* A **Threat Clock** ticks up
 * The party loses some **Lucre** or **Eunoia**
 * A **Downtime Buff** ends early
 * Certain subsequent player Gambit rolls receive a Bane for a period of time (no longer than until the next downtime)
