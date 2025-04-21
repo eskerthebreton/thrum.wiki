@@ -8,7 +8,7 @@
 
 ### [Gambits](Gambits)
 
-### [Resources and Reputation](Resources and Reputation)
+### [Resources and Reputation](Resources-and-Reputation)
 
 ## Basic Mechanics
 
