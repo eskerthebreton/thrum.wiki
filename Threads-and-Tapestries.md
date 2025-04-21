@@ -1,5 +1,3 @@
-## Narrative Threads and Tapestries
-
 [Main Table of Contents](Home)
 
 Narrative play consists of **Arcs**, **Episodes**, **Scenes** and **Gambits**.

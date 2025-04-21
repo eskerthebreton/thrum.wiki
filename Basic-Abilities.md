@@ -1,7 +1,5 @@
 [Main Table of Contents](Home)
 
-## Basic Abilities
-
 All characters have access to the following abilities in addition to the ones they choose during character creation or level-up.
 
 ### Basic Attack

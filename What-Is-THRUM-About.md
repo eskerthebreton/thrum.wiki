@@ -1,17 +1,15 @@
 [Main Table of Contents](Home)
 
-### What Is THRUM About?
-
 THRUM is designed with an urban fantasy setting in mind, where the Player Characters (PCs) stand out not on the basis of being destined "chosen ones" or because they are unusually powerful, but because they believe the world is worth fighting for. The word "thrum" refers to both a resonating background vibration of plucked strings, and to pieces of thread in weaving left behind after the main structure was removed. In music, thrumming can fade into the background or it can create forward momentum; in weaving, the thrum can be tossed aside, or it can be used to form something new.
 
 The default setting for THRUM has elements of various "-punk" genres, blending some dystopian political elements of Cyberpunk into a magic-infused Steampunk aesthetic -- think Mad Max in Ravnica, or Shadowrun minus the cyberspace. However, despite the dystopian environment, the intended tone is optimistic, with the PCs working to spark hope that things can change for the better if people are willing to work together. Of course, the party is always free to decide for themselves what they want to do with the cards fate dealt to them.
 
-#### Gameplay
+### Gameplay
 
 Grid-based tactical combat inspired by tabletop games like Dungeons and Dragons and Icon, as well as by video games like Wildermyth, Slay the Spire, and Into the Breach, forms one of the main components of THRUM's gameplay. The other component involves collaborative narrative-building that shares a number of elements with (and in some cases explicitly borrows from) _Powered by the Apocalypse_ and especially _Forged in the Dark_ games: Players will proactively work with the Game Master to construct the narrative, rather than being reactive participants, building the world and its denizens (Non-Playable Characters, or NPCs) as the game evolves. They roll dice to decide not _whether_ the narrative can move forward but _how_ it will. 
 
 Rather than selecting a class or playbook, players will build their characters in a more _a la carte_ fashion, selecting the abilities that constitute their moveset individually from various combat and utility disciplines. Combat abilities and noncombat abilities are separated, and never compete with each other for selection: at character creation and each level up, players choose (and/or upgrade) both combat and utility abilities, and the former can only be used during turn-based combat, while the latter can only be used outside of it. However, the two "sides" of a character are linked via attributes, which contribute to both combat and utility abilities.
 
-#### Using Your Own Setting
+### Using Your Own Setting
 
 The game system is flexible enough to accommodate alternate settings besides urban fantasy, and GMs and players are encouraged to experiment and reskin to their hearts' content. The biggest impact of the intended setting on gameplay comes from the factions, which are described as having motivations and tools that reference the setting; however the stat blocks can be divorced from this narrative if desired.
