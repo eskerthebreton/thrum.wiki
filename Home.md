@@ -2,7 +2,13 @@
 
 ## [Introduction](Introduction)
 
-## [Narrative Structures](Narrative-Play)
+## Narrative Play Structure
+
+### [Threads and Tapestries](Threads-and-Tapestries)
+
+### [Gambits](Gambits)
+
+### [Resources and Reputation](Resources and Reputation)
 
 ## Basic Mechanics
 
