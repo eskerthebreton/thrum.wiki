@@ -35,9 +35,9 @@ Civic institutions were coopted by the corporations who seized control of infras
 
 ### [Character Creation and Progression](Character-Creation)
 
-### [Combat Abilities](Ability-Lists)
+### [Combat Abilities](Combat-Abilities)
 
-### Utility Abilities (TODO)
+### [Utility Abilities (TBD)](Utility-Abilities)
 
 ## Allies and Adversaries
 

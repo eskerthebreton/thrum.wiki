@@ -23,3 +23,5 @@ Whenever they are not in active conflict, the PCs may elect to spend **Lucre** a
 #### Downtime Activities and Buffs
 
 Characters gain options for mechanically consequential Downtime Activities associated with individual Utility Arts. In some cases these can provide additional Lucre or Eunoia if successful; in others they provide a **Downtime Buff**, which is a benefit that lasts until the next period of Downtime or until some other event (such as certain failed Gambits) ends it early. The specific effect of a Downtime Buff is defined in the relevant ability.
+
+**Next:** [Character Attributes](Character-Attributes)

@@ -64,3 +64,4 @@ The END and FOC modifiers also determine a character's **Fatigue Tolerance** and
 
 All characters start with a Speed of 4, though some abilities may modify this.
 
+**Next:** [Combat and Utility Arts](Combat-And-Utility-Arts)

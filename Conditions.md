@@ -34,3 +34,5 @@ If X is reduced to 0 the status ends.
 **Scouted:** At the end of the affected character's turn, they gain **+1 Mark** and this effect ends. 
 
 **Mark X:** Does not have any inherent effect, but some offensive abilities behave differently against targets with this condition. Does not count as a status and unlike statuses this does not tick down on its own at the end of the affected character's turns.
+
+**Next:** [Character Creation and Progression](Character-Creation)

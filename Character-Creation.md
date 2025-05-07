@@ -45,3 +45,5 @@ Level | Gained                     | Cumulative Ability Points (Each Type)
   10  | +1 to an Art               |          8  
   11  | +1 to a Specific Attribute |          8  
   12  | +1 to an Art               |          9  
+
+**Next:** [Combat Abilities](Combat-Abilities)

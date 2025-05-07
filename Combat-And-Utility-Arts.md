@@ -35,4 +35,5 @@ Leadership     |   MIG    |    FOC    | Rallying groups to a cause or intimidati
 Influence      |   FIN    |    FOC    | Persuading or deceiving individuals by argument and/or performance  
 Problem-Solving|   REA    |    FOC    | Piecing together evidence, solving puzzles  
 
+**Next:** [Dice Rolls](Dice-Rolls)
 

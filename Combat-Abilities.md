@@ -18,3 +18,4 @@
 
 ## [Elementalism](Elementalism)
 
+**Next:** [Utility Abilities](Utility-Abilities)

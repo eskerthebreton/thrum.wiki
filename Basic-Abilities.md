@@ -63,3 +63,5 @@ All characters have access to the following abilities in addition to the ones th
 **Range:** 1  
 **Trigger:** An ally within range is targeted by an enemy  
 **Effect:** You may grant the ally +1 Boon on their defensive roll. If you do, end this stance.  
+
+**Next:** [Conditions](Conditions)

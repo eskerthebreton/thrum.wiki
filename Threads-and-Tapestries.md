@@ -31,3 +31,5 @@ This visible representation serves two main purposes. For one, it allows some de
 One especially common and useful way to employ **Clocks** is to create a pair of clocks attached to a Scene or Episode, a **Progress Clock** representing the party's progress toward a goal, and a **Threat Clock** representing some sort of "failure state" or complication. As the players take actions, and especially as they engage in Gambits, one or the other or both clocks tick one or more segments, depending on the result. Ticking up a Threat Clock is often a reasonable "default consequence" for fumbled Gambits, though by no means the only one. 
 
 Note that it is not necessary for every action that impacts a clock to be a Gambit, i.e., not every meaningful action has to have a roll attached. Many Gambit rolls likely will have some impact on one or both of these clocks, but it is also completely reasonable for some player actions tick a clock segment without any roll involved.
+
+**Next:** [Gambits](Gambits)

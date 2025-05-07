@@ -104,3 +104,4 @@ Incapacity ends if the corresponding load score (Fatigue/Stress) is reduced to z
 
 Although current Fatigue and Stress are relatively easy to reduce, diminished Tolerance scores can only be restored by an extended period convalescence or by powerful magic.
 
+**Next:** [Basic Abilities](Basic-Abilities)

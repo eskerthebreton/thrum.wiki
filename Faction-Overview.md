@@ -67,3 +67,5 @@ The **Gestalt** is a collective in the strongest sense of the word, claiming to 
 **Leverage: Ingenuity**  
 
 TBD
+
+**Next:** [Combat Stat Blocks](Combat-Stat-Blocks)
