@@ -13,3 +13,5 @@ Rather than selecting a class or playbook, players will build their characters i
 ### Using Your Own Setting
 
 The game system is flexible enough to accommodate alternate settings besides urban fantasy, and GMs and players are encouraged to experiment and reskin to their hearts' content. The biggest impact of the intended setting on gameplay comes from the factions, which are described as having motivations and tools that reference the setting; however the stat blocks can be divorced from this narrative if desired.
+
+**Next:** [Threads and Tapestries](Threads-and-Tapestries)
