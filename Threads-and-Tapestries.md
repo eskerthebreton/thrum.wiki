@@ -1,6 +1,6 @@
 [Main Table of Contents](Home)
 
-Narrative play consists of **Arcs**, **Episodes**, **Scenes** and **Gambits**.
+Narrative play in _The THRUM_ consists of **Arcs**, **Episodes**, **Scenes** and **Gambits**.
 
 A **Scene** has the usual meaning from fiction: it is a (usually) continguous span of time, unfolding in (usually) a single location, in which the characters interact with the environment, with non-playable characters (NPCs), and each other. In most scenes, the party will be trying to accomplish something specific. For example, they might be trying to find an item, escape from a jail cell, obtain a piece of information, persuade a certain NPC to help them, or defeat a group of enemies in combat. An **Episode** is a sequence of scenes in which the Player Characters (PCs) are pursuing a goal or collection of related goals with a meaningful level of risk. Generally speaking an episode should correspond approximately to one session at the table, though the natural narrative boundaries may not line up perfectly. Finally an **Arc** is a larger narrative structure consisting of a sequence of related episodes with an overarching goal which is substantial enough that achieving or failing to achieve it will have a noticeable impact on the world and/or the party's relationship with one or more factions in it.  
 
