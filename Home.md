@@ -5,7 +5,7 @@ Civic institutions were coopted by the corporations who seized control of infras
 
 ## Introduction
 
-### [What is _The THRUM_ About?](What-Is-THRUM-About)
+### [What is _The THRUM_ About?](What-Is-The-THRUM-About)
 
 ## Narrative Play Structure
 
