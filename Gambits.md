@@ -49,4 +49,4 @@ By default, a Gambit succeeds if the player roll exceeds the opposition roll, an
 3. If the Gambit is **Controlled**, then the objective can be achieved even on a normal (non-critical) fumble, albeit with a cost.
 4. If the Gambit is **Risky**, then a Critical Failure results in an amplified version of the consequence of failure.
 
-**Next:** [Resources and Reputation](Resources and Reputation)
+**Next:** [Resources and Reputation](Resources-and-Reputation)
