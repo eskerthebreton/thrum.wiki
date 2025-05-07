@@ -41,6 +41,6 @@ Civic institutions were coopted by the corporations who seized control of infras
 
 ## Allies and Adversaries
 
-### Faction Overview (TODO)
+### [Faction Overview](Faction-Overview)
 
 ### [Combat Stat Blocks](Combat-Stat-Blocks)
