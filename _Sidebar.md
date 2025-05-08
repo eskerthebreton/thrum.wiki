@@ -1,6 +1,6 @@
 ## Introduction
 
-### [The THRUM: Remains](Home)
+### [The THRUM: Remains](The-THRUM:-Remains)
 
 ## Narrative Play Structure
 
