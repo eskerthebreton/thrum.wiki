@@ -38,9 +38,10 @@ The ability to synthesize information and predict the consequences of actions. G
 
 The force of a character's mental resolve. The primary attribute governing one's ability to resist mental manipulation or fatigue. The secondary attribute for the magical disciplines concerned with energy and souls, and of the non-combat disciplines of reconnaissance and problem solving.
 
-### Defenses
+## Defenses
 
-Each of the three "passive" attributes are associated with a mode of self-defense, as follows.
+Each of the three "passive" attributes are associated with a mode of self-defense. Defensive modifiers are not added to directly, but are directly inherited from one of the three "passive" attributes 
+(**END**, **REF**, and **FOC**) as follows.
 
 ### Resilience (END)
 
@@ -55,8 +56,6 @@ Avoiding damaging effects by moving out of the way
 Resisting mental drain or coercion
 
 ## Defensive Modifiers and Tolerance
-
-Defensive modifiers are not added to directly, but are directly inherited from one of the three "passive" attributes (**END**, **REF**, and **FOC**).
 
 The END and FOC modifiers also determine a character's **Fatigue Tolerance** and **Stress Tolerance** respectively (see Incapacity and Death), which start out equal to 10 plus the corresponding modifier. There is no corresponding tolerance score related to Reflex; instead, Reflex contributes to reaction time via **Initiative** (see Rounds, Turns and Actions).
 
