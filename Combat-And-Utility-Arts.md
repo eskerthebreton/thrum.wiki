@@ -2,7 +2,7 @@
 
 The special actions characters take during play are organized into **Combat Arts** for use during violent conflict, and **Utility Arts**, used the rest of the time. Both combat and utility arts are linked to a **Primary Attribute**, which is one of the three active Specific Attributes, and a **Secondary Attribute**, one of the three reactive/passive Specific Attributes. A character's facility with an art is influenced by both of its corresponding attributes, though the active attribute has a greater influence.
 
-### Combat Arts
+## Combat Arts
 
 The nine combat arts are listed here along with their primary and secondary associated **Specific Attributes** power profiles, and signature mechanics.
 
@@ -19,7 +19,7 @@ Mesmerism    |  FIN    |    FOC    | Low-Mid  | Moderate|  Moderate   | Mid-High
 Elementalism |  REA    |    FOC    |   High   |   Low   |  Moderate   | Moderate| Area of Effect Damage, Damage over Time  
 
 
-### Utility Arts
+## Utility Arts
 
 Like Combat Arts, the Utility Arts also have a primary and secondary **Specific Attribute** associated with them. These are listed here.
 

@@ -23,7 +23,7 @@ Player Net Roll |     Outcome       |  Description
 -4 to 0      |     Fumble        |  The objective is only achieved if the Gambit is **Controlled**, and the attempt backfires in some way  
 -5 or less   | Critical Fumble   |  The objective is not achieved and backfires in some way, with a magnified consequence if the Gambit is **Risky**  
      
-### Kinds of Consequences
+## Kinds of Consequences
 
 In some cases, the Consequence associated with a fumbled Gambit may be purely narrative in nature (new obstacles appear or opportunities evaporate), 
 whereas in others a more specific character-side mechanical result may be appropriate (loss of a resource or buff, a debuff). Or, if a narrative consequence is most appropriate but a specific in-fiction implication isn't apparent or desired, a **Threat Clock** might tick up. These can also be mixed and matched.
@@ -38,7 +38,7 @@ Some (non-exhaustive) examples of kinds of Risk that might be attached to a Gamb
 * A **Downtime Buff** ends early
 * Certain subsequent player Gambit rolls receive a Bane for a period of time (no longer than until the next downtime)
 
-### Risk Profile
+## Risk Profile
 
 Establishing the Risk Profile associated with a Gambit involves deciding which (if any) of four properties apply to the Gambit. These four properties can be combined in any manner to give mechanical expression to the narrative nature of the Gambit.
 

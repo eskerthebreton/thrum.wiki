@@ -1,38 +1,62 @@
 [Main Table of Contents](Home)
 
-### Statuses
+## Statuses
 
 Some statuses have a parameter X. When a character is affected by one of these statuses, reduce X by 1 at the end of each of their turns after any other "end of turn" effects resolve. 
 If X is reduced to 0 the status ends.
 
-**Vulnerable X:** When the affected character takes **Fatigue** or **Stress**, they take an additional X **Fatigue** or **Stress** (respectively) and this status ends.
+### Vulnerable X
 
-**Slowed X:** Affected character has -2 Speed and cannot take stances.
+When the affected character takes **Fatigue** or **Stress**, they take an additional X **Fatigue** or **Stress** (respectively) and this status ends.
 
-**Bleed X:** At the start of the affected character's turn, they must roll against their Fatigue Tolerance as if from taking Fatigue.
+### Slowed X 
 
-**Dazed X:** The affected character has **+1 Bane** on all defensive rolls.
+Affected character has -2 Speed and cannot take stances.
 
-**Blinded X:** Abilities used by the affected character have their range halved (rounded up) and attacks targeting enemies in nonadjacent spaces are at **+1 Bane**.
+### Bleed X
 
-**Burning:** The affected character takes **Fatigue** at the end of their turn and then end this status. They may forego their normal **Move** or take the **Recover** action to end the status without taking Fatigue.
+At the start of the affected character's turn, they must roll against their Fatigue Tolerance as if from taking Fatigue.
 
-**Immobilized:** Affected character cannot move except via teleportation or being moved by another effect.
+### Dazed X
 
-**Disoriented:** When the affected character tries to move to an adjacent space, they must roll 2d6. On a result of 7 they move as intended and this effect ends. If the result is greater than 7, count a number of spaces clockwise around them equal to the difference beginning with the intended destination as the first space. They move instead to the resulting space (so, on an 8 they move to the intended position). If the result is less than 7, instead proceed similarly counterclockwise.
+The affected character has **+1 Bane** on all defensive rolls.
 
-**Stunned:** The affected character can Move, Act or take a Stance on their turn, but only one. At the end of their turn, this effect ends.
+### Blinded X
 
-### Buffs
+Abilities used by the affected character have their range halved (rounded up) and attacks targeting enemies in nonadjacent spaces are at **+1 Bane**.
 
-**Hidden:** Abilities targeting the affected character have their range halved (rounded up) and abilities targeting them from nonadjacent spaces are at **+1 Bane**. The condition ends if the affected character targets an enemy with any ability or is targeted by an enemy from an ajdacent space.
+### Burning 
 
-**Hastened:** Affected character has +2 Speed and **+1 Boon** on **REF** rolls
+The affected character takes **Fatigue** at the end of their turn and then end this status. They may forego their normal **Move** or take the **Recover** action to end the status without taking Fatigue.
 
-### Other Conditions
+### Immobilized 
 
-**Scouted:** At the end of the affected character's turn, they gain **+1 Mark** and this effect ends. 
+Affected character cannot move except via teleportation or being moved by another effect.
 
-**Mark X:** Does not have any inherent effect, but some offensive abilities behave differently against targets with this condition. Does not count as a status and unlike statuses this does not tick down on its own at the end of the affected character's turns.
+### Disoriented 
+
+When the affected character tries to move to an adjacent space, they must roll 2d6. On a result of 7 they move as intended and this effect ends. If the result is greater than 7, count a number of spaces clockwise around them equal to the difference beginning with the intended destination as the first space. They move instead to the resulting space (so, on an 8 they move to the intended position). If the result is less than 7, instead proceed similarly counterclockwise.
+
+### Stunned The affected character can Move, Act or take a Stance on their turn, but only one. At the end of their turn, this effect ends.
+
+## Buffs
+
+### Hidden 
+
+Abilities targeting the affected character have their range halved (rounded up) and abilities targeting them from nonadjacent spaces are at **+1 Bane**. The condition ends if the affected character targets an enemy with any ability or is targeted by an enemy from an ajdacent space.
+
+### Hastened 
+
+Affected character has +2 Speed and **+1 Boon** on **REF** rolls
+
+## Other Conditions
+
+### Scouted 
+
+At the end of the affected character's turn, they gain **+1 Mark** and this effect ends. 
+
+### Mark X 
+
+Does not have any inherent effect, but some offensive abilities behave differently against targets with this condition. Does not count as a status and unlike statuses this does not tick down on its own at the end of the affected character's turns.
 
 **Next:** [Character Creation and Progression](Character-Creation)

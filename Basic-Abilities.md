@@ -2,6 +2,8 @@
 
 All characters have access to the following abilities in addition to the ones they choose during character creation or level-up.
 
+## Actions
+
 ### Basic Attack
 
 **Type:** Action (Physical Attack)  
@@ -34,6 +36,8 @@ All characters have access to the following abilities in addition to the ones th
 **Range:** 1  
 **Target:** One enemy who is **Incapacitated**  
 **Effect:** The enemy is removed from combat
+
+## Stances
 
 ### Brace
 
