@@ -40,13 +40,16 @@ Some (non-exhaustive) examples of kinds of Risk that might be attached to a Gamb
 
 ## Risk Profile
 
-Establishing the Risk Profile associated with a Gambit involves deciding which (if any) of four properties apply to the Gambit. These four properties can be combined in any manner to give mechanical expression to the narrative nature of the Gambit.
+By default, a Gambit succeeds if the player roll exceeds the opposition roll, and fails with a negative consequence otherwise. However the **Risk Profile** can change this.
 
-By default, a Gambit succeeds if the player roll exceeds the opposition roll, and fails with a negative consequence otherwise.
+Establishing the Risk Profile associated with a Gambit involves deciding which (if any) of four properties apply to the Gambit. Each property modifies one of the four outcome categories of the gambit roll.
+These properties can be combined in any manner to give mechanical expression to the narrative nature of the Gambit.
 
-1. If the Gambit is **Powerful**, then a Critical Success results in the player achieving amplified version of the Gambit's goal
-2. If the Gambit is **Costly**, then even a normal (non-critical) Success comes at a cost.
-3. If the Gambit is **Controlled**, then the objective can be achieved even on a normal (non-critical) fumble, albeit with a cost.
-4. If the Gambit is **Risky**, then a Critical Failure results in an amplified version of the consequence of failure.
+Property   | Effect
+-----------|--------
+Powerful   | A Critical Success results in the player achieving amplified version of the Gambit's goal  
+Costly     | Even a normal (non-critical) Success comes at a cost  
+Controlled | The objective can be achieved even on a normal (non-critical) fumble, albeit with a cost  
+Risky      | A Critical Failure results in an amplified version of the consequence of failure  
 
 **Next:** [Resources and Reputation](Resources-and-Reputation)
