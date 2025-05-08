@@ -1,7 +1,3 @@
-## Introduction
-
-### [What is _The THRUM_ About?](What-Is-The-THRUM-About)
-
 ## Narrative Play Structure
 
 ### [Threads and Tapestries](Threads-and-Tapestries)
