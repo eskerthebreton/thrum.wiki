@@ -16,9 +16,11 @@ Day to day existence is stressful and conflict is common. From time to time, the
 
 Whenever they are not in active conflict, the PCs may elect to spend **Lucre** and **Eunoia** in any combination as follows
 
-**1 unit (Modest Conditions):** Each PC recovers 1 lost Fatigue and Stress tolerance, and may engage in a **Downtime Activity** at **+1 Bane**.  
-**2 units (Standard Conditions):** Each PC recovers 3 lost Fatigue and Stress tolerance, and may engage in a **Downtime Activity**.  
-**3 units (Luxury Conditions):** Each PC recovers all lost Fatigue and Stress tolerance, and may engage in a **Downtime Activity** at **+1 Boon**.  
+Downtime Conditions | Cost (Lucre and/or Eunoia) | Benefit (per PC)
+--------------------|----------------------------|-----------------
+Modest              |   1                        | Recovers 1 Fatigue and Stress tolerance, and engage in a **Downtime Activity** at **+1 Bane**   
+Standard            |   2                        | Recover 3 lost Fatigue and Stress tolerance and engage in a **Downtime Activity**  
+Luxury              |   3                        | Recover all lost Fatigue and Stress tolerance, and engage in a **Downtime Activity** at **+1 Boon**  
 
 ### Downtime Activities and Buffs
 
