@@ -1,20 +1,25 @@
 [Main Table of Contents](Home)
 
-When a player tries to do something in a (non-combat) Scene that has a degree of risk involved, they make a **Gambit**. The process for resolving a Gambit involves the following steps:
+When a player tries to do something in a (non-combat) Scene that has a degree of risk involved, they make a **Gambit**. 
 
-1. The player decides what Approach they are taking to try to achieve their objective. Often this will simply consist of identifying a Utility Art in general terms. For instance, to try to get past a guard, a player might declare that they are using **Influence** to talk their way past, **Stealth** to sneak past, **Problem-Solving** to identify a blind spot, **Athletics** to scale a wall, etc.
+## Gambit Process
 
-2. Based on the player's chosen approach, the GM determines the **Opposition**, potential negative **Consequences** associated with the approach, the **Risk Profile**, as well as the applicability (if any) of the party's **Renown** and/or **Infamy** with relevant factions. The degree of Opposition determines the modifier added to the GM's "environment" roll, and the Risk Profile determines under what conditions "success with a cost" might occur, and whether a critical fumble and/or critical success would amplify the result. Details about Consequences and Risk Profile are described below.
+The process for resolving a Gambit involves the following steps:
 
-3. The player decides whether to go through with the attempt as proposed, based on the opposition and risk. There is no penalty to deciding to back out at this point.
+1. **Approach:** The player decides what Approach they are taking to try to achieve their objective. Often this will simply consist of identifying a Utility Art in general terms. For instance, to try to get past a guard, a player might declare that they are using **Influence** to talk their way past, **Stealth** to sneak past, **Problem-Solving** to identify a blind spot, **Athletics** to scale a wall, etc.
 
-4. If they do decide to proceed, then they declare the use of any special abilities that need to be declared before the relevant rolls take place.
+2. **Position:** Based on the player's chosen approach, the GM determines the **Opposition**, potential negative **Consequences** associated with the approach, the **Risk Profile**, as well as the applicability (if any) of the party's **Renown** and/or **Infamy** with relevant factions. The degree of Opposition determines the modifier added to the GM's "environment" roll, and the Risk Profile determines under what conditions "success with a cost" might occur, and whether a critical fumble and/or critical success would amplify the result. Details about Consequences and Risk Profile are described below.
 
-5. The GM rolls 2d6 and adds the modifier communicated based on the **Opposition**, applying the effect of any relevant player abilities and, if applicable, adding the party's **Infamy** with any relevant faction. If the player has any abilities that can influence the opposing roll after it occurs, they can use them here as well.
+3. **Commitment:** The player decides whether to go through with the attempt as proposed, based on the opposition and risk. There is no penalty to deciding to back out at this point. If they do decide to proceed, then they declare the use of any **Proactive Gambit Modifier**s they want to use.
 
-6. The player makes their roll based on the approach they declared, applying the effect of any previously declared ability before the roll, and potentially declaring the use of additional abilities that can influence the result after the roll. In addition to the player's inherent modifier associated with the relevant Art, the party's **Renown** and/or **Infamy** with a relevant faction might be added here as well. (Note that Infamy sometimes adds to the opposing roll and sometimes to the player roll, depending on the nature of the interaction)
+4. **Resolution:** The resolution of the Gambit involves the following substeps in order:
 
-7. The outcome is determined by the difference between the player's roll and the GM's roll. There are four relevant ranges, though not every roll needs to have different results for every range (this is determined by the GM's assessment of the **Risk Profile**)
+    a. The GM rolls 2d6 and adds the modifier communicated based on the **Opposition**, applying any relevant **Proactive Gambit Modifiers** and faction **Infamy**
+    b. The player uses any **Reactive Gambit Modifiers** they wish to use to influence the opposing roll after the fact.
+    c. The player makes their roll based on the approach they declared, applying declared **Proactive Gambit Modifiers**, and applicable **Renown** and **Infamy**
+    d. The player uses and **Reactive Gambit Modifiers** they wish to use to influence their own roll after the fact.
+
+The outcome is determined by the difference between the player's roll and the GM's roll. There are four relevant ranges, though not every roll needs to have different results for every range (this is determined by the GM's assessment of the **Risk Profile**)
 
 Player Net Roll |     Outcome       |  Description
 ----------------|-------------------|---------------------------
@@ -23,7 +28,7 @@ Player Net Roll |     Outcome       |  Description
 -4 to 0      |     Fumble        |  The objective is only achieved if the Gambit is **Controlled**, and the attempt backfires in some way  
 -5 or less   | Critical Fumble   |  The objective is not achieved and backfires in some way, with a magnified consequence if the Gambit is **Risky**  
      
-## Kinds of Consequences
+## Consequences
 
 In some cases, the Consequence associated with a fumbled Gambit may be purely narrative in nature (new obstacles appear or opportunities evaporate), 
 whereas in others a more specific character-side mechanical result may be appropriate (loss of a resource or buff, a debuff). Or, if a narrative consequence is most appropriate but a specific in-fiction implication isn't apparent or desired, a **Threat Clock** might tick up. These can also be mixed and matched.
@@ -32,11 +37,11 @@ Some (non-exhaustive) examples of kinds of Risk that might be attached to a Gamb
 
 * A new obstacle presents itself between the party and its goals (possibly of a sort that the party has to react to immediately)
 * A previously available avenue of progress is foreclosed
-* The degree of opposition associated with some future gambits becomes greater
+* The degree of opposition or elements of the risk profile associated with some future gambits become less favorable
 * A **Threat Clock** ticks up
 * The party loses some **Lucre** or **Eunoia**
 * A **Downtime Buff** ends early
-* Certain subsequent player Gambit rolls receive a Bane for a period of time (no longer than until the next downtime)
+* Certain subsequent player Gambit rolls (such as those associated with a specific Art, or those in a certain type of circumstance) receive **+1 Bane** for a period of time (no longer than until the next downtime)
 
 ## Risk Profile
 

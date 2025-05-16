@@ -18,9 +18,9 @@ Whenever they are not in active conflict, the PCs may elect to spend **Lucre** a
 
 Downtime Conditions | Cost (Lucre and/or Eunoia) | Benefit (per PC)
 --------------------|----------------------------|-----------------
-Modest              |   1                        | Recovers 1 Fatigue and Stress tolerance, and engage in a **Downtime Activity** at **+1 Bane**   
-Standard            |   2                        | Recover 3 lost Fatigue and Stress tolerance and engage in a **Downtime Activity**  
-Luxury              |   3                        | Recover all lost Fatigue and Stress tolerance, and engage in a **Downtime Activity** at **+1 Boon**  
+Modest              |   1                        | Recovers 1 Fatigue and Stress tolerance, 1 Effort, and engage in a **Downtime Activity** at **+1 Bane**   
+Standard            |   2                        | Recover 3 lost Fatigue and Stress tolerance, 2 Effort, and engage in a **Downtime Activity**  
+Luxury              |   3                        | Recover all lost Fatigue and Stress tolerance and all Effort, and engage in a **Downtime Activity** at **+1 Boon**  
 
 ### Downtime Activities and Buffs
 

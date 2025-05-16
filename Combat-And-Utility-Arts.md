@@ -25,15 +25,15 @@ Like Combat Arts, the Utility Arts also have a primary and secondary **Specific 
 
 Art            | Primary  | Secondary | Function
 ---------------|----------|-----------|-----------
-Construction   |   MIG    |    END    | Creation and repair of static structures such as buildings and fortifications  
+Struction      |   MIG    |    END    | Creation, repair and destruction of static structures such as buildings and fortifications  
 Craft          |   FIN    |    END    | Creation and repair of portable items requiring fine motor control  
-Research       |   REA    |    END    | Obtaining relevant information and discovering new knowledge    
-Athletics      |   MIG    |    REF    | Feats of physical prowess such as breaking down barriers or leaping long distances  
+Reconnaissance |   REA    |    END    | Gathering information through direct observation  
+Athletics      |   MIG    |    REF    | Feats of physical prowess such jumping long distances, maintaining poise  
 Stealth        |   FIN    |    REF    | Moving without being detected, blending in to a crowd  
-Reconnaissance |   REA    |    REF    | Gathering information through observation  
+Problem-Solving|   REA    |    REF    | Piecing together evidence, solving puzzles  
 Leadership     |   MIG    |    FOC    | Rallying groups to a cause or intimidating them into submission  
 Influence      |   FIN    |    FOC    | Persuading or deceiving individuals by argument and/or performance  
-Problem-Solving|   REA    |    FOC    | Piecing together evidence, solving puzzles  
+Research       |   REA    |    FOC    | Obtaining archival information and synthesizing new knowledge    
 
 **Next:** [Dice Rolls](Dice-Rolls)
 
