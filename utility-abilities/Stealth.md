@@ -24,10 +24,10 @@
 
 ## Cover Their Tracks
 
-**Type:** Downtime Buff
+**Type:** Downtime Activity
 **Success:** Whenever an ally makes a Stealth gambit, they add your Reflex modifier to the roll
 
 ## Lurker
 
-**Type:** Downtime Buff
+**Type:** Downtime Activity
 **Success:** When combat begins you may position yourself anywhere on the battlefield. If you place yourself outside the designated deployment zone, end this buff.

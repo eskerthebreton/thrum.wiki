@@ -30,10 +30,10 @@ Everyone has access to all of the following universal abilities without needing 
 
 ## Meditate
 
-**Type:** Downtime Buff  
+**Type:** Downtime Activity  
 **Succeed:** While this Buff is active, you may use the **Push** or **Help** modifier without expending effort. If you do, end this buff.  
 
 ## Practice
 
-**Type:** Downtime Buff  
+**Type:** Downtime Activity  
 **Succeed:** Choose one Utility Art. You have **+1 Boon** on all Gambit rolls using that art while this buff is active.

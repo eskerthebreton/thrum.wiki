@@ -1,4 +1,4 @@
-[Ability Lists](Ability-Lists)
+[Combat Ability Lists](Combat-Abilities)
 
 ## Fire Burst
 
