@@ -16,8 +16,9 @@
 
 **Type:** Passive  
 **Effect:** Whenever you are outdoors and you make a Reconnassaince Gambit to observe something in the distance, choose one of the following:  
-    * The Risk Profile is treated as if you were half the distance away
-    * It becomes **Powerful**
+
+  * The Risk Profile is treated as if you were half the distance away
+  * It becomes **Powerful**
 
 ## Forensic Specialist
 
@@ -27,11 +28,12 @@
 ## Due Diligence
 
 **Type:** Downtime Activity  
-**Success:** You learn a piece of useful information about your current or next Arc objective. Choose one of the following  
-    * You overhear something about a specific NPC. The party gains one of **+1 Boon**, **Controlled** or **Powerful** on **Influence** Gambits involving them (based on the nature of the information)
-    * You discover a hidden route or entrance to a specified location. Fill in one segment on a Progress Clock involving reaching that location (representing a more efficient path), 
+**Success:** You learn a piece of useful information about your current or next Arc objective. Choose one of the following:  
+
+  * You overhear something about a specific NPC. The party gains one of **+1 Boon**, **Controlled** or **Powerful** on **Influence** Gambits involving them (based on the nature of the information)
+  * You discover a hidden route or entrance to a specified location. Fill in one segment on a Progress Clock involving reaching that location (representing a more efficient path), 
       or add one to an associated Threat Clock (representing a safer one).
-    * You gain advance knowledge of an obstacle or hazard. When you or an ally attempts any Gambit to overcome it, it loses the **Risky** property if it had it; otherwise, it becomes **Controlled**.
+  * You gain advance knowledge of an obstacle or hazard. When you or an ally attempts any Gambit to overcome it, it loses the **Risky** property if it had it; otherwise, it becomes **Controlled**.
 
 ## Dream Insight
 
