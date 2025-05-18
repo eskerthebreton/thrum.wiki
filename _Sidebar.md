@@ -32,7 +32,7 @@
 
 ### [Combat Abilities](Combat-Abilities)
 
-### [Utility Abilities (TBD)](Utility-Abilities)
+### [Utility Abilities](Utility-Abilities)
 
 ## Allies and Adversaries
 

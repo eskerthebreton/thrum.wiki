@@ -20,8 +20,7 @@ Some Gambit Modifers are designated as **Proactive**, which means their use need
 
 ## Universal Abilities
 
-Most Utility Abilities are organized into Arts just like Combat Abilities are. These are selected by a PC during character creation or level-up. A few abilities are available to everyone at any time without needing to spend character creation or level-up picks on them. These are listed in the [Universal-Abilities](Universal-Abilities) section. Universal Abilities that grant Downtime Buffs are resolved using the character's highest Utility Art modifier.
-
+Most Utility Abilities are organized into Arts just like Combat Abilities are. These are selected by a PC during character creation or level-up. A few abilities are available to everyone at any time without needing to spend character creation or level-up picks on them. These are listed in the [Universal-Abilities](Universal-Abilities) section. Universal Abilities that involve Downtime Activities are resolved using the character's highest Utility Art modifier.
 
 ## [Universal Abilities](Universal-Abilities)
 
@@ -31,16 +30,16 @@ Most Utility Abilities are organized into Arts just like Combat Abilities are. T
 
 ## [Research](Research)
 
-## [Athletics](Athletics)
+## [Athletics (TBD)](Athletics)
 
 ## [Stealth](Stealth)
 
 ## [Reconnaissance](Reconnaissance)
 
-## [Leadership](Leadership)
+## [Leadership (TBD)](Leadership)
 
-## [Influence](Influence)
+## [Influence (TBD)](Influence)
 
-## [Problem Solving](Problem-Solving)
+## [Problem Solving (TBD)](Problem-Solving)
 
 **Next:** [Faction Overview](Faction-Overview)

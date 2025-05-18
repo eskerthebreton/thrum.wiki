@@ -1,7 +1,26 @@
+## Quickfingered
+
+**Type:** Gambit Modifier (Proactive)  
+**Circumstance:** You attempt a Gambit that involves an act of time-sensitive manual precision, such as stitching a wound, picking a pocket, manipulating a deck of cards, or playing a musical instrument  
+**Effort Cost:** 1  
+**Effect:** You can make the Gambit **Controlled** or **Powerful**. You can use this modifier twice on the same Gambit to add both properties.  
+
+## Do It With Flare
+
+**Type:** Gambit Modifier (Reactive)  
+**Circumstance:** You get a critical success on a Powerful Gambit using Craft in front of NPC witnesses  
+**Uses/Cooldown:** 1/Episode
+**Effect:** The party gains +1 Eunoia
+
 ## Mechanically-Minded
 
 **Type:** Passive  
 **Effect:** When you attempt a Gambit to understand or intervene in the operation of something with moving parts (such as a machine or lock), it is **Controlled** and **Powerful**  
+
+## Utility Belt
+
+**Type:** Passive  
+**Effect:** When you use **Intercede** to mitigate or prevent consequences of a physical nature, it costs only 1 Effort
 
 ## Assistive Technology
 

@@ -27,13 +27,13 @@ Art            | Primary  | Secondary | Function
 ---------------|----------|-----------|-----------
 Struction      |   MIG    |    END    | Creation, repair and destruction of static structures such as buildings and fortifications  
 Craft          |   FIN    |    END    | Creation, repair, and use of portable items; fine motor control  
-Reconnaissance |   REA    |    END    | Gathering information through direct observation  
+Research       |   REA    |    END    | Obtaining archival information and synthesizing new knowledge    
 Athletics      |   MIG    |    REF    | Feats of physical prowess such jumping long distances, maintaining poise; gross motor control  
 Stealth        |   FIN    |    REF    | Moving without being detected, blending in to a crowd  
 Problem-Solving|   REA    |    REF    | Piecing together evidence, solving puzzles  
 Leadership     |   MIG    |    FOC    | Rallying groups to a cause or intimidating them into submission  
 Influence      |   FIN    |    FOC    | Persuading or deceiving individuals by argument and/or performance  
-Research       |   REA    |    FOC    | Obtaining archival information and synthesizing new knowledge    
+Reconnaissance |   REA    |    FOC    | Gathering information through direct observation  
 
 **Next:** [Dice Rolls](Dice-Rolls)
 

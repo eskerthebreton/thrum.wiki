@@ -1,18 +1,17 @@
-## Incognito
+## Silent Pursuit
 
 **Type:** Gambit Modifier (Proactive)
-**Circumstance:** You attempt any Gambit in which you are adversely impacted by the party's Infamy with a faction
-**Uses/Cooldown:** 1/Arc for that faction
-**Effect:** Ignore the impact of Infamy for that Gambit
+**Circumstance:** You attempt a Gambit to follow someone undetected
+**Effort Cost:** 1
+**Effect:** Choose 1: Gain **+2 Boons**, or the Gambit becomes **Powerful** and loses **Risky**
 
 ## Now You Don't
 
 **Type:** Gambit Modifier (Reactive)
-**Circumstance:** You Fumble a Stealth Gambit, Succeed on a Costly Stealth Gambit, or Critically Fumble a Risky Gambit
 **Uses/Cooldown:** 1/Episode
-**Effect:** You may ignore the negative consequence if it is not a Critical Fumble. If the Gambit was Risky and you Critical Fumble, treat it as a normal Fumble instead.
+**Effect:** You can apply the **Intercede** ability to your own Stealth Gambit without spending Effort
 
-## One Among Many
+## I Am No One
 
 **Type:** Passive
 **Effect:** You have **+1 Boon** on Stealth Gambits you make in any scene where the party is outnumbered by nonhostile NPCs
@@ -25,9 +24,9 @@
 ## Cover Their Tracks
 
 **Type:** Downtime Activity
-**Success:** Whenever an ally makes a Stealth gambit, they add your Reflex modifier to the roll
+**Success:** Your Stealth Gambits made to reach a location undetected apply to the whole party provided the location is known when this activity is taken.
 
-## Lurker
+## Master of Disguise
 
 **Type:** Downtime Activity
-**Success:** When combat begins you may position yourself anywhere on the battlefield. If you place yourself outside the designated deployment zone, end this buff.
+**Success:** Designate a faction. You disguise the party as generic members of that faction while this effect persists. The party's own renown and infamy do not apply to Gambits while this effect is active, and are replaced by modifiers appropriate to relationships with the designated faction. Any Eunoia earned while this effect is active must be expended before it ends.
