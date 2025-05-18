@@ -17,7 +17,7 @@
 **Type:** Passive  
 **Effect:** Whenever you are outdoors and you make a Reconnassaince Gambit to observe something in the distance, choose one of the following:  
 
-  * The Risk Profile is treated as if you were half the distance away
+  * The Opposition is treated as if you were half the distance away
   * It becomes **Powerful**
 
 ## Forensic Specialist

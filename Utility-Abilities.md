@@ -38,7 +38,7 @@ Most Utility Abilities are organized into Arts just like Combat Abilities are. T
 
 ## [Leadership (TBD)](Leadership)
 
-## [Influence (TBD)](Influence)
+## [Influence](Influence)
 
 ## [Problem Solving (TBD)](Problem-Solving)
 

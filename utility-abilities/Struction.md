@@ -30,6 +30,7 @@
 
 **Type:** Downtime Activity  
 **Success:** Treat the quality of your downtime accommodations as one tier higher. If it is already a luxury accommodation, the party (re)gains 1 Eunoia.  
+**Special:** This activity should be resolved before allies' downtime activities, as it affects their rolls
 
 ## No Place Like It
 
