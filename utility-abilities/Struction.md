@@ -1,8 +1,8 @@
 ## Accessible Design
 
 **Type:** Gambit Modifier (Proactive)  
-**Circumstance:** You make a Struction gambit to create a ramp, scaffolding, or similar structure to facilitate entry to a building or structure at a spot not normally accessible
-**Effort Cost:** 1
+**Circumstance:** You make a Struction gambit to create a ramp, scaffolding, or similar structure to facilitate entry to a building or structure at a spot not normally accessible  
+**Effort Cost:** 1  
 **Effect:** The Gambit is Controlled and Powerful
 
 ## Hate if Something Happened To It
@@ -21,9 +21,10 @@
 
 **Type:** Passive  
 **Effect:** You can glean the following pieces of information about the visible parts of a building or other structure without a roll:  
-    * Any structural weak-points
-    * The approximate age of the construction, as well as whether any parts were added or replaced more recently
-    * The approximate thickness of any wall, floor, or ceiling, and any hollowed out or similarly altered segments
+
+  * Any structural weak-points
+  * The approximate age of the construction, as well as whether any parts were added or replaced more recently
+  * The approximate thickness of any wall, floor, or ceiling, and any hollowed out or similarly altered segments
 
 ## Fixer-Upper
 

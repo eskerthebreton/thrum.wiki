@@ -9,7 +9,7 @@
 
 **Type:** Gambit Modifier (Reactive)  
 **Circumstance:** You get a critical success on a Powerful Gambit using Craft in front of NPC witnesses  
-**Uses/Cooldown:** 1/Episode
+**Uses/Cooldown:** 1/Episode  
 **Effect:** The party gains +1 Eunoia
 
 ## Mechanically-Minded
@@ -31,4 +31,4 @@ on Gambits using that Art without expending Effort, as long as this Buff is acti
 ## Artisan
 
 **Type:** Downtime Activity  
-**Success:** You create a trinket that can be sold for **1 Lucre**
+**Success:** You create a trinket that can be sold for **1 Lucre**  
