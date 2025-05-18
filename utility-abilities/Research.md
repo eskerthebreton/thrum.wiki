@@ -22,16 +22,19 @@
 
 **Type:** Passive  
 **Effect:** When you gain this Ability, choose one of the following areas of expertise. Your **Research** Gambits made to recall or acquire knowledge in that area are **Powerful**  
+
     * Botany and Brewing  
     * The Arcane Arts  
     * Human Physiology and Medicine  
     * Religious or Occult Practices  
+    
 **Special:** You may choose this ability more than once
 
 ## Anthropological Staycation
 
 **Type:** Downtime Activity  
 **Success:** Designate a Faction. You brush up on their history, customs and practices that provides a benefit when interacting with a member of that Faction socially, or to interact with a location they control. During such an interaction, choose one of the following:  
+
     * You may make a Gambit **Controlled** or **Powerful**. If the Gambit is fumbled, end this effect.  
     * You may use **Intercede** on the Gambit without expending Effort. Then end this effect.  
 
