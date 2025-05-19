@@ -1,5 +1,5 @@
-**Previous:**[Introduction](Home) |  **Next:** [Gambits](Gambits)
-----------------------------------|-------------------------------
+**Previous:**[Introduction](Home) |  | **Next:** [Gambits](Gambits)
+----------------------------------|--|----------------------------
 
 ## Arcs, Episodes, Scenes and Gambits
 
