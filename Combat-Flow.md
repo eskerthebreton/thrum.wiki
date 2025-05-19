@@ -1,4 +1,5 @@
-[Main Table of Contents](Home)
+**Previous:** [Basic Utility Abilities](Universal-Abilities) | **Next:** [Basic Combat Abilities](Basic-Abilities) |
+----------------------------------|-----------------------------:|
 
 ## Rounds and Turns
 

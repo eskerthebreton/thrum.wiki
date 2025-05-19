@@ -1,4 +1,5 @@
-[Main Table of Contents](Home)
+**Previous:** [Introduction](Home) | **Next:** [Threads and Tapestries](Threads-And-Tapestries) |
+----------------------------------|-----------------------------:|
 
 ## The Fundamental Roll Mechanic
 
@@ -12,4 +13,3 @@ Some abilities specify an additional effect that occurs on a **Critical**. These
 
 Equipment and situational factors can confer **Boons** or impose **Banes** on the roll of the attacker or defender. Each Bane cancels one Boon and vice versa. For each net Boon or Bane an additional d6 is rolled. For each net Boon, the lowest d6 result is dropped, and for each net Bane the highest is dropped. For instance, if a roll has two Boons and one Bane, the bane cancels with one of the Boons, leaving one net Boon. So a total of 3d6 would be rolled, with the lowest result dropped, and the remaining two results added together with the modifier to obtain the result. So if the outcomes were 3,4,6, the 3 would be dropped and the 4 and 6 added, leaving a total (before the modifier) of 10.
 
-**Next:** [Rules of Combat](Combat-Flow)

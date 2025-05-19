@@ -1,4 +1,4 @@
-**Previous:** [Introduction](Home) | **Next:** [Gambits](Gambits) |
+**Previous:** [Dice Rolls](Dice-Rolls) | **Next:** [Gambits](Gambits) |
 ----------------------------------|-----------------------------:|
 
 ## Arcs, Episodes, Scenes and Gambits

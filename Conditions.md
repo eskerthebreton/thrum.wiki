@@ -1,4 +1,5 @@
-[Main Table of Contents](Home)
+**Previous:** [Basic Combat Abilities](Basic-Abilities) | **Next:** [Character Attributes](Character-Attributes) |
+----------------------------------|-----------------------------:|
 
 ## Statuses
 
@@ -37,7 +38,9 @@ Affected character cannot move except via teleportation or being moved by anothe
 
 When the affected character tries to move to an adjacent space, they must roll 2d6. On a result of 7 they move as intended and this effect ends. If the result is greater than 7, count a number of spaces clockwise around them equal to the difference beginning with the intended destination as the first space. They move instead to the resulting space (so, on an 8 they move to the intended position). If the result is less than 7, instead proceed similarly counterclockwise.
 
-### Stunned The affected character can Move, Act or take a Stance on their turn, but only one. At the end of their turn, this effect ends.
+### Stunned 
+
+The affected character can Move, Act or take a Stance on their turn, but only one. At the end of their turn, this effect ends.
 
 ## Buffs
 

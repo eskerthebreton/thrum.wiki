@@ -2,6 +2,8 @@
 
 ### [The THRUM: Remains](Home)
 
+### [Dice Rolls](Dice-Rolls)
+
 ## Narrative Play Structure
 
 ### [Threads and Tapestries](Threads-and-Tapestries)
@@ -10,13 +12,7 @@
 
 ### [Resources and Reputation](Resources-and-Reputation)
 
-## Basic Mechanics
-
-### [Character Attributes](Character-Attributes)
-
-### [Combat and Utility Arts](Combat-And-Utility-Arts)
-
-### [Dice Rolls](Dice-Rolls)
+### [Universal Abilities](Universal-Abilities)
 
 ## Combat
 
@@ -27,6 +23,10 @@
 ### [Conditions](Conditions)
 
 ## Making a Character
+
+### [Character Attributes](Character-Attributes)
+
+### [Combat and Utility Arts](Combat-And-Utility-Arts)
 
 ### [Character Creation and Progression](Character-Creation)
 

@@ -1,4 +1,5 @@
-[Main Table of Contents](Home)
+**Previous:** [Combat Flow](Combat-Flow) | **Next:** [Conditions](Conditions) |
+----------------------------------|-----------------------------:|
 
 All characters have access to the following abilities in addition to the ones they choose during character creation or level-up.
 

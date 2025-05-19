@@ -1,4 +1,5 @@
-[Main Table of Contents](Home)
+**Previous:** [Threads and Tapestries](Threads-and-Tapestries) | **Next:** [Resources and Reputation](Resources-and-Reputation) |
+----------------------------------|-----------------------------:|
 
 When a player tries to do something in a (non-combat) Scene that has a degree of risk involved, they make a **Gambit**. 
 
@@ -8,16 +9,22 @@ The process for resolving a Gambit involves the following steps:
 
 1. **Approach:** The player decides what Approach they are taking to try to achieve their objective. Often this will simply consist of identifying a Utility Art in general terms. For instance, to try to get past a guard, a player might declare that they are using **Influence** to talk their way past, **Stealth** to sneak past, **Problem-Solving** to identify a blind spot, **Athletics** to scale a wall, etc.
 
-2. **Position:** Based on the player's chosen approach, the GM determines the **Opposition**, potential negative **Consequences** associated with the approach, the **Risk Profile**, as well as the applicability (if any) of the party's **Renown** and/or **Infamy** with relevant factions. The degree of Opposition determines the modifier added to the GM's "environment" roll, and the Risk Profile determines under what conditions "success with a cost" might occur, and whether a critical fumble and/or critical success would amplify the result. Details about Consequences and Risk Profile are described below.
+2. **Position:** Based on the player's chosen approach, the GM determines the following elements:
+
+* The level of **Opposition**, which determines the base modifier added to the opposing roll
+* The applicability (if any) of the party's **Renown** and/or **Infamy** with relevant factions. **Renown** may be added to the player roll if applicable, and **Infamy** can be added to either the player or opposition roll depending on context.
+* The potential negative **Consequences** associated with the approach
+* The **Risk Profile** associated with the approach
+
+Details about Consequences and Risk Profile are described in their own sections below.
 
 3. **Commitment:** The player decides whether to go through with the attempt as proposed, based on the opposition and risk. There is no penalty to deciding to back out at this point. If they do decide to proceed, then they declare the use of any **Proactive Gambit Modifier**s they want to use.
 
 4. **Resolution:** The resolution of the Gambit involves the following substeps in order:
 
-    a. The GM rolls 2d6 and adds the modifier communicated based on the **Opposition**, applying any relevant **Proactive Gambit Modifiers** and faction **Infamy**
-    b. The player uses any **Reactive Gambit Modifiers** they wish to use to influence the opposing roll after the fact.
-    c. The player makes their roll based on the approach they declared, applying declared **Proactive Gambit Modifiers**, and applicable **Renown** and **Infamy**
-    d. The player uses and **Reactive Gambit Modifiers** they wish to use to influence their own roll after the fact.
+    a. The GM rolls 2d6 and adds the modifier communicated based on the **Opposition**, applying any relevant **Proactive Gambit Modifiers** and faction **Infamy**  
+    b. The player makes their roll based on the approach they declared, applying declared **Proactive Gambit Modifiers**, and applicable **Renown** and **Infamy**  
+    c. The player uses and **Reactive Gambit Modifiers** they wish to use to influence the rolls after the fact.
 
 The outcome is determined by the difference between the player's roll and the GM's roll. There are four relevant ranges, though not every roll needs to have different results for every range (this is determined by the GM's assessment of the **Risk Profile**)
 
@@ -56,5 +63,3 @@ Powerful   | A Critical Success results in the player achieving amplified versio
 Costly     | Even a normal (non-critical) Success comes at a cost  
 Controlled | The objective can be achieved even on a normal (non-critical) fumble, albeit with a cost  
 Risky      | A Critical Failure results in an amplified version of the consequence of failure  
-
-**Next:** [Resources and Reputation](Resources-and-Reputation)

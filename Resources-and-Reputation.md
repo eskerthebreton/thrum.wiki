@@ -1,4 +1,5 @@
-[Main Table of Contents](Home)
+**Previous:** [Gambits](Gambits) | **Next:** [Universal Abilities](Universal-Abilities) |
+----------------------------------|-----------------------------:|
 
 ## Lucre and Eunoia
 
@@ -26,4 +27,3 @@ Luxury              |   3                        | Recover all lost Fatigue and 
 
 Characters gain options for mechanically consequential Downtime Activities associated with individual Utility Arts. In some cases these can provide additional Lucre or Eunoia if successful; in others they provide a **Downtime Buff**, which is a benefit that lasts until the next period of Downtime or until some other event (such as certain failed Gambits) ends it early. The specific effect of a Downtime Buff is defined in the relevant ability.
 
-**Next:** [Character Attributes](Character-Attributes)

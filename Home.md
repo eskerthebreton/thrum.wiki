@@ -1,4 +1,4 @@
- **Next:** [Threads and Tapestries](Threads-and-Tapestries) |
+ **Next:** [Dice Rolls](Dice-Rolls) |
 -----------------------------------------------------------:|
 
 # The THRUM: Remains

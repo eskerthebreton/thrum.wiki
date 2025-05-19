@@ -1,4 +1,5 @@
-[Main Table of Contents](Home)
+**Previous:** [Dice Rolls](Dice-Rolls) | **Next:** [Combat](Combat-Flow) |
+----------------------------------|-----------------------------:|
 
 The special actions characters take during play are organized into **Combat Arts** for use during violent conflict, and **Utility Arts**, used the rest of the time. Both combat and utility arts are linked to a **Primary Attribute**, which is one of the three active Specific Attributes, and a **Secondary Attribute**, one of the three reactive/passive Specific Attributes. A character's facility with an art is influenced by both of its corresponding attributes, though the active attribute has a greater influence.
 
@@ -34,6 +35,4 @@ Problem-Solving|   REA    |    REF    | Piecing together evidence, solving puzzl
 Leadership     |   MIG    |    FOC    | Rallying groups to a cause or intimidating them into submission  
 Influence      |   FIN    |    FOC    | Persuading or deceiving individuals by argument and/or performance  
 Reconnaissance |   REA    |    FOC    | Gathering information through direct observation  
-
-**Next:** [Dice Rolls](Dice-Rolls)
 
