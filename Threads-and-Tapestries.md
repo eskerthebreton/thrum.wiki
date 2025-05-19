@@ -4,11 +4,19 @@
 
 Narrative play in _The THRUM_ consists of **Arcs**, **Episodes**, **Scenes** and **Gambits**.
 
+### Scenes
+
 A **Scene** has the usual meaning from fiction: it is a (usually) continguous span of time, unfolding in (usually) a single location, in which the characters interact with the environment, with non-playable characters (NPCs), and each other. In most scenes, the party will be trying to accomplish something specific. For example, they might be trying to find an item, escape from a jail cell, obtain a piece of information, persuade a certain NPC to help them, or defeat a group of enemies in combat. 
+
+### Gambits
 
 Within a non-combat scene, players engage in **Gambits**, which are the individual actions they take in the service of their goal. As the name suggests, a gambit involves an element of risk and/or potential sacrifice. In some cases the gambit may succeed cleanly. In others, it may fail to achieve its objective and instead backfire on the characters (perhaps they tried to bribe a guard to let them past, and not only did it not work, but it led to them calling for backup to eject the party by force). In other cases, the gambit might succeed in its objective, but creates a new obstacle that the party has to react to: perhaps the bribe succeeds but another guard witnesses it and activates a security system. The specific mechanics around Gambits are described later in this chapter.
 
+### Episodes
+
 An **Episode** is a sequence of scenes in which the Player Characters (PCs) are pursuing a goal or collection of related goals with a meaningful level of risk. Generally speaking an episode should correspond approximately to one session at the table, though the natural narrative boundaries may not line up perfectly. 
+
+### Arcs
 
 Finally an **Arc** is a larger narrative structure consisting of a sequence of related episodes with an overarching goal which is substantial enough that achieving or failing to achieve it will have a noticeable impact on the world and/or the party's relationship with one or more factions in it.  
 
