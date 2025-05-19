@@ -1,4 +1,5 @@
-[Main Table of Contents](Home)
+**Previous:**[Introduction](Home) |  **Next:** [Gambits](Gambits)
+----------------------------------|-------------------------------
 
 ## Arcs, Episodes, Scenes and Gambits
 
@@ -53,4 +54,3 @@ One especially common and useful way to employ **Clocks** is to create a pair of
 
 Note that it is not necessary for every action that impacts a clock to be a Gambit, i.e., not every meaningful action has to have a roll attached. Many Gambit rolls likely will have some impact on one or both of these clocks, but it is also completely reasonable for some player actions tick a clock segment without any roll involved.
 
-**Next:** [Gambits](Gambits)
