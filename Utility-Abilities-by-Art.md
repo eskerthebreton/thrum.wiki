@@ -17,5 +17,5 @@
 
 ## [Influence](Influence)
 
-## [Problem Solving (TBD)](Problem-Solving)
+## [Problem Solving](Problem-Solving)
 
