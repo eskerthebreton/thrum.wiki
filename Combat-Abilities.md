@@ -1,4 +1,5 @@
-[Main Table of Contents](Home)
+**Previous:** [Character Creation and Progression](Character-Creation-and-Progression) | **Next:** [Utility Abilities](Utility-Abilities) |
+----------------------------------|-----------------------------:|
 
 ## [Brawling](Brawling)
 
@@ -18,4 +19,3 @@
 
 ## [Elementalism](Elementalism)
 
-**Next:** [Utility Abilities](Utility-Abilities)

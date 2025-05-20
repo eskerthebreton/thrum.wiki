@@ -1,4 +1,4 @@
-**Previous:** [Resources and Reputation](Resources-and-Reputation) | **Next:** [Combat and Utility Arts](Combat-And-Utility-Arts) |
+**Previous:** [Conditions](Conditions) | **Next:** [Combat and Utility Arts](Combat-And-Utility-Arts) |
 ----------------------------------|-----------------------------:|
 
 The numerical description of a character's general physical and mental capacities is encoded as in many other games via _attributes_. 

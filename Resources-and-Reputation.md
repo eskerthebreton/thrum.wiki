@@ -1,4 +1,4 @@
-**Previous:** [Gambits](Gambits) | **Next:** [Universal Abilities](Universal-Abilities) |
+**Previous:** [Gambits](Gambits) | **Next:** [Basic Utility Abilities](Basic-Utility-Abilities) |
 ----------------------------------|-----------------------------:|
 
 ## Lucre and Eunoia

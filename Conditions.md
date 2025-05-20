@@ -1,4 +1,4 @@
-**Previous:** [Basic Combat Abilities](Basic-Abilities) | **Next:** [Character Attributes](Character-Attributes) |
+**Previous:** [Basic Combat Abilities](Basic-Combat-Abilities) | **Next:** [Character Attributes](Character-Attributes) |
 ----------------------------------|-----------------------------:|
 
 ## Statuses

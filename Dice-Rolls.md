@@ -1,4 +1,4 @@
-**Previous:** [Introduction](Home) | **Next:** [Threads and Tapestries](Threads-And-Tapestries) |
+**Previous:** [Introduction](Home) | **Next:** [Threads and Tapestries](Threads-and-Tapestries) |
 ----------------------------------|-----------------------------:|
 
 ## The Fundamental Roll Mechanic

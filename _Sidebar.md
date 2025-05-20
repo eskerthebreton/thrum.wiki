@@ -12,21 +12,23 @@
 
 ### [Resources and Reputation](Resources-and-Reputation)
 
-### [Universal Abilities](Universal-Abilities)
+### [Basic Utility Abilities](Basic-Utility-Abilities)
 
 ## Combat
 
 ### [Rules of Combat](Combat-Flow)
 
-### [Basic Abilities](Basic-Abilities)
+### [Basic Combat Abilities](Basic-Combat-Abilities)
 
 ### [Conditions](Conditions)
 
-## Making a Character
+## Player Characters
 
 ### [Character Attributes](Character-Attributes)
 
 ### [Combat and Utility Arts](Combat-And-Utility-Arts)
+
+## Making a Character
 
 ### [Character Creation and Progression](Character-Creation)
 

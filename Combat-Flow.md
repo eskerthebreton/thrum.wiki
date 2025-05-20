@@ -1,4 +1,4 @@
-**Previous:** [Basic Utility Abilities](Universal-Abilities) | **Next:** [Basic Combat Abilities](Basic-Abilities) |
+**Previous:** [Basic Utility Abilities](Basic-Utility-Abilities) | **Next:** [Basic Combat Abilities](Basic-Combat-Abilities) |
 ----------------------------------|-----------------------------:|
 
 ## Rounds and Turns
@@ -104,5 +104,3 @@ Upon becoming Incapacitated, and at the end of each of their turns while Incapac
 Incapacity ends if the corresponding load score (Fatigue/Stress) is reduced to zero, at the end of combat, if another character targets them with the **Resuscitate** action, or another ability is used that ends Incapacitated.
 
 Although current Fatigue and Stress are relatively easy to reduce, diminished Tolerance scores can only be restored by an extended period convalescence or by powerful magic.
-
-**Next:** [Basic Abilities](Basic-Abilities)
