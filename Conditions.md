@@ -50,7 +50,7 @@ Abilities targeting the affected character have their range halved (rounded up) 
 
 ### Hastened 
 
-Affected character has +2 Speed and **+1 Boon** on **REF** rolls
+Affected character has +2 Speed and **+1 Boon** on **Evasion** rolls
 
 ## Other Conditions
 
