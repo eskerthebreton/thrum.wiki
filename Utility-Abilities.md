@@ -1,4 +1,4 @@
-**Previous:** [Character Creation and Progression](Character-Creation-and-Progression) | **Next:** [Utility Abilities](Utility-Abilities) |
+**Previous:** [Combat Abilities](Combat-Abilities) | **Next:** [Faction-Overview](Faction-Overview) |
 ----------------------------------|-----------------------------:|
 
 ## [Struction](Struction)
