@@ -1,3 +1,6 @@
+[Utility Abilities By Art](Utility-Abilities-By-Art) |
+-----------------------------------------------------|
+
 ## Silent Pursuit
 
 **Type:** Gambit Modifier (Proactive)  

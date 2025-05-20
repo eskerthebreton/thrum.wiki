@@ -1,3 +1,6 @@
+[Utility Abilities By Art](Utility-Abilities-By-Art) |
+-----------------------------------------------------|
+
 ## Clairvoyant Synesthesia
 
 **Type:** Gambit Modifier (Proactive)  

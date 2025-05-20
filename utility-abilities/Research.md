@@ -1,3 +1,7 @@
+[Utility Abilities By Art](Utility-Abilities-By-Art) |
+-----------------------------------------------------|
+
+
 ## Historical Aside
 
 **Type:** Gambit Modifier (Proactive)  

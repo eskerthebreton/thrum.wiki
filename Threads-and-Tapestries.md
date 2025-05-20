@@ -11,7 +11,7 @@ A **Scene** has the usual meaning from fiction: it is a (usually) continguous sp
 
 ### Gambits
 
-Within a non-combat scene, players engage in **Gambits**, which are the individual actions they take in the service of their goal. As the name suggests, a gambit involves an element of risk and/or potential sacrifice. In some cases the gambit may succeed cleanly. In others, it may fail to achieve its objective and instead backfire on the characters (perhaps they tried to bribe a guard to let them past, and not only did it not work, but it led to them calling for backup to eject the party by force). In other cases, the gambit might succeed in its objective, but creates a new obstacle that the party has to react to: perhaps the bribe succeeds but another guard witnesses it and activates a security system. The specific mechanics around Gambits are described later in this chapter.
+Within a non-combat scene, players engage in **Gambits**, which are the individual actions they take in the service of their goal. As the name suggests, a gambit involves an element of risk and/or potential sacrifice. In some cases the gambit may succeed cleanly. In others, it may fail to achieve its objective and instead backfire on the characters (perhaps they tried to bribe a guard to let them past, and not only did it not work, but it led to them calling for backup to eject the party by force). In other cases, the gambit might succeed in its objective, but creates a new obstacle that the party has to react to: perhaps the bribe succeeds but another guard witnesses it and activates a security system. The specific mechanics around Gambits are described in a dedicated section on [Gambits](Gambits).
 
 ### Episodes
 
@@ -21,9 +21,15 @@ An **Episode** is a sequence of scenes in which the Player Characters (PCs) are 
 
 Finally an **Arc** is a larger narrative structure consisting of a sequence of related episodes with an overarching goal which is substantial enough that achieving or failing to achieve it will have a noticeable impact on the world and/or the party's relationship with one or more factions in it.  
 
-### An Example
+### An Example Arc Structure
 
-For instance, the party might decide that their next Arc will consist of trying to steal an artifact from a fortified location, earning them favor with one faction at the expense of another. Within that Arc, one Episode might consist of the party preparing by gathering information: perhaps in one Scene they try to obtain blueprints of the building, and in another they recruit a contact on the inside. In the following Episode, they have a Scene in which they attempt to get past the guards to get inside the building, a Scene in which they navigate the location to find the item, and third in which they have to disable a security system to obtain the item. One or more of these scenes might (perhaps contingently) involve combat or the threat of arrest or capture. A final Episode in the Arc might consist of a Scene in which they try to make it out of the building with the item, and another in which they try to navigate through the sewers to get back to a safe location. Once again, either or both of these Scenes could feature combat as appropriate. Depending on the level of detail the players and GM want to play out, this could be collapsed into a two Episode Arc, or it might even be abstracted into a single Episode. Conversely, the reconnaissance process might involve more than one Episode.
+For instance, the party might decide that their next Arc will consist of trying to steal an artifact from a fortified location, earning them favor with one faction at the expense of another. 
+
+Within that Arc, one Episode might consist of the party preparing by gathering information: perhaps in one Scene they try to obtain blueprints of the building, and in another they recruit a contact on the inside. 
+
+In the following Episode, they have a Scene in which they attempt to get past the guards to get inside the building, a Scene in which they navigate the location to find the item, and third in which they have to disable a security system to obtain the item. One or more of these scenes might (perhaps contingently) involve combat or the threat of arrest or capture. 
+
+A final Episode in the Arc might consist of a Scene in which they try to make it out of the building with the item, and another in which they try to navigate through the sewers to get back to a safe location. Once again, either or both of these Scenes could feature combat as appropriate. Depending on the level of detail the players and GM want to play out, this could be collapsed into a two Episode Arc, or it might even be abstracted into a single Episode. Conversely, the reconnaissance process might involve more than one Episode.
 
 
 ## Arcs as an Informal Social Contract

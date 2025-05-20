@@ -1,3 +1,6 @@
+[Utility Abilities By Art](Utility-Abilities-By-Art) |
+-----------------------------------------------------|
+
 ## Quickfingered
 
 **Type:** Gambit Modifier (Proactive)  
