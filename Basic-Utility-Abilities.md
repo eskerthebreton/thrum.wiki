@@ -45,8 +45,8 @@ Everyone has access to all of the following universal abilities without needing 
 ## Double or Nothing
 
 **Type:** Gambit Modifier (Reactive)  
-**Circumstance:** You Fumble (but don't Critical Fumble) a Gambit that is not Costly
-**Uses/Cooldown:** 1/Episode
+**Circumstance:** You Fumble (but don't Critical Fumble) a Gambit that is not Costly  
+**Uses/Cooldown:** 1/Episode  
 **Effect:** Both your roll and the opposition roll are repeated, and the outcome is determined by the new rolls, however the Gambit is now both **Costly** and **Risky** and if it was **Controlled** it no longer is. If the Gambit was **Powerful** it still is.
 
 ## Meditate
