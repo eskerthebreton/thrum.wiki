@@ -1,4 +1,4 @@
-**Previous:** [Character Creation and Progression](Character-Creation-and-Progression) | **Next:** [Utility Abilities](Utility-Abilities) |
+**Previous:** [Character Creation and Progression](Character-Creation-and-Progression) | **Next:** [Utility Abilities by Art](Utility-Abilities-by-Art) |
 ----------------------------------|-----------------------------:|
 
 ## [Brawling](Brawling)

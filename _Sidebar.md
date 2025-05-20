@@ -32,9 +32,9 @@
 
 ### [Character Creation and Progression](Character-Creation)
 
-### [Combat Abilities](Combat-Abilities)
+### [Combat Abilities by Art](Combat-Abilities-by-Art)
 
-### [Utility Abilities](Utility-Abilities)
+### [Utility Abilities by Art](Utility-Abilities-by-Art)
 
 ## Allies and Adversaries
 
