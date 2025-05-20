@@ -7,7 +7,7 @@
 
 ## [Research](Research)
 
-## [Athletics (TBD)](Athletics)
+## [Athletics](Athletics)
 
 ## [Stealth](Stealth)
 

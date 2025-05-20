@@ -23,7 +23,7 @@
 ## Utility Belt
 
 **Type:** Passive  
-**Effect:** When you use **Intercede** to mitigate or prevent consequences of a physical nature, it costs only 1 Effort
+**Effect:** At the start of each episode, you may select an Ability from another Art. You cannot repeat the same one more than once per Arc.
 
 ## Assistive Technology
 
