@@ -40,4 +40,4 @@
 
 ### [Faction Overview](Faction-Overview)
 
-### [Combat Stat Blocks](Combat-Stat-Blocks)
+### [Combat Stat Blocks (TBD)](Combat-Stat-Blocks)
