@@ -13,7 +13,7 @@
 
 ## [Reconnaissance](Reconnaissance)
 
-## [Leadership (TBD)](Leadership)
+## [Leadership](Leadership)
 
 ## [Influence](Influence)
 
