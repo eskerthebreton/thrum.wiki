@@ -5,9 +5,10 @@
 <img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP119512.jpg" width=50%></img>  
 </figure>
 
-When a player tries to do something in a (non-combat) Scene that has a degree of risk involved, they make a **Gambit**. 
 
-## Gambit Process
+## Gambits
+
+When a player tries to do something in a (non-combat) Scene that has a degree of risk involved, they make a **Gambit**. 
 
 The process for resolving a Gambit involves the following steps:
 
@@ -40,6 +41,10 @@ Player Net Roll |     Outcome       |  Description
 -5 or less      | Critical Fumble   |  The objective is not achieved and backfires in some way, with a magnified consequence if the Gambit is **Risky**  
      
 ## Consequences
+
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP877472.jpg" width=50%></img>  
+</figure>
 
 In some cases, the Consequence associated with a fumbled Gambit may be purely narrative in nature (new obstacles appear or opportunities evaporate), 
 whereas in others a more specific character-side mechanical result may be appropriate (loss of a resource or buff, a debuff). Or, if a narrative consequence is most appropriate but a specific in-fiction implication isn't apparent or desired, a **Threat Clock** might tick up. These can also be mixed and matched.
