@@ -1,6 +1,12 @@
 **Previous:** [Resources and Reputation](Resources-and-Reputation) | **Next:** [Character Attributes](Character-Attributes) |
 ----------------------------------|-----------------------------:|
 
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP807762.jpg" width=70%></img>  
+</figure>
+
+## Types of Abilities
+
 Each **Utility Ability** falls into one of three categories: **Gambit Modifiers**, **Passives**, or **Downtime Activities**.
 
 ## Gambit Modifiers
