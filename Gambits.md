@@ -13,7 +13,7 @@ The process for resolving a Gambit involves the following steps:
 
 * The level of **Opposition**, which determines the base modifier added to the opposing roll
 * The applicability (if any) of the party's **Renown** and/or **Infamy** with relevant factions. **Renown** may be added to the player roll if applicable, and **Infamy** can be added to either the player or opposition roll depending on context.
-* The potential negative **Consequences** associated with the approach
+* The potential negative [**Consequences**](#Consequences) associated with the approach
 * The **Risk Profile** associated with the approach
 
 Details about Consequences and Risk Profile are described in their own sections below.
@@ -30,10 +30,10 @@ The outcome is determined by the difference between the player's roll and the GM
 
 Player Net Roll |     Outcome       |  Description
 ----------------|-------------------|---------------------------
-5+        | Critical Success  |  The objective is achieved with enhanced effect if the Gambit is **Powerful**, with no negative side effects  
-+1 to +4     |     Success       |  The objective is achieved, with a concurrent drawback if the Gambit is **Costly**  
--4 to 0      |     Fumble        |  The objective is only achieved if the Gambit is **Controlled**, and the attempt backfires in some way  
--5 or less   | Critical Fumble   |  The objective is not achieved and backfires in some way, with a magnified consequence if the Gambit is **Risky**  
++5 or more      | Critical Success  |  The objective is achieved with no negative side effects, with enhanced effect if the Gambit is **Powerful**  
++1 to +4        |     Success       |  The objective is achieved, with a concurrent drawback if the Gambit is **Costly**  
+-4 to 0         |     Fumble        |  The attempt backfires in some way, and the objective is not achieved unless the Gambit is **Controlled**  
+-5 or less      | Critical Fumble   |  The objective is not achieved and backfires in some way, with a magnified consequence if the Gambit is **Risky**  
      
 ## Consequences
 
@@ -52,7 +52,7 @@ Some (non-exhaustive) examples of kinds of Risk that might be attached to a Gamb
 
 ## Risk Profile
 
-By default, a Gambit succeeds if the player roll exceeds the opposition roll, and fails with a negative consequence otherwise. However the **Risk Profile** can change this.
+By default, a Gambit succeeds if the Player roll exceeds the Opposition roll, and fails with a negative consequence otherwise. However the **Risk Profile** can change this.
 
 Establishing the Risk Profile associated with a Gambit involves deciding which (if any) of four properties apply to the Gambit. Each property modifies one of the four outcome categories of the gambit roll.
 These properties can be combined in any manner to give mechanical expression to the narrative nature of the Gambit.
