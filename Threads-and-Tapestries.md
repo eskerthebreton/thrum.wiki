@@ -2,7 +2,7 @@
 ----------------------------------|-----------------------------:|
 
 <figure>
-    <img style="display: block; margin-left: auto; margin-right: auto; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP810161.jpg"></img>
+    <img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP810161.jpg" width=50%></img>
     <figcaption>"Design for a Stage Set at the Opera, Paris", Eugene Ciceri</figcaption>
 </figure>
 
