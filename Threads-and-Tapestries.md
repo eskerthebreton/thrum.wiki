@@ -1,6 +1,11 @@
 **Previous:** [Dice Rolls](Dice-Rolls) | **Next:** [Gambits](Gambits) |
 ----------------------------------|-----------------------------:|
 
+<img style="display: block; margin-left: auto; margin-right: auto; width=80%" src="https://images.metmuseum.org/CRDImages/dp/original/DP810161.jpg"></img>
+<div style="text-align: center;">
+"Design for a Stage Set at the Opera, Paris", Eugene Ciceri
+</div>
+
 ## Arcs, Episodes, Scenes and Gambits
 
 Narrative play in _The THRUM_ consists of **Arcs**, **Episodes**, **Scenes** and **Gambits**.
