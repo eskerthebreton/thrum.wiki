@@ -1,4 +1,4 @@
-**Previous:** [Basic Utility Abilities](Basic-Utility-Abilities) | **Next:** [Basic Combat Abilities](Basic-Combat-Abilities) |
+**Previous:** [Combat and Utility Arts](Combat-and-Utility-Arts) | **Next:** [Basic Combat Abilities](Basic-Combat-Abilities) |
 ----------------------------------|-----------------------------:|
 
 ## Rounds and Turns

@@ -1,4 +1,4 @@
-**Previous:** [Combat And Utility Arts](Combat-And-Utility-Arts) | **Next:** [Combat Abilities by Art](Combat-Abilities-by-Art) |
+**Previous:** [Conditions](Character-Creation-and-Progression) | **Next:** [Combat Abilities by Art](Combat-Abilities-by-Art) |
 ----------------------------------|-----------------------------:|
 
 Players begin with a pool of 1 **General Attribute** points, 2 **Specific Atribute** points, 3 **Combat Arts** points and 3 **Utility Arts** points. 

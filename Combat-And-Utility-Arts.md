@@ -1,4 +1,4 @@
-**Previous:** [Character Attributes](Character-Attributes) | **Next:** [Character Creation and Progression](Character-Creation-and-Progression) |
+**Previous:** [Character Attributes](Character-Attributes) | **Next:** [Combat](Combat-Flow) |
 ----------------------------------|-----------------------------:|
 
 The special actions characters take during play are organized into **Combat Arts** for use during violent conflict, and **Utility Arts**, used the rest of the time. Both combat and utility arts are linked to a **Primary Attribute**, which is one of the three active Specific Attributes, and a **Secondary Attribute**, one of the three reactive/passive Specific Attributes. A character's facility with an art is influenced by both of its corresponding attributes, though the active attribute has a greater influence.

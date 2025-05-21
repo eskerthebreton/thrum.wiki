@@ -14,6 +14,12 @@
 
 ### [Basic Utility Abilities](Basic-Utility-Abilities)
 
+## Player Characters
+
+### [Character Attributes](Character-Attributes)
+
+### [Combat and Utility Arts](Combat-And-Utility-Arts)
+
 ## Combat
 
 ### [Rules of Combat](Combat-Flow)
@@ -21,12 +27,6 @@
 ### [Basic Combat Abilities](Basic-Combat-Abilities)
 
 ### [Conditions](Conditions)
-
-## Player Characters
-
-### [Character Attributes](Character-Attributes)
-
-### [Combat and Utility Arts](Combat-And-Utility-Arts)
 
 ## Making a Character
 

@@ -1,4 +1,4 @@
-**Previous:** [Resources and Reputation](Resources-and-Reputation) | **Next:** [Combat](Combat-Flow) |
+**Previous:** [Resources and Reputation](Resources-and-Reputation) | **Next:** [Character Attributes](Character-Attributes) |
 ----------------------------------|-----------------------------:|
 
 Each **Utility Ability** falls into one of three categories: **Gambit Modifiers**, **Passives**, or **Downtime Activities**.
@@ -13,16 +13,20 @@ Some Gambit Modifers are designated as **Proactive**, which means their use need
 
 ## Downtime Activities
 
-**Downtime Activities** are (again, shockingly) used while the party is taking downtime, and grant a benefit during the next stretch of the adventure (referred to elsewhere in the rules as a Downtime Buff). Each character can only have one Downtime Buff active at a time unless something specifically allows otherwise, and by default the benefit ends the next time the party takes downtime (though prematurely ending a Downtime Buff is one possible consequence of a fumbled Gambit). Downtime Buffs require their own roll (during downtime) to take effect, and each character can attempt to activate one such Buff per instance of downtime. If a Downtime Buff is associated with a specific Utility Art, then the player uses their modifier for that Art to resolve the roll. Some Downtime Buffs may have a weaker benefit that takes effect even on a failed roll; others may have an enhanced effect that applies on a Critical Success. Unless otherwise specified, the opposition level for downtime rolls is zero.
+**Downtime Activities** are used while the party is taking downtime, and grant a benefit during the next stretch of the adventure (referred to elsewhere in the rules as a Downtime Buff).
+
+Downtime Activities require their own roll to take effect. Each character may only attempt one Downtime Activity per instance of Downtime, and may have one Downtime Buff active at a time unless something specifically allows otherwise. By default the benefit ends the next time the party takes downtime (though prematurely ending a Downtime Buff is one possible consequence of a fumbled Gambit). 
+
+If a Downtime Activity is associated with a specific Utility Art, then the player uses their modifier for that Art to resolve the roll. Unless otherwise specified, the opposition level for downtime rolls is zero. For Downtime Activities that are not associated with a specific Art (such as those listed under [Basic Utility Abilities](#Basic-Utility-Abilities), the player uses whichever Art modifier is highest for them.
 
 ## Passive Abilities
 
 **Passive** abilities always grant a benefit in a specified context, with no effort cost or limit on uses.
 
-## Universal Abilities
+## Basic Utility Abilities
 
 Abilities associated with individual Utility Arts are listed in [Utility Abilities By Art](Utility-Abilities-By-Art), but 
-everyone has access to all of the following universal abilities without needing to select them.
+everyone has access to all of the following Universal Bbilities without needing to select them.
 
 ### Push
 

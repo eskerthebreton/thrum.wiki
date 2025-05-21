@@ -3,7 +3,9 @@
 
 ## The Fundamental Roll Mechanic
 
-Most rolls consist of a contest between an active and reactive participant, though at times the reactive participant is the world itself. Each participant rolls **2d6** and adds an appropriate modifier, which may be associated with a combat or utility art, or simply with an attribute. Defenders often have more than one option for the attribute or ability they roll, with different consequences depending on the choice made. For instance, a Basic Attack can be contested either with **Resilience** (using **END**) or **Evasion** (using **REF**), with different results depending on which defensive attribute is chosen. Ties always go to the defender.
+Most rolls consist of a contest between an active and reactive participant. One of these is always a Player Character (PC). Often the other is a Non-Playable Character (NPC), though at times the reactive participant is the world itself. 
+
+To resolve a contest, whether in [Combat](Combat-Flow) or [Narrative](Threads-and-Tapestries) play, each participant rolls two six-sided dice (**2d6** in the conventional role-playing gaming notation) and adds their values together plus an appropriate modifier. Usually the modifier on the Player side comes their skill level in one of the [Combat or Utility Arts](Combat-and-Utility-Arts), though sometimes it might just be based on one of their [Character Attributes](Character-Attributes). The outcome is determined by the difference between the Active (or Offensive) roll and the Reactive (or Defensive) roll.
 
 ## Criticals
 
@@ -11,5 +13,7 @@ Some abilities specify an additional effect that occurs on a **Critical**. These
 
 ## Banes and Boons
 
-Equipment and situational factors can confer **Boons** or impose **Banes** on the roll of the attacker or defender. Each Bane cancels one Boon and vice versa. For each net Boon or Bane an additional d6 is rolled. For each net Boon, the lowest d6 result is dropped, and for each net Bane the highest is dropped. For instance, if a roll has two Boons and one Bane, the bane cancels with one of the Boons, leaving one net Boon. So a total of 3d6 would be rolled, with the lowest result dropped, and the remaining two results added together with the modifier to obtain the result. So if the outcomes were 3,4,6, the 3 would be dropped and the 4 and 6 added, leaving a total (before the modifier) of 10.
+Certain abilities or situational factors can confer **Boons** or impose **Banes** on one or the other roll in the contest. In the event that the same roll is affected by both a Bane and a Boon, each Bane cancels one Boon and vice versa. 
+
+Each net Boon or Bane adds an additional d6 to the roll. For each net Boon, the lowest d6 result is dropped, and for each net Bane the highest is dropped. For instance, if a roll has two Boons and one Bane, the Bane cancels with one of the Boons, leaving one net Boon. So a total of 3d6 would be rolled, with the lowest result dropped. The remaining two results are added together with the appropriate modifier to obtain the final result. So, supposing the three dice showed a 3, a 4, and a 6, the 3 (the lowest result) would be dropped due to the net Boon, and the 4 and 6 added, leaving a total of 10 plus whatever modifier is used for that roll.
 
