@@ -30,7 +30,7 @@
 
 ## Making a Character
 
-### [Character Creation and Progression](Character-Creation)
+### [Character Creation and Progression](Character-Creation-and-Progression)
 
 ### [Combat Abilities by Art](Combat-Abilities-by-Art)
 
