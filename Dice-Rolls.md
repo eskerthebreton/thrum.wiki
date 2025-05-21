@@ -1,11 +1,7 @@
 **Previous:** [Introduction](Home) | **Next:** [Threads and Tapestries](Threads-and-Tapestries) |
 ----------------------------------|-----------------------------:|
 
-<img style="display: block; margin-left: auto; margin-right: auto; width=80%" src="https://images.metmuseum.org/CRDImages/dp/original/DP808023.jpg"></img>
-<div style="text-align: center">
-"Two Dwarfs Playing Dice, a Dog at Left (recto), Study of a Leg (verso)", Faustino Bocchi
-</div>
-
+<img style="display: block; margin-left: auto; margin-right: auto;" src="https://images.metmuseum.org/CRDImages/dp/original/DP808023.jpg" width=50%></img>
 
 ## The Fundamental Roll Mechanic
 
