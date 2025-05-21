@@ -14,7 +14,7 @@ The process for resolving a Gambit involves the following steps:
 * The level of **Opposition**, which determines the base modifier added to the opposing roll
 * The applicability (if any) of the party's **Renown** and/or **Infamy** with relevant factions. **Renown** may be added to the player roll if applicable, and **Infamy** can be added to either the player or opposition roll depending on context.
 * The potential negative [**Consequences**](#Consequences) associated with the approach
-* The **Risk Profile** associated with the approach
+* The [**Risk Profile**](#Risk-Profile) associated with the approach
 
 Details about Consequences and Risk Profile are described in their own sections below.
 
