@@ -1,9 +1,10 @@
 **Previous:** [Dice Rolls](Dice-Rolls) | **Next:** [Gambits](Gambits) |
 ----------------------------------|-----------------------------:|
 
-<img style="display: block; margin-left: auto; margin-right: auto; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP810161.jpg"></img>
-
-<div style="text-align: center;"> "Design for a Stage Set at the Opera, Paris", Eugene Ciceri</div>
+<figure>
+    <img style="display: block; margin-left: auto; margin-right: auto; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP810161.jpg"></img>
+    <figcaption>"Design for a Stage Set at the Opera, Paris", Eugene Ciceri</figcaption>
+</figure>
 
 ## Arcs, Episodes, Scenes and Gambits
 
