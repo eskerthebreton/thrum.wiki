@@ -5,7 +5,7 @@
 
 <div style="text-align: center">
 <img style="display: block; margin-left: auto; margin-right: auto; width=80%" src="https://images.metmuseum.org/CRDImages/dp/original/DP805533.jpg"></img>
-_The Church and the Port_, Rodolphe Bresdin, 1869
+"The Church and the Port", Rodolphe Bresdin
 </div>
 
 It wasn't an apocalypse so much as a steady process of appropriation. 
