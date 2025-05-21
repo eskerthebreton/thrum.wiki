@@ -36,3 +36,6 @@ Leadership     |   MIG    |    FOC    | Rallying groups to a cause or intimidati
 Influence      |   FIN    |    FOC    | Persuading or deceiving individuals by argument and/or performance  
 Reconnaissance |   REA    |    FOC    | Gathering information through direct observation  
 
+## Determining the Modifier for an Art
+
+The modifier used when making a roll associated with a Combat or Utility Art is determined by three terms: the modifier for the Art's **Primary Attribute**, which contributes its full value, the modifier for the Art's **Secondary Attribute**, which contributes half its value rounded down, and the character's **Training Level** in the Art, which contributes half its value rounded down.
