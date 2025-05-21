@@ -1,6 +1,12 @@
 **Previous:** [Introduction](Home) | **Next:** [Threads and Tapestries](Threads-and-Tapestries) |
 ----------------------------------|-----------------------------:|
 
+<div style="text-align: center">
+<img style="display: block; margin-left: auto; margin-right: auto; width=80%" src="https://images.metmuseum.org/CRDImages/dp/original/DP808023.jpg"></img>
+_Two Dwarfs Playing Dice, a Dog at Left (recto), Study of a Leg (verso)_, Faustino Bocchi
+</div>
+
+
 ## The Fundamental Roll Mechanic
 
 Most rolls consist of a contest between an active and reactive participant. One of these is always a Player Character (PC). Often the other is a Non-Playable Character (NPC), though at times the reactive participant is the world itself. 
