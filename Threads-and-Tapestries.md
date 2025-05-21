@@ -2,7 +2,7 @@
 ----------------------------------|-----------------------------:|
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP147708.jpg" width=50%></img>  
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP147708.jpg" width=70%></img>  
 </figure>
 
 ## Arcs, Episodes, Scenes and Gambits
@@ -53,6 +53,11 @@ The GM should try to take a light touch during this planning process: their job 
 Once GM and players have a consensus on the Arc objective, they should identify the individual obstacles that the party needs to overcome to achieve their goal. Though there will often be unexpected turns that the party needs to react to, they should be able to identify a few specific obstacles in advance: to conduct the artifact heist in the above example, they can identify ahead of time that they will need to spend time gathering information, getting to the artifact, and getting it out safely. A good guideline is that each member of the party should have the opportunity to take a leading role where their skillset can shine, in at least one Episode at least every two Arcs. For instance, if one character is skilled in Research or Reconnaissance, then they will likely take a leading role in the first Episode. Another might take the lead as the party tries to get into the building using their Influence, Stealth, or Problem-Solving. A third might shine in facilitating a speedy exit using Athletics. By outlining a rough Episodic structure for an Arc, it helps to create an informal social contract at the table: Players make a commitment to pursue a specific goal for the next few sessions, helping the GM limit the scope of their preparation for that period, and in return, the players retain the ability to forge their own path on a larger scale and prevent "railroading".
 
 ## Clocks
+
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP800950.jpg" width=50%></img>  
+</figure>
+
 
 Whereas Arc-level goals are explicitly broken down into subgoals, and Gambit-level goals are resolved in a single contested roll, Episode- and Scene-sized goals are too broad to resolve in a single Gambit, but may not always be explicitly decomposed into parts. For these "medium-sized" objectives, **Clocks** are a useful go-to tool. A "clock" mechanic first appeared in _Apocalypse World_, though _Forged in the Dark_ used the term differently, and THRUM's Clocks are ported more or less wholesale from the latter (to give credit where credit's due).
 
