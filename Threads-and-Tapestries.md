@@ -2,7 +2,7 @@
 ----------------------------------|-----------------------------:|
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP810161.jpg" width=50%></img>  
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP147708.jpg" width=50%></img>  
 </figure>
 
 ## Arcs, Episodes, Scenes and Gambits
@@ -37,6 +37,10 @@ A final Episode in the Arc might consist of a Scene in which they try to make it
 
 
 ## Arcs as an Informal Social Contract
+
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP810161.jpg" width=50%></img>  
+</figure>
 
 At the start of a campaign once some potential plot hooks have been presented, and each time the party wraps up an Arc, the players and GM should work together to figure out what the party wants to achieve during their next Arc. This can involve an in-character discussion with occasional interjection from the GM, or it can simply be an out-of-character discussion. Following the example Arc described above, perhaps the party heard about the existence of the artifact during their previous Arc, or was approached by an NPC about retrieving it, and decides that they want to pursue that goal for their next Arc.
 
