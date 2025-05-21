@@ -1,6 +1,10 @@
 **Previous:** [Threads and Tapestries](Threads-and-Tapestries) | **Next:** [Resources and Reputation](Resources-and-Reputation) |
 ----------------------------------|-----------------------------:|
 
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP119512.jpg" width=50%></img>  
+</figure>
+
 When a player tries to do something in a (non-combat) Scene that has a degree of risk involved, they make a **Gambit**. 
 
 ## Gambit Process
