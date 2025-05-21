@@ -11,6 +11,11 @@ Each of these contributes to two **Specific Attributes**, one of which is more p
 * Nimbleness contributes to **Finesse (FIN)** and **Reflex (REF)**. 
 * Cognition contributes to **Reasoning (REA)** and **Focus (FOC)**. 
 
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP802174.jpg" width=50%></img>  
+</figure>
+
+
 ## Physique (PHY)
 
 **Physique (PHY)** is a catch-all for the elements of physical and athletic prowess pertaining to the exertion of and resistance to force. Its corresponding active/offensive specific attribute 
@@ -24,6 +29,10 @@ is **Might (MIG)**. Its corresponding reactive/defensive specific attribute is *
 
 **Endurance (END)** is the passive/defensive component of Physique, describing a character's ability to resist or withstand physical assault, and engage in sustained activity. It determines the modifer for withstanding harm via **Resilience** and avoiding becoming incapacitated from **Fatigue**. It is also the secondary attribute for the [Brawling](Brawling), [Dueling](Dueling), and [Infusion](Infusion) Combat Arts, and the [Struction](Struction), [Craft](Craft) and [Research](Research) Utility Arts.
 
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/29_100_515_76208.jpg" width=50%></img>  
+</figure>
+
 ## Nimbleness (NIM)
 
 **Nimbleness (NIM)** is the general attribute describing a character's ability to act and react with precision. Its corresponding active/offensive specific attribute is **Finesse (FIN)**. Its corresponding reactive/defensive specific attribute is **Reflex (REF)**.
@@ -35,6 +44,10 @@ is **Might (MIG)**. Its corresponding reactive/defensive specific attribute is *
 ### Reflex (REF)
 
 **Reflex (REF)** is the passive/defensive specific component of Nimbleness, governing a character's ability to react instinctively both in and out of combat. It determines a character's **Initiative** and **Evasion** modifiers in combat. It is also the secondary attribute governing the [Archery](Archery), [Ninjutsu](Ninjutsu) and [Kineticism](Kineticism) Combat Arts, and the [Athletics](Athletics), [Stealth](Stealth), and [Problem-Solving](Problem-Solving) Utility Arts.
+
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP808303.jpg" width=50%></img>  
+</figure>
 
 ## Cognition (COG)
 

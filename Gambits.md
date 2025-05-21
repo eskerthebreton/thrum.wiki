@@ -39,12 +39,13 @@ Player Net Roll |     Outcome       |  Description
 +1 to +4        |     Success       |  The objective is achieved, with a concurrent drawback if the Gambit is **Costly**  
 -4 to 0         |     Fumble        |  The attempt backfires in some way, and the objective is not achieved unless the Gambit is **Controlled**  
 -5 or less      | Critical Fumble   |  The objective is not achieved and backfires in some way, with a magnified consequence if the Gambit is **Risky**  
-     
-## Consequences
+
 
 <figure>
 <img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP877472.jpg" width=50%></img>  
 </figure>
+
+## Consequences
 
 In some cases, the Consequence associated with a fumbled Gambit may be purely narrative in nature (new obstacles appear or opportunities evaporate), 
 whereas in others a more specific character-side mechanical result may be appropriate (loss of a resource or buff, a debuff). Or, if a narrative consequence is most appropriate but a specific in-fiction implication isn't apparent or desired, a **Threat Clock** might tick up. These can also be mixed and matched.
