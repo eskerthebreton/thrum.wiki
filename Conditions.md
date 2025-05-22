@@ -1,6 +1,10 @@
 **Previous:** [Basic Combat Abilities](Basic-Combat-Abilities) | **Next:** [Character Creation and Progression](Character-Creation-and-Progression) |
 ----------------------------------|-----------------------------:|
 
+<figure>
+<img style="https://images.metmuseum.org/CRDImages/dp/original/DP810923.jpg" width=30%></img>
+</figure>
+
 ## Statuses
 
 Some statuses have a parameter X. When a character is affected by one of these statuses, reduce X by 1 at the end of each of their turns after any other "end of turn" effects resolve. 
