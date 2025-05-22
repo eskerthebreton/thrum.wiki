@@ -102,6 +102,11 @@ Evasion rolls use your **REF** modifier and is made with **+1 Boon** but also co
 
 In some cases, an ability may list a **Trigger**. In these cases any effect listed after the trigger occurs only when the triggering condition is satisfied. In the event multiple characters have effects triggered by a common trigger, they resolve in initiative order (from the top of the order down). If an effect is triggered by the effect of another triggered effect, they resolve in **last-in-first-out** order (i.e., as a "stack"). In other words, triggered effects preempt the remaining resolution of any abilities that create their trigger.
 
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/rl/original/DP-13666-004.jpg" width=50%></img>  
+</figure>
+
+
 ## Incapacity and Death
 
 Unlike in many other games, characters do not have hit points (or a health pool). Instead, when a foe is successful in hitting them with an attack, offensive spell, or similar, the target often receives a point of either **Fatigue** or **Stress**. Whenever Fatigue or Stress is added, the GM rolls 2d6, adding the total points of Fatigue or Stress carried by the character (including the new source). If the total exceeds (not ties) the character's corresponding **Tolerance**, they are **Incapacitated (Fatigue)** or **Incapacitated (Stress)** and cannot move, act, or take stances until they are no longer Incapacitated.
