@@ -1,6 +1,10 @@
 **Previous:** [Combat and Utility Arts](Combat-and-Utility-Arts) | **Next:** [Basic Combat Abilities](Basic-Combat-Abilities) |
 ----------------------------------|-----------------------------:|
 
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP875888.jpg" width=50%></img>  
+</figure>
+
 ## Rounds and Turns
 
 Combat is divided into **Rounds**, in which each character (PC and NPC) participating in the combat (that round) takes a **Turn**. When a combatant enters the fight, they make a REF roll (rolling 2d6 and adding their REF modifier). This total determines their **Initiative**. 
