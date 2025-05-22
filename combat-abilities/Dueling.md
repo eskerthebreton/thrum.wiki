@@ -2,7 +2,7 @@
 -----------------------------------------------------|
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP132879.jpg" width=50%></img>  
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP132879.jpg" width=30%></img>  
 </figure>
 
 ## Precision Slash
