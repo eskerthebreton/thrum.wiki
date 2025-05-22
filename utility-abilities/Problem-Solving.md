@@ -2,7 +2,7 @@
 -----------------------------------------------------|
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/ma/original/DP-1566-001.jpg" width=50%></img>  
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/ma/original/DP-1566-001.jpg" width=100%></img>  
 </figure>
 
 ## Deus Ex Machina
