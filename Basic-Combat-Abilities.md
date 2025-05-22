@@ -2,7 +2,7 @@
 ----------------------------------|-----------------------------:|
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP149399.jpg" width=70%></img>  
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP149399.jpg" width=50%></img>  
 </figure>
 
 
