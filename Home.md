@@ -4,7 +4,7 @@
 # The THRUM: Remains
 
 <figure>
-<img style="display: block; margin-left: auto; margin-right: auto;" src="https://images.metmuseum.org/CRDImages/dp/original/DP805533.jpg" width=75%></img>
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP805533.jpg" width=100%></img>
 </figure>
 
 It wasn't an apocalypse so much as a steady process of appropriation. 

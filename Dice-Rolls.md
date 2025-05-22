@@ -1,7 +1,7 @@
 **Previous:** [Introduction](Home) | **Next:** [Threads and Tapestries](Threads-and-Tapestries) |
 ----------------------------------|-----------------------------:|
 
-<img style="display: block; margin-left: auto; margin-right: auto;" src="https://images.metmuseum.org/CRDImages/dp/original/DP808023.jpg" width=50%></img>
+<img style="display: block; margin-left: auto; margin-right: auto;" src="https://images.metmuseum.org/CRDImages/dp/original/DP808023.jpg" width=100%></img>
 
 ## The Fundamental Roll Mechanic
 
