@@ -46,6 +46,16 @@
 
 ### [Utility Abilities by Art](Utility-Abilities-by-Art)
 
+* [Struction](Struction)
+* [Craft](Craft)
+* [Research](Research)
+* [Athletics](Athletics)
+* [Stealth](Stealth)
+* [Problem-Solving](Problem-Solving)
+* [Leadership](Leadership)
+* [Influence](Influence)
+* [Reconnaissance](Reconnaissance)
+
 ## Allies and Adversaries
 
 ### [Faction Overview](Faction-Overview)
