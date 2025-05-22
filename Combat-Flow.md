@@ -19,7 +19,7 @@ On a normal turn (i.e., after the setup round), a character can **Move**, **Act*
 
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP136957.jpg" width=50%></img>  
+<img style="display: block; text-align: center" src="https://images.metmuseum.org/CRDImages/as/original/DP136957.jpg" width=70%></img>  
 </figure>
 
 ## Movement and the Grid
