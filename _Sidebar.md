@@ -34,6 +34,24 @@
 
 ### [Combat Abilities by Art](Combat-Abilities-by-Art)
 
+#### [Brawling](Brawling)
+
+#### [Dueling](Dueling)
+
+#### [Infusion](Infusion)
+
+#### [Archery](Archery)
+
+#### [Ninjutsu](Ninjutsu)
+
+#### [Kineticism](Kineticism)
+
+#### [Animism](Animism)
+
+#### [Mesmerism](Mesmerism)
+
+#### [Elementalism](Elementalism)
+
 ### [Utility Abilities by Art](Utility-Abilities-by-Art)
 
 ## Allies and Adversaries
