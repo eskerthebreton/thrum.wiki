@@ -82,7 +82,7 @@ There are three basic defensive reactions taken in combat: **Resilience**, **Eva
 The **END** and **FOC** modifiers also determine a character's **Fatigue Tolerance** and **Stress Tolerance** respectively (see Incapacity and Death), which start out equal to 10 plus the corresponding modifier.
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP143140.jpg" width=70%></img>  
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP143140.jpg" width=100%></img>  
 </figure>
 
 ## Speed and Effort Pool
