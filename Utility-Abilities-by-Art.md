@@ -1,4 +1,4 @@
-**Previous:** [Combat Abilities](Combat-Abilities) | **Next:** [Faction-Overview](Faction-Overview) |
+**Previous:** [Combat Abilities by Art](Combat-Abilities-by-Art) | **Next:** [Faction Overview](Faction-Overview) |
 ----------------------------------|-----------------------------:|
 
 ## [Struction](Struction)
