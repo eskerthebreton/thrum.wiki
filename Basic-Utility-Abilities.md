@@ -32,7 +32,7 @@ If a Downtime Activity is associated with a specific Utility Art, then the playe
 ## Basic Utility Abilities
 
 Abilities associated with individual Utility Arts are listed in [Utility Abilities By Art](Utility-Abilities-By-Art), but 
-everyone has access to all of the following Universal Bbilities without needing to select them.
+everyone has access to all of the following Universal Abilities without needing to select them.
 
 ### Push
 
