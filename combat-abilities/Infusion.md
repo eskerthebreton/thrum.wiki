@@ -1,4 +1,5 @@
-[Combat Ability Lists](Combat-Abilities)
+[Combat Abilities By Art](Combat-Abilities-By-Art) |
+-----------------------------------------------------|
 
 ## Infuse Weapon
 
