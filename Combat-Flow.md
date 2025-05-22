@@ -17,11 +17,14 @@ At the start of combat a special **Round Zero** occurs, in which characters take
 
 On a normal turn (i.e., after the setup round), a character can **Move**, **Act**, and take a **Stance**, in that order. Once a character stops moving to take an action, they cannot continue moving afterwards unless their action tells them they can. Following the resolution of their action, they can choose to remain in their current stance or switch to a different one. All characters have access to several **Basic Actions** and **Basic Stances**, in addition to those granted by abilities they choose during character creation and leveling up.
 
-Combat takes place on a grid consisting of squares. 
+
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP136957.jpg" width=50%></img>  
+</figure>
 
 ## Movement and the Grid
 
-Movement is measured in **squares**, and orthogonal and diagonal steps count the same (1 square each).
+Combat takes place on a square grid. Movement is measured in **squares**, and orthogonal and diagonal steps count the same (1 square each).
 
 ### Range 
 
