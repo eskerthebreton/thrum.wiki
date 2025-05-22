@@ -11,7 +11,7 @@
 **Range:** 3  
 **Target:** One enemy  
 **Succeed:** Deal **Fatigue** equal to one plus the number of stacks of **Mark** on the target. If the target becomes incapacitated, clear all stacks of **Mark** and become **Hidden**. Otherwise, reduce their **Mark** by one.  
-**Effect:** You may move up to half your speed (round up) (plus [Tier]-1 additional spaces) after this ability resolves, hit or miss.
+**Effect:** You may move up to half your speed (round up) (plus [Tier]-1 additional spaces) after this ability resolves, hit or miss.  
 **Critical:** If the target becomes incapacitated, they retain half their stacks of **Mark** (round up). Otherwise, they retain all of them.  
 
 ## Study
