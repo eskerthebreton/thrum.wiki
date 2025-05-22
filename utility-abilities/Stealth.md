@@ -2,7 +2,7 @@
 -----------------------------------------------------|
 
 <figure>
-<img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP813174.jpg" width=25%></img>  
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP813174.jpg" width=60%></img>  
 </figure>
 
 ## Silent Pursuit
