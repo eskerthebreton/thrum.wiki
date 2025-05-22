@@ -1,6 +1,10 @@
 [Combat Abilities By Art](Combat-Abilities-By-Art) |
 -----------------------------------------------------|
 
+<figure>
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP147728.jpg" width=25%></img>  
+</figure>
+
 ## Fire Burst
 
 **Type:** Action (Physical Attack)  
