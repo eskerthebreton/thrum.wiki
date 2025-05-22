@@ -2,7 +2,7 @@
 ----------------------------------|-----------------------------:|
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP147708.jpg" width=70%></img>  
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP147708.jpg" width=100%></img>  
 </figure>
 
 ## Arcs, Episodes, Scenes and Gambits
