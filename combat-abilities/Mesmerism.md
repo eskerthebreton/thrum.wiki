@@ -1,6 +1,10 @@
 [Combat Abilities By Art](Combat-Abilities-By-Art) |
 -----------------------------------------------------|
 
+<figure>
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP700761.jpg" width=30%></img>  
+</figure>
+
 ## Compulsion
 
 **Type:** Action (Mental Attack)  
