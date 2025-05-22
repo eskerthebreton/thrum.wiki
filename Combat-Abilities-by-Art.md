@@ -1,6 +1,10 @@
 **Previous:** [Character Creation and Progression](Character-Creation-and-Progression) | **Next:** [Utility Abilities by Art](Utility-Abilities-by-Art) |
 ----------------------------------|-----------------------------:|
 
+<figure>
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP144009.jpg" width=100%></img>  
+</figure>
+
 ## [Brawling](Brawling)
 
 ## [Dueling](Dueling)
