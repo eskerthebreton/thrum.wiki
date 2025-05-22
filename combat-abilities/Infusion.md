@@ -2,7 +2,7 @@
 -----------------------------------------------------|
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP810349.jpg" width=50%></img>  
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP810349.jpg" width=25%></img>  
 </figure>
 
 ## Infuse Weapon
