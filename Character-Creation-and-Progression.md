@@ -2,7 +2,7 @@
 ----------------------------------|-----------------------------:|
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP808889.jpg" width=50%></img>  
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP808889.jpg" width=100%></img>  
 </figure>
 
 Players begin with a pool of 1 **General Attribute** points, 2 **Specific Atribute** points, 3 **Combat Arts** points and 3 **Utility Arts** points. 
