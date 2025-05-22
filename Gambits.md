@@ -42,7 +42,7 @@ Player Net Roll |     Outcome       |  Description
 
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP877472.jpg" width=50%></img>  
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP877472.jpg" width=70%></img>  
 </figure>
 
 ## Consequences

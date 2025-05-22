@@ -2,7 +2,7 @@
 ----------------------------------|-----------------------------:|
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP875888.jpg" width=50%></img>  
+<img style="display: block; text-align: center" src="https://images.metmuseum.org/CRDImages/dp/original/DP875888.jpg" width=100%></img>  
 </figure>
 
 ## Rounds and Turns

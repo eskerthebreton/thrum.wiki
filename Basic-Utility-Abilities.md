@@ -2,7 +2,7 @@
 ----------------------------------|-----------------------------:|
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP807762.jpg" width=70%></img>  
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP807762.jpg" width=100%></img>  
 </figure>
 
 ## Types of Abilities
