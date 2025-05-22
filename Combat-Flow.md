@@ -103,7 +103,7 @@ Evasion rolls use your **REF** modifier and is made with **+1 Boon** but also co
 In some cases, an ability may list a **Trigger**. In these cases any effect listed after the trigger occurs only when the triggering condition is satisfied. In the event multiple characters have effects triggered by a common trigger, they resolve in initiative order (from the top of the order down). If an effect is triggered by the effect of another triggered effect, they resolve in **last-in-first-out** order (i.e., as a "stack"). In other words, triggered effects preempt the remaining resolution of any abilities that create their trigger.
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/rl/original/DP-13666-004.jpg" width=50%></img>  
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/rl/original/DP-13666-004.jpg" width=70%></img>  
 </figure>
 
 
