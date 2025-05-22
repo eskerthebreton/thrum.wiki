@@ -35,12 +35,11 @@ In the following Episode, they have a Scene in which they attempt to get past th
 
 A final Episode in the Arc might consist of a Scene in which they try to make it out of the building with the item, and another in which they try to navigate through the sewers to get back to a safe location. Once again, either or both of these Scenes could feature combat as appropriate. Depending on the level of detail the players and GM want to play out, this could be collapsed into a two Episode Arc, or it might even be abstracted into a single Episode. Conversely, the reconnaissance process might involve more than one Episode.
 
-
-## Arcs as an Informal Social Contract
-
 <figure>
 <img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP810161.jpg" width=50%></img>  
 </figure>
+
+## Arcs as an Informal Social Contract
 
 At the start of a campaign once some potential plot hooks have been presented, and each time the party wraps up an Arc, the players and GM should work together to figure out what the party wants to achieve during their next Arc. This can involve an in-character discussion with occasional interjection from the GM, or it can simply be an out-of-character discussion. Following the example Arc described above, perhaps the party heard about the existence of the artifact during their previous Arc, or was approached by an NPC about retrieving it, and decides that they want to pursue that goal for their next Arc.
 
