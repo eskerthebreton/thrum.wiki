@@ -2,7 +2,7 @@
 ----------------------------------|-----------------------------:|
 
 <figure>
-<img style="https://images.metmuseum.org/CRDImages/dp/original/DP810923.jpg" width=30%></img>
+<img src="https://images.metmuseum.org/CRDImages/dp/original/DP810923.jpg" width=30%></img>
 </figure>
 
 ## Statuses
