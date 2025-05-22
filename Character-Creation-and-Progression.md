@@ -99,6 +99,10 @@ Sid decides they want their character to be quick witted and good with their han
 
 Sid can choose any three Combat Abilities divided in any way they like between **Dueling** and **Kineticism**. Alternatively they could choose only two abilities if they want to take a Kineticism Ability to Tier 2 (they can't upgrade a Dueling ability yet as they only have +1 _direct_ investment there) 
 
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP341225.jpg" width=50%></img>  
+</figure>
+
 ## Leveling Up
 
 Characters can raise modifiers and gain and upgrade abilities as they level up, per the following table. Whenever the table indicates +1 to an Art, both a Combat Art and a Utility Art are raised. Moreoever, whenever a character gains a direct bonus to a Combat Art or Utility Art, they also select a new combat or utility ability, respectively (it does not have to come from discipline that was raised). At any given level a character has an accumulated number of ability picks (and/or ability upgrades) for each of combat and utility, as specified by the table. 
