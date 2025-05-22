@@ -5,6 +5,7 @@
 <img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP149399.jpg" width=100%></img>  
 </figure>
 
+## Basic Abilities
 
 All characters have access to the following abilities in addition to the ones they choose during character creation or level-up.
 
