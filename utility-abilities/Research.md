@@ -1,6 +1,9 @@
 [Utility Abilities By Art](Utility-Abilities-By-Art) |
 -----------------------------------------------------|
 
+<figure>
+<img style="display: block;" src="https://collectionapi.metmuseum.org/api/collection/v1/iiif/372663/763544/main-image" width=60%></img>  
+</figure>
 
 ## Historical Aside
 

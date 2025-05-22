@@ -1,6 +1,10 @@
 [Utility Abilities By Art](Utility-Abilities-By-Art) |
 -----------------------------------------------------|
 
+<figure>
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP801128.jpg" width=100%></img>  
+</figure>
+
 ## Quickfingered
 
 **Type:** Gambit Modifier (Proactive)  
