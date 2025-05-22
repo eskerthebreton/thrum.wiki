@@ -1,6 +1,11 @@
 [Combat Abilities By Art](Combat-Abilities-By-Art) |
 -----------------------------------------------------|
 
+<figure>
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP811523.jpg" width=30%></img>  
+</figure>
+
+
 ## Three Body Problem
 
 **Type:** Action (Physical Attack)  
