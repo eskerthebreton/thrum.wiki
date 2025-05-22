@@ -1,6 +1,10 @@
 [Combat Abilities By Art](Combat-Abilities-By-Art) |
 -----------------------------------------------------|
 
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP146856.jpg" width=50%></img>  
+</figure>
+
 ## Chokehold
 
 **Type:** Action (Physical Attack)  

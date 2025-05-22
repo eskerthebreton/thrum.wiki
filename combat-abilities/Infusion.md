@@ -1,6 +1,10 @@
 [Combat Abilities By Art](Combat-Abilities-By-Art) |
 -----------------------------------------------------|
 
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP810349.jpg" width=50%></img>  
+</figure>
+
 ## Infuse Weapon
 
 **Type:** Action  
