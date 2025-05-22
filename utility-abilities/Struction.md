@@ -1,6 +1,10 @@
 [Utility Abilities By Art](Utility-Abilities-By-Art) |
 -----------------------------------------------------|
 
+<figure>
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP141077.jpg" width=100%></img>  
+</figure>
+
 ## Accessible Design
 
 **Type:** Gambit Modifier (Proactive)  
