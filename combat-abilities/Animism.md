@@ -5,7 +5,9 @@
 <img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP809340.jpg" width=50%></img>  
 </figure>
 
-**Definition: Minion** Some Animism abilities refer to a **Minion**. This is a creature that counts as an ally of you and your other allies for the purpose of other abilities, but it does not take a turn or have its own statistics. It is immune to Mental Attacks as well as to **Stress** and all statuses. If it is targeted with a Physical Attack, its controller contest with their **Resolve**. If it would take **Fatigue** its controller may choose to take **Stress** instead. If they don't, it disappears.
+### Definition: Minion 
+
+Some Animism abilities refer to a **Minion**. This is a creature that counts as an ally of you and your other allies for the purpose of other abilities, but it does not take a turn or have its own statistics. It is immune to Mental Attacks as well as to **Stress** and all statuses. If it is targeted with a Physical Attack, its controller contest with their **Resolve**. If it would take **Fatigue** its controller may choose to take **Stress** instead. If they don't, it disappears.
 
 ## Ameliorate
 
