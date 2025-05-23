@@ -1,6 +1,10 @@
 [Utility Abilities By Art](Utility-Abilities-By-Art) |
 -----------------------------------------------------|
 
+<figure>
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP838174.jpg" width=100%></img>  
+</figure>
+
 ## Create a Diversion
 
 **Type:** Gambit Modifier (Proactive)  

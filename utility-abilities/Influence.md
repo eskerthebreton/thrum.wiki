@@ -1,6 +1,11 @@
 [Utility Abilities By Art](Utility-Abilities-By-Art) |
 -----------------------------------------------------|
 
+<figure>
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP-19593-001.jpg" width=100%></img>  
+</figure>
+
+
 ## Shrewd Negotiation
 
 **Type:** Gambit Modifier (Proactive)  
