@@ -2,7 +2,7 @@
 -----------------------------------------------------|
 
 <figure>
-<img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP700761.jpg" width=30%></img>  
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP700761.jpg" width=50%></img>  
 </figure>
 
 ## Compulsion

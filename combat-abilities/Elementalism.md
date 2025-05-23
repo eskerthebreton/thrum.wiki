@@ -2,7 +2,7 @@
 -----------------------------------------------------|
 
 <figure>
-<img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP147728.jpg" width=50%></img>  
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP147728.jpg" width=100%></img>  
 </figure>
 
 ## Fire Burst
