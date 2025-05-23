@@ -2,7 +2,7 @@
 -----------------------------------------------------|
 
 <figure>
-<img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP838174.jpg" width=100%></img>  
+<img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP805514.jpg" width=50%></img>  
 </figure>
 
 ## Create a Diversion
