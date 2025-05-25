@@ -2,7 +2,7 @@
 ----------------------------------|-----------------------------:|
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP873641.jpg" width=70%></img>  
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP873641.jpg" width=100%></img>  
 </figure>
 
 ## Lucre and Eunoia
@@ -15,11 +15,11 @@ Whereas **Eunoia** is an abstract representation of social capital in general th
 
 Infamy is not necessarily bad. For some purposes, Infamy will make interactions with the associated party more difficult, but for others (such as extracting concessions via intimidation) it may be beneficial. Renown will typically confer a bonus to certain Gambit rolls involving interaction with the faction in question. Infamy may also confer a bonus to Gambit rolls, on either the player or opposition side depending on the nature of the Gambit.
 
-## Downtime
-
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP830909.jpg" width=70%></img>  
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP830909.jpg" width=100%></img>  
 </figure>
+
+## Downtime
 
 Day to day existence is stressful and conflict is common. From time to time, the Player Characters will want to spend some time away from conflict and stress to recover from these daily strains. This allows them to restore deficits to their Fatigue and Stress Tolerance scores incurred during combat, as well as potentially taking opportunities for personal growth. However, the level of safety and comfort needed for such restoration is not come by easily: the PCs will need to expend resources, in the form of either monetary currency or earned social capital, in exchange for these periods of respite.
 
