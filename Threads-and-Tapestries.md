@@ -36,7 +36,7 @@ In the following Episode, they have a Scene in which they attempt to get past th
 A final Episode in the Arc might consist of a Scene in which they try to make it out of the building with the item, and another in which they try to navigate through the sewers to get back to a safe location. Once again, either or both of these Scenes could feature combat as appropriate. Depending on the level of detail the players and GM want to play out, this could be collapsed into a two Episode Arc, or it might even be abstracted into a single Episode. Conversely, the reconnaissance process might involve more than one Episode.
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP810161.jpg" width=50%></img>  
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP810161.jpg" width=100%></img>  
 </figure>
 
 ## Arcs as an Informal Social Contract
@@ -60,7 +60,7 @@ Once GM and players have a consensus on the Arc objective, they should identify 
 A good guideline is that each member of the party should have the opportunity to take a leading role where their skillset can shine, in at least one Episode at least every two Arcs. For instance, if one character is skilled in Research or Reconnaissance, then they will likely take a leading role in the first Episode. Another might take the lead as the party tries to get into the building using their Influence, Stealth, or Problem-Solving. A third might shine in facilitating a speedy exit using Athletics. By outlining a rough Episodic structure for an Arc, it helps to create an informal social contract at the table: Players make a commitment to pursue a specific goal for the next few sessions, helping the GM limit the scope of their preparation for that period, and in return, the players retain the ability to forge their own path on a larger scale and prevent "railroading".
 
 <figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP800950.jpg" width=50%></img>  
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP800950.jpg" width=100%></img>  
 </figure>
 
 ## Clocks
