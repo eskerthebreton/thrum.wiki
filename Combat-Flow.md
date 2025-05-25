@@ -166,7 +166,7 @@ Upon becoming Incapacitated, and at the end of each of their turns while Incapac
 **Incapacity** can end in three ways:
 
 * The corresponding **Load** (Fatigue/Stress) is reduced to zero while the character's **Tolerance** is still positive
-* If another character targets them with the **Resuscitate** action
+* Another character targets them with the **Resuscitate** action
 * Another ability is used that ends Incapacitated
 
 Since the **Load** ticks down each turn a character spends Incapacitated, they will eventually revive on their own (at the expense of lost **Tolerance**), even during combat. Both Load scores are immediately set to zero when combat ends, so any Incapacitated characters can immediately return to action, provided their Tolerance has not been reduced to zero by then.
