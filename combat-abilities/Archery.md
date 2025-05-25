@@ -10,7 +10,7 @@
 **Type:** Action (Physical Attack)  
 **Range:** 6  
 **Target:** One enemy  
-**Special:** Does not trigger effects triggered by being targeted or attacked
+**Special:** Does not trigger any Triggered Effects normally triggered by being targeted or attacked  
 **Succeed:** Deal **Fatigue**
 
 ## Trick Shot
@@ -19,20 +19,21 @@
 **Range:** 6  
 **Target:** One enemy  
 **Succeed:** Deal **Fatigue**  
-**Critical:** Make a Physical Attack against a second enemy in range of the first (as if you were standing in the space of the first target), dealing **Fatigue** on a success. This can chain if the followup attack is also a Critical.
+**Critical:** Repeat this action immediately, targeting an enemy that has not been targeted by this ability this turn as if you were standing in the space of the first target. You have **+1 Bane** on the attack for each previous target of this ability this 
 
 ## Flaming Arrow
 
 **Type:** Action (Physical Attack)  
 **Range:** 6  
 **Target:** One enemy  
-**Succeed:** Deal **Fatigue** and inflict **Burning**.
+**Succeed:** Deal **Fatigue** and inflict **+1 Burning**.
 
 ## Point Blank Shot
 
 **Type:** Action (Physical Attack)  
 **Range:** 2  
 **Target:** One enemy  
+**Special:** You have **+1 Bane** on the attack if you are adjacent to the target  
 **Succeed:** Deal **Fatigue** and push the target up to 1+[Tier] spaces (you may move them any direction provided each square of movement is in the same direction and leaves them further from you than they started)  
 **Critical:** Push the target up to 1+2[Tier] spaces instead
 

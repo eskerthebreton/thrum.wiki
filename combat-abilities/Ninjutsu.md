@@ -10,16 +10,18 @@
 **Type:** Action (Physical Attack)  
 **Range:** 3  
 **Target:** One enemy  
-**Succeed:** Deal **Fatigue** equal to one plus the number of stacks of **Mark** on the target. If the target becomes incapacitated, clear all stacks of **Mark** and become **Hidden**. Otherwise, reduce their **Mark** by one.  
-**Effect:** You may move up to half your speed (round up) (plus [Tier]-1 additional spaces) after this ability resolves, hit or miss.  
+**Special:** You have **+1 Boon** on the attack for each stack of **Mark** on the target  
+**Succeed:** Deal **Fatigue** equal to one or the number of stacks of **Mark** on the target (whichever is greater). If the target becomes incapacitated, clear all stacks of **Mark** and become **Hidden**. Otherwise, reduce their **Mark** by one.  
 **Critical:** If the target becomes incapacitated, they retain half their stacks of **Mark** (round up). Otherwise, they retain all of them.  
 
-## Study
+## Poison Dagger
 
-**Type:** Action  
-**Range:** 3  
+**Type:** Action (Physical Attack)  
+**Range:** 1
 **Target:** One enemy  
-**Effect:** The target is **Scouted** and you become **Hidden**  
+**Succeed:** The target is **Scouted**, **+1 Vulnerable**, and is **Weakened** until the end of their next turn
+**Critical** Deal **Fatigue**
+**Effect:** You may move up to half your speed (round up) (plus [Tier]-1 additional spaces) after this ability resolves, hit or miss.  
 
 ## Flashbang
 
@@ -35,10 +37,14 @@
 **Trigger:** You fail an **Evasion** roll  
 **Effect:** You may treat the roll as a success. If you do, end this stance.
 
-## Seize the Opportunity
+## Study
 
 **Type:** Stance  
-**Effect:** Gain +1 Boon on Attacks against targets with **Mark**  
+**Range:** 3  
+**Target:** One enemy  
+**Effect:** The target is **Scouted** and you become **Hidden**.  
+**Trigger:** A **Scouted** enemy enters a square adjacent to you  
+**Effect:** The target immediately gains **+1 Mark**  
 
 ## Fleet Footed
 

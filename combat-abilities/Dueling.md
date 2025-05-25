@@ -33,7 +33,7 @@
 **Type:** Stance  
 **Range:** 1  
 **Trigger:** An enemy in range targets you with an attack.  
-**Effect:** You may contest using Dueling, resolving as with Resilience. On a **Critical**, make a Physical Attack against the triggering enemy, dealing **Fatigue** on a success.
+**Effect:** You may contest using Dueling, resolving as with Resilience. If your contesting roll is a **Critical**, make a Physical Attack against the triggering enemy, dealing **Fatigue** on a success.
 
 ## Pivot
 

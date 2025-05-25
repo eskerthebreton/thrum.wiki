@@ -14,33 +14,38 @@ If X is reduced to 0 the status ends.
 
 When the affected character takes **Fatigue** or **Stress**, they take an additional X **Fatigue** or **Stress** (respectively) and this status ends.
 
-### Slowed X 
-
-Affected character has -2 Speed and cannot take stances.
-
 ### Bleed X
 
-At the start of the affected character's turn, they must roll against their Fatigue Tolerance as if from taking Fatigue.
-
-### Dazed X
-
-The affected character has **+1 Bane** on all defensive rolls.
+At the end of the affected character's turns, they must make an **Incapacity Roll** as if from taking Fatigue.
 
 ### Blinded X
 
 Abilities used by the affected character have their range halved (rounded up) and attacks targeting enemies in nonadjacent spaces are at **+1 Bane**.
 
-### Burning 
+### Dazed X
 
-The affected character takes **Fatigue** at the end of their turn and then end this status. They may forego their normal **Move** or take the **Recover** action to end the status without taking Fatigue.
+The affected character has **+1 Bane** on all defensive rolls.
+
+### Burning X
+
+The affected character takes **Fatigue** at the end of their turn. If they take the **Recover** action, this status ends.
+
+### Slowed X 
+
+Affected character has -2 Speed and cannot use **Evasion**
 
 ### Immobilized 
 
 Affected character cannot move except via teleportation or being moved by another effect.
 
+### Weakened
+
+Affected character has **+1 Bane** on all offensive rolls.
+
 ### Disoriented 
 
-When the affected character tries to move to an adjacent space, they must roll 2d6. On a result of 7 they move as intended and this effect ends. If the result is greater than 7, count a number of spaces clockwise around them equal to the difference beginning with the intended destination as the first space. They move instead to the resulting space (so, on an 8 they move to the intended position). If the result is less than 7, instead proceed similarly counterclockwise.
+When the affected character tries to move to an adjacent space, they must roll 2d6. On a result of 7 they move as intended and this effect ends. If the result is greater than 7, count a number of spaces clockwise from 8 to the result beginning with the intended destination on 8. They move instead to the resulting space (so, on an 8 they move to the intended position). If the result is less than 7, instead count down to the result starting with 6, proceeding counterclockwise.
+
 
 ### Stunned 
 

@@ -8,7 +8,7 @@
 ## Infuse Weapon
 
 **Type:** Action  
-**Effect:** Make a Basic Attack against a valid target resolved using Infusion. If you succeed, choose one of the following statuses to apply to the target: **Burning**, +1 **Slowed**, +1 **Blinded** or +1 **Dazed**  
+**Effect:** Make a Basic Attack against a valid target resolved using Infusion. If you succeed, choose one of the following statuses to apply to the target: **+1 Burning**, +1 **Slowed**, +1 **Blinded** or +1 **Dazed**  
 
 ## Selective Ward
 

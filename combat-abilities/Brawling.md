@@ -5,13 +5,6 @@
 <img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP146856.jpg" width=100%></img>  
 </figure>
 
-## Chokehold
-
-**Type:** Action (Physical Attack)  
-**Range:** 1  
-**Target:** One character  
-**Succeed:** Target is **Immobilized** until the end of your next turn or until you are no longer in range. They may use their action to attempt to break the grapple by rolling **MIG** contested by your **END**. You may attempt to maintain the effect on up to [Tier] targets immediately after any other action (no action cost) on subsequent turns as long as you remain in range. You may drag immobilized targets at a cost of +1 additional square per square moved.   
-**Critical:** Deal **Fatigue**
 
 ## Sockem
 
@@ -30,6 +23,14 @@
 **Succeed:** If the target is an enemy, they take **Fatigue**  
 **Critical:** You may move the target to any space adjacent to their starting position.
 
+## Chokehold
+
+**Type:** Action (Physical Attack)  
+**Range:** 1  
+**Target:** One character  
+**Succeed:** Target is **Immobilized** and **Weakened** until the end of your next turn or until you are no longer in range. They may use their action to attempt to break this effect by rolling **MIG** contested by your **END**. You may attempt to maintain the effect on up to [Tier] targets immediately after any other action (no action cost) on subsequent turns as long as you remain in range. You may drag immobilized targets at a cost of +1 additional square per square moved.   
+**Critical:** Deal **Fatigue**
+
 ## Guardian
 
 **Type:** Stance  
@@ -45,7 +46,7 @@
 **Trigger:** An enemy within range targets one of your allies with an ability.  
 **Effect:** Move to any open space adjacent to the triggering enemy and make a Physical Attack  
 **Succeed:** Deal **Fatigue**.   
-**Critical:** The target may redirect the triggering ability to you. If they don't, it resolves at **+1 Bane**.  
+**Critical:** The target may redirect the triggering ability to you. If they don't, they are **Weakened** until the end of their turn.
 
 ## Indefatigable
 
