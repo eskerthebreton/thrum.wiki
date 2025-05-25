@@ -153,7 +153,7 @@ In some cases, an ability may list a **Trigger**. In these cases any effect list
 </figure>
 
 
-## Fatigue and Stress 
+## Fatigue, Stress and Incapacity
 
 Unlike in many other games, characters do not have hit points (or a health pool). Instead, attacks will usually specify that they deal **Fatigue** or **Stress** when they connect. When a ability deals Fatigue or Stress, the target receives +1 to their **Fatigue Load** or **Stress Load** respectively. These load scores start out at 0, and are reset to 0 when combat ends.
 
@@ -161,7 +161,7 @@ Immediately after Fatigue or Stress is added to a target's **Fatigue Load** or *
 
 To make an **Incapacity Roll**, roll 2d6 and add the character's **Fatigue Load** or **Stress Load** (depending on which triggered the roll). If the total exceeds (not ties) the character's **Fatigue Tolerance** or **Stress Tolerance** (respectively), they are **Incapacitated (Fatigue)** or **Incapacitated (Stress)** and cannot move, act, or take stances until they are no longer Incapacitated.
 
-Upon becoming Incapacitated, and at the end of each of their turns while Incapacitated, a character's corresponding **Tolerance** score (Fatigue or Stress depending on which form of Incapacitated they are) is reduced by 1 as is their **Fatigue Load** or **Stress Load**. If either of a character's tolerance scores ever reaches zero, they can not continue participating in the campaign. This may not necessarily mean they are dead -- it could be that are comatose, or require extended convalescence, etc. It is up to the table to decide whether this means the player controlling that character needs to make a new character, whether their character can return to the action after some amount of downtime, etc.
+Upon becoming Incapacitated, and at the end of each of their turns while Incapacitated, a character's corresponding **Tolerance** score (Fatigue or Stress depending on which form of Incapacitated they are) is reduced by 1 as is their **Fatigue Load** or **Stress Load**. If either of a character's tolerance scores ever reaches zero, they cannot continue participating in the campaign. This may not necessarily mean they are dead -- it could be that are comatose, or require extended convalescence, etc. It is up to the table to decide whether this means the player controlling that character needs to make a new character, whether their character can return to the action after some amount of downtime, etc.
 
 **Incapacity** can end in three ways:
 
