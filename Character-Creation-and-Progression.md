@@ -137,7 +137,7 @@ Sid can choose any three Combat Abilities divided in any way they like between *
 Characters can raise modifiers and gain and upgrade abilities as they level up. The table below indicates the cumulative number of Attribute Points and Training Points a character should have by any given level. The number Combat Ability Points is always equal to the total Combat Training level, and likewise for  Utility Ability points.
 
 Level | General Attribute Points   | Specific Attribute Points | Utility Training | Combat Training
-------|----------------------------|---------------------------|------------------|----------------  
+:----:|:--------------------------:|:-------------------------:|:----------------:|:--------------:  
    1  |            1               |          2                |           3      |           3    
    2  |            1               |          2                |           3      |           4    
    3  |            1               |          3                |           4      |           4    
