@@ -5,34 +5,72 @@
 <img style="display: block; text-align: center" src="https://images.metmuseum.org/CRDImages/dp/original/DP875888.jpg" width=100%></img>  
 </figure>
 
+## Overview of Combat
+
+The order of events in combat is as follows:
+
+1. **NPC Placement:** The GM places NPCs on the combat map
+2. **Initiative**: All characters (both sides) roll 2d6 adding their Initiative modifier
+3. **Round Zero:** PCs select starting positions within the designated **Deployment Zone**, and take initial **Stances**
+4. **Rounds 1+:** PC and NPC turns occur in descending order of rolled initiative, each consisting of a **Move**, **Action** and **Stance**. This repeats until either:
+
+    * All PCs are incapacitated or removed from combat
+    * All NPCs are incapacitated or removed from combat
+    * A specified **Win Condition** or **Defeat Condition** is met
+    
+5. **End of Combat:** Any incapacitated PCs recover, current **Fatigue** and **Stress** are reset to 0, and current **Fatigue Tolerance** and **Stress Tolerance** are recorded
+
 ## Rounds and Turns
 
-Combat is divided into **Rounds**, in which each character (PC and NPC) participating in the combat (that round) takes a **Turn**. When a combatant enters the fight, they make a REF roll (rolling 2d6 and adding their REF modifier). This total determines their **Initiative**. 
+Combat is divided into **Rounds**, in which each character (PC and NPC) participating in the combat (that round) takes a **Turn**. 
 
-Turns within a round take place in descending order of initiative. This order remains the same round after round unless a character elects to **Delay** their turn. A player (or the GM) can choose to delay acting in a round until a specified point in the initiative order. If they do, their turns take place at that later position for the rest of the combat. This can only be done once per round, so if for instance Bob rolled the highest initiative total, and elects to delay their turn until after Alice, Alice could choose in turn to delay her turn until after Bob, but at that point Bob would have to act (he cannot delay again).
+### Initiative
 
-At the start of combat a special **Round Zero** occurs, in which characters take no actions, but on their turn can position themselves within the **Deployment Zone** designated by the GM, and enter a **Stance** (see Action Economy).
+Before combat starts, each combatant participating in the fight rolls **Initiative**, by rolling 2d6 and adding their Initiative modifier.
+
+Turns within a round take place in descending order of Initiative. This order remains the same round after round unless a character elects to **Delay** their turn. 
+
+### Delayed Turns
+
+A player (or the GM) can choose to delay acting in a round until a specified point in the initiative order. If they do, their turns take place at that later position for the rest of the combat. This can only be done once per round, so if for instance Bob rolled the highest initiative total, and elects to delay their turn until after Alice, Alice could choose in turn to delay her turn until after Bob, but at that point Bob would have to act (he cannot delay again).
+
+## Round Zero
+
+At the start of combat a special **Round Zero** occurs, in which characters take no actions, but on their turn can position themselves within the **Deployment Zone** designated by the GM, and enter a **[Stance](#The-Structure-of-a-Turn)**
 
 ### The Structure of a Turn
 
-On a normal turn (i.e., after the setup round), a character can **Move**, **Act**, and take a **Stance**, in that order. Once a character stops moving to take an action, they cannot continue moving afterwards unless their action tells them they can. Following the resolution of their action, they can choose to remain in their current stance or switch to a different one. All characters have access to several **Basic Actions** and **Basic Stances**, in addition to those granted by abilities they choose during character creation and leveling up.
+On their turn, a character does the following in order:
 
+1. **Move** up to their **Speed** (See [Movement](#Movement-and-the-Grid))
+2. Take an **Action** provided by either a **[Basic Combat Ability](Basic-Combat-Abilities)** or an ability selected from a [Combat Art](Combat-Abilities-by-Art)
+3. Take a new **Stance** (provided by either a **[Basic Combat Ability](Basic-Combat-Abilities)** or an ability selected from a Combat Art) ending the current one, or remain in the current one
+
+Once a character stops moving to take an action, they cannot continue moving afterwards unless their action tells them they can. Characters can only maintain one Stance at a time. All characters have access to all of the [Basic Combat Abilities](Basic-Combat-Abilities) at any time, which provide options for Actions and Stances that supplement those they gain from abilities they select from Combat Arts.
 
 <figure>
-<img style="display: block; text-align: center" src="https://images.metmuseum.org/CRDImages/as/original/DP136957.jpg" width=70%></img>  
+<img style="display: block; text-align: center" src="https://images.metmuseum.org/CRDImages/as/original/DP136957.jpg" width=100%></img>  
 </figure>
 
 ## Movement and the Grid
 
-Combat takes place on a square grid. Movement is measured in **squares**, and orthogonal and diagonal steps count the same (1 square each).
+Combat takes place on a square grid. Both movement and distance are measured in **Squares**.
 
-### Range 
+### Movement and Range 
 
-A square counts as **adjacent** to another square if it is one step away (i.e., each square has 8 adjacent squares surrouding it). The distance between two squares is equal to the movement that would be needed to travel from one square to the other when moving unhampered. This produces a simple rule: The disttance between any two squares is always the longer of the two of the horizontal and vertical separation between them: if a square is 7 squares to the "west" and 4 squares to the "north", it is 7 squares away, because the shortest path to it requires 7 steps. A target is valid for an ability with Range X if the distance between them is X or less.
+A square counts as **Adjacent** to another square if it orthogonally or diagonally adjacent (i.e., each square has 8 adjacent squares surrouding it). Moving to any adjacent square costs one square of movement unless the terrain or an effect alters this cost.
+
+The distance between two squares is equal to the "birds-eye" movement that would be needed to travel from one square to the other when moving unhampered. In other words, squares adjacent to adjacent squares that are not themselves adjacent to the starting point are at range 2, squares adjacent to those that are not at range 1 or 2 are at range 3, etc. 
+
+This produces a simple rule: The distance between any two squares is always **the longer of the two of the horizontal distance between their respective columns and the vertical distance between their respective rows** on the grid. So if a square is 7 squares to the "west" and 4 squares to the "north", it is 7 squares away, because the shortest path to it requires 7 steps. 
+
+A target is valid for an ability with Range X if the distance between them is X or less.
 
 ### Areas of Effect
 
-When something targets an area, its area of effect is either listed as **Area X** or as an **Aura X** (where X is an integer). An **Area X** consists of a square on the grid which is X unit squares on a side. So, an Area 2 is a 2x2 square, Area 3 is a 3x3, and so on. The area must have at least one of its spaces within the range of the ability that places it.
+When something targets an area, its area of effect is either listed as **Area X** or as an **Aura X** (where X is an integer). 
+
+An **Area X** consists of a square on the grid which is X unit squares on a side. So, an Area 2 is a 2x2 square, Area 3 is a 3x3, and so on. The area must have at least one of its spaces within the range of the ability that places it.
 
 An **Aura X** area consists of all squares at a distance X or less from the ability user and remains centered on the target even if they move. So, an Aura 1 effect impacts a 3x3 square centered on the source, an Aura 2 effect impacts a 5x5 square, etc.
 
@@ -40,7 +78,12 @@ An **Aura X** area consists of all squares at a distance X or less from the abil
 
 #### Elevation 
 
-The default is that map squares are at Elevation 0. Squares that are higher or lower are labeled in discrete increments above or below this baseline, (+1, +2, -1, -2, etc). Characters can ascend or descend one elevation level as part of moving to an adjacent square. For each increment beyond the first, it costs +1 square of movement to ascend or descend. Characters wishing to descend to an adjacent square which is 2 or more elevations below without expending extra movement may make an END or REF roll, contested by the environment rolling with a bonus equal to the difference in elevation. On a success they land on the lower terrain with no adverse effect. On a fail they are **+1 Slowed**.
+The default is that map squares are at Elevation 0. Squares that are higher or lower are labeled in discrete increments above or below this baseline, (+1, +2, -1, -2, etc). 
+
+Characters can ascend or descend one elevation level as part of moving to an adjacent square without any additional movement cost. For each increment beyond the first, it costs +1 square of movement to ascend or descend.
+
+Characters can descend to an adjacent square which is 2 or more elevations below _without_ expending extra movement by making an **Endurance** or **Reflex** roll (their choice), 
+contested by the environment, which has an opposition level equal to the difference in elevation. On a success they land on the lower terrain with no adverse effect. On a fail they are **+1 Slowed**. If they have already expended movement equal to their new speed, they cannot move further and are **+1 Dazed**. The same process applies if a character is moved involuntarily in a manner that causes them to descend two or more elevation levels in a single square.
 
 #### Difficult Terrain
 
@@ -48,15 +91,17 @@ Moving into a space designated as **Difficult Terrain** costs +1 square of movem
 
 #### Cover
 
-Characters adjacent to terrain which is +2 or more levels of elevation higher than their space have **Cover** against Physical Attacks originating from spaces on the opposite side of and at a lower elevation level than the source of cover. To determine whether cover applies, draw a line perpendicular to the one connecting the target and the adjacent source of cover (whether cardinal or diagonal). If the attacker is on the opposite side of the line, then cover applies. For example, if the target is directly to the right of the higher ground, then they would have cover from attacks originating anywhere to the left of the vertical line squares containing the higher terrain. If the target is directly adjacent down and to the right, the dividing diagonal would run through higher terrain from the lower left to the upper right.
+Characters adjacent to terrain which is +2 or more levels of elevation higher than their space have **Cover** against Physical Attacks originating from spaces on the opposite side of and at a lower elevation level than the source of cover. To determine whether cover applies, draw a line perpendicular to the one connecting the target and the adjacent source of cover (whether cardinal or diagonal). If the attacker is on the opposite side of the line, then cover applies. 
 
-Attackers targeting a character who has **Cover** roll at +1 Bane.
+For example, if the target is directly to the right of the higher ground, then they would have cover from attacks originating anywhere to the left of the vertical line squares containing the higher terrain. If the target is directly adjacent down and to the right, the dividing diagonal would run through higher terrain from the lower left to the upper right, and the character would have cover from attacks originating to the "northwest" of that diagonal.
+
+If the two squares adjacent to the one providing cover along the dividing line are _also_ +2 or more elevation levels higher than the target, then the character cannot be targeted. Otherwise, an attacker targeting a character with **Cover** rolls their attack at +1 Bane.
 
 ## Action Types and Properties
 
 ### Physical and Mental Attacks
 
-When a character is targeted by an ability with the Attack type, they always have the chance to defend themselves using either a standard defensive roll (their choice of **Resilience** or **Evasion** for Physical Attacks, or **Resolve** for Mental Attacks), or an ability that provides an alternative defensive option. This is the only time characters act outside their turn, unless their current stance has a **Triggered Effect** that can occur outside their turn.
+When a character is targeted by an ability with the Attack type, they always have the chance to defend themselves using either a standard defensive roll (their choice of **Resilience** or **Evasion** for Physical Attacks, or **Evasion** or **Resolve** for Mental Attacks), or an ability that provides an alternative defensive option. This is the only time characters act outside their turn, unless their current stance has a **Triggered Effect** that can occur outside their turn.
 
 ### Overexert
 
@@ -66,7 +111,7 @@ Some abilities allow the ability user to voluntarily take **Stress** in order to
 
 Some abilities create **Terrain Effects**, which are areas that exert an ongoing influence on characters in or passing through them but do not directly target characters. A particular character can only have one Terrain Effect in place at a time: if they create a new one any previously placed Terrain Effects disappear.
 
-Other abilities are tagged as **Buffs**. These generally target the ability user themselves or an allied character and persist until the end of combat unless they specify a condition under which they end sooner. A particular character can have any number of buffs created by their abilities active at a time, but a particular target can benefit from only one at a time. If a target who is already benefitting from a Buff effect is targeted by another one, they may choose whether to end the previous one or decline the new one.
+Other abilities are tagged as **Buffs**. These generally target the ability user themselves or an allied character and persist until the end of combat unless they specify a condition under which they end sooner. A particular character can have any number of Buffs created by their abilities active at a time, but a particular target can benefit from only one at a time. If a target who is already benefitting from a Buff effect is targeted by another one, they may choose whether to end the previous one or decline the new one.
 
 ## Outside of Your Turn
 
@@ -74,25 +119,26 @@ Other abilities are tagged as **Buffs**. These generally target the ability user
 
 When a character is targeted by a Physical Attack they may choose to defend using their choice of **Resilience** or **Evasion**, but must choose which to use before the offensive roll is made. This choice involves tradeoffs, with Evasion representing more of a "gamble" whereas Resilience provides more of a "hedge".
 
-When targeted by a Mental Attack, **Resolve** is analogous to **Resilience**, whereas **Evasion** presents the same "high-risk, high reward" tradeoff.
+When targeted by a Mental Attack, **Resolve** is used in place of **Resilience**. **Evasion** can also be used here, again representing the same "high-risk, high reward" tradeoff.
 
 #### Resilience
 
-Resilience uses your **END** modifier.
+To contest a roll using Resilience, a character uses their **Resilience** modifier (normally equal to their **END** modifier). The possible outcomes are as follows:
 
 * **Success**: Avoid the effect.
-* **Failure**: Take the effect, but unless the roll against you is a Critical, delay the incapacity roll until the end of your next turn.
+* **Failure**: Take the effect, but delay the incapacity roll until the end of your next turn, unless the roll against you is a **Critical**
 
 #### Resolve
 
-Resolve uses your **FOC** modifier.
+To contest using Resolve, a character uses their **Resolve** modifier (normally equal to their **FOC** modifier). The possible outcomes are as follows:
 
 * **Success**: Avoid the effect
 * **Failure**: Take the effect
 
 #### Evasion 
 
-Evasion rolls use your **REF** modifier and is made with **+1 Boon** but also confers **+1 Vulnerable** unless the result is a **Critical**
+To contest using Evasion, a character uses their **Evasion** modifier (normally equal to their your **REF** modifier). 
+They gain an automatic **+1 Boon** on the roll if they are not **Vulnerable**. The possible outcomes (from the defender's perspective) are as follows:
 
 * **Critical**: Avoid the effect
 * **Success**: Avoid the effect but take **+1 Vulnerable**
@@ -107,12 +153,22 @@ In some cases, an ability may list a **Trigger**. In these cases any effect list
 </figure>
 
 
-## Incapacity and Death
+## Fatigue and Stress 
 
-Unlike in many other games, characters do not have hit points (or a health pool). Instead, when a foe is successful in hitting them with an attack, offensive spell, or similar, the target often receives a point of either **Fatigue** or **Stress**. Whenever Fatigue or Stress is added, the GM rolls 2d6, adding the total points of Fatigue or Stress carried by the character (including the new source). If the total exceeds (not ties) the character's corresponding **Tolerance**, they are **Incapacitated (Fatigue)** or **Incapacitated (Stress)** and cannot move, act, or take stances until they are no longer Incapacitated.
+Unlike in many other games, characters do not have hit points (or a health pool). Instead, attacks will usually specify that they deal **Fatigue** or **Stress** when they connect. When a ability deals Fatigue or Stress, the target receives +1 to their **Fatigue Load** or **Stress Load** respectively. These load scores start out at 0, and are reset to 0 when combat ends.
 
-Upon becoming Incapacitated, and at the end of each of their turns while Incapacitated, a character's corresponding Tolerance score (Fatigue or Stress depending on which was the source of the incapacity) is reduced by 1 as is their points of Fatigue or Stress. If either of a character's tolerance scores ever reaches zero, they die. 
+Immediately after Fatigue or Stress is added to a target's **Fatigue Load** or **Stress Load**, an **Incapacity Roll** is made to determine whether the target becomes **Incapacitated** or can stay on their feet. 
 
-Incapacity ends if the corresponding load score (Fatigue/Stress) is reduced to zero, at the end of combat, if another character targets them with the **Resuscitate** action, or another ability is used that ends Incapacitated.
+To make an **Incapacity Roll**, roll 2d6 and add the character's **Fatigue Load** or **Stress Load** (depending on which triggered the roll). If the total exceeds (not ties) the character's **Fatigue Tolerance** or **Stress Tolerance** (respectively), they are **Incapacitated (Fatigue)** or **Incapacitated (Stress)** and cannot move, act, or take stances until they are no longer Incapacitated.
 
-Although current Fatigue and Stress are relatively easy to reduce, diminished Tolerance scores can only be restored by an extended period convalescence or by powerful magic.
+Upon becoming Incapacitated, and at the end of each of their turns while Incapacitated, a character's corresponding **Tolerance** score (Fatigue or Stress depending on which form of Incapacitated they are) is reduced by 1 as is their **Fatigue Load** or **Stress Load**. If either of a character's tolerance scores ever reaches zero, they can not continue participating in the campaign. This may not necessarily mean they are dead -- it could be that are comatose, or require extended convalescence, etc. It is up to the table to decide whether this means the player controlling that character needs to make a new character, whether their character can return to the action after some amount of downtime, etc.
+
+**Incapacity** can end in three ways:
+
+* The corresponding **Load** (Fatigue/Stress) is reduced to zero while the character's **Tolerance** is still positive
+* If another character targets them with the **Resuscitate** action
+* Another ability is used that ends Incapacitated
+
+Since the **Load** ticks down each turn a character spends Incapacitated, they will eventually revive on their own (at the expense of lost **Tolerance**), even during combat. Both Load scores are immediately set to zero when combat ends, so any Incapacitated characters can immediately return to action, provided their Tolerance has not been reduced to zero by then.
+
+Although current Fatigue and Stress are relatively easy to reduce, diminished Tolerance scores can only be restored by downtime or perhaps by particularly powerful items or narrative objectives.
