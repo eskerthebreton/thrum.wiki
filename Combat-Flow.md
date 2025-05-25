@@ -54,9 +54,9 @@ Once a character stops moving to take an action, they cannot continue moving aft
 
 ## Movement and the Grid
 
-Combat takes place on a square grid. Both movement and distance are measured in **Squares**.
+### Range 
 
-### Movement and Range 
+Combat takes place on a square grid. Both movement and distance are measured in **Squares**.
 
 A square counts as **Adjacent** to another square if it orthogonally or diagonally adjacent (i.e., each square has 8 adjacent squares surrouding it). Moving to any adjacent square costs one square of movement unless the terrain or an effect alters this cost.
 
@@ -74,9 +74,7 @@ An **Area X** consists of a square on the grid which is X unit squares on a side
 
 An **Aura X** area consists of all squares at a distance X or less from the ability user and remains centered on the target even if they move. So, an Aura 1 effect impacts a 3x3 square centered on the source, an Aura 2 effect impacts a 5x5 square, etc.
 
-### Elevation, Difficult Terrain, and Cover
-
-#### Elevation 
+### Elevation 
 
 The default is that map squares are at Elevation 0. Squares that are higher or lower are labeled in discrete increments above or below this baseline, (+1, +2, -1, -2, etc). 
 
@@ -85,11 +83,11 @@ Characters can ascend or descend one elevation level as part of moving to an adj
 Characters can descend to an adjacent square which is 2 or more elevations below _without_ expending extra movement by making an **Endurance** or **Reflex** roll (their choice), 
 contested by the environment, which has an opposition level equal to the difference in elevation. On a success they land on the lower terrain with no adverse effect. On a fail they are **+1 Slowed**. If they have already expended movement equal to their new speed, they cannot move further and are **+1 Dazed**. The same process applies if a character is moved involuntarily in a manner that causes them to descend two or more elevation levels in a single square.
 
-#### Difficult Terrain
+### Difficult Terrain
 
 Moving into a space designated as **Difficult Terrain** costs +1 square of movement.
 
-#### Cover
+### Cover
 
 Characters adjacent to terrain which is +2 or more levels of elevation higher than their space have **Cover** against Physical Attacks originating from spaces on the opposite side of and at a lower elevation level than the source of cover. To determine whether cover applies, draw a line perpendicular to the one connecting the target and the adjacent source of cover (whether cardinal or diagonal). If the attacker is on the opposite side of the line, then cover applies. 
 
