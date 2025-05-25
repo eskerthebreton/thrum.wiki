@@ -17,9 +17,9 @@
 ## Poison Dagger
 
 **Type:** Action (Physical Attack)  
-**Range:** 1
+**Range:** 1  
 **Target:** One enemy  
-**Succeed:** The target is **Scouted**, **+1 Vulnerable**, and is **Weakened** until the end of their next turn
+**Succeed:** The target is **Scouted**, **+1 Vulnerable**, and is **Weakened** until the end of their next turn  
 **Critical** Deal **Fatigue**
 **Effect:** You may move up to half your speed (round up) (plus [Tier]-1 additional spaces) after this ability resolves, hit or miss.  
 
