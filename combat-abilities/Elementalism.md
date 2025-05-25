@@ -26,27 +26,27 @@
 **Type:** Action (Mental Attack)  
 **Range:** Self  
 **Target:** One adjacent enemy  
-**Success:** Target takes **Fatigue** and gainst +1 **Dazed**  
-**Overexert:** The target becomes **Aura 1+[Tier]** and for each success you may repeat the attack against another creature adjacent to the first. This effect can chain arbitrarily many times but you must pay the **Overexert** cost each time you repeat the attack.
+**Success:** Deal **Stress** and the target is +1 **Dazed**  
+**Overexert:** The target becomes **Aura 1+[Tier]** and on a Success you may repeat this action immediately, except the attack is resolved as you were the previous target, and you cannot target an enemy that has been targeted by this ability this turn.
 
 ## Earthen Hide
 
 **Type:** Stance  
 **Trigger:** You are targeted by a Physical Attack  
-**Effect:** In lieu of rolling Resilience you may roll Elementalism, resolving the effect as if you had rolled Resilience. If you roll a Critical success, you may remain in this stance. Otherwise, end this stance.
+**Effect:** In lieu of rolling Resilience you may roll Elementalism, with **+X Banes** where X is your current **Stress Load**. Resolve the effect as if you had rolled Resilience. If you roll a Critical success, you may remain in this stance. Otherwise, end this stance.
 
 ## Cloak of Wind
 
 **Type:** Stance  
 **Trigger:** You are targeted by a Physical Attack  
-**Effect:** In lieu of rolling Evasion you may roll Elementalism, resolving the effect as if you had rolled Evasion. If you roll a Critical success, you may remain in this stance. Otherwise, end this stance.
+**Effect:** In lieu of rolling Evasion you may roll Elementalism, with **+X Banes** where X is your current **Fatigue Load**. Resolve the effect as if you had rolled Evasion. If you roll a Critical success, you may remain in this stance. Otherwise, end this stance.
 
-## Pyromancer
+## Living Spark
 
 **Type:** Passive  
-**Effect:** Whenever a character in Range 6 removes the **Burning** condition, you may apply **Burning** to another character within range 1+[Tier] of them
+**Effect:** Whenever a character in Range 6 removes the **Burning** condition, you may apply **+1 Burning** to another character within range 1+[Tier] of them
 
-## Cryomancer
+## Deep Freeze
 
 **Type:** Passive  
 **Effect:** Whenever a character enters any space in a Terrain Effect you created, you may roll Elementalism contested by their **Resilience**. If you succeed they gain +1 **Slowed**.
