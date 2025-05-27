@@ -9,7 +9,7 @@
 
 Each **Utility Ability** falls into one of three categories: **Gambit Modifiers**, **Passives**, or **Downtime Activities**.
 
-## Gambit Modifiers
+### Gambit Modifiers
 
 **Gambit Modifiers** are abilities that, as the name suggests, alter aspects of Gambit attempts, sometimes by manipulating the probabilities involved in the die roll, sometimes by altering the **Risk Profile**, sometimes in other ways. 
 
@@ -17,7 +17,7 @@ Gambit Modifiers generally have a limit on how often they can be used. The limit
 
 Some Gambit Modifers are designated as **Proactive**, which means their use needs to be declared before the roll whose outcome they affect takes place. Others are **Reactive** which means they can be used after the roll.
 
-## Downtime Activities
+### Downtime Activities
 
 **Downtime Activities** are used while the party is taking downtime, and grant a benefit during the next stretch of the adventure (referred to elsewhere in the rules as a Downtime Buff).
 
@@ -25,7 +25,7 @@ Downtime Activities require their own roll to take effect. Each character may on
 
 If a Downtime Activity is associated with a specific Utility Art, then the player uses their modifier for that Art to resolve the roll. Unless otherwise specified, the opposition level for downtime rolls is zero. For Downtime Activities that are not associated with a specific Art (such as those listed under [Basic Utility Abilities](#Basic-Utility-Abilities), the player uses whichever Art modifier is highest for them.
 
-## Passive Abilities
+### Passive Abilities
 
 **Passive** abilities always grant a benefit in a specified context, with no effort cost or limit on uses.
 
