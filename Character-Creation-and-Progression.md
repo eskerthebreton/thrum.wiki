@@ -5,6 +5,10 @@
 <img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP808889.jpg" width=100%></img>  
 </figure>
 
+## Character Sheet
+
+A dynamic character sheet in Libre Office Calc format (should be largely compatible with other spreadsheet software) is available [here](https://github.com/eskerthebreton/thrum/raw/refs/heads/main/resources/character-sheet.ods)
+
 ## Steps to Create a Character
 
 Creating a new character involves the following mechanically impactful steps (in addition to purely narrative choices like name, background, etc.)
