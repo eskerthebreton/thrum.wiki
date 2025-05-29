@@ -1,8 +1,6 @@
 [Main Table of Contents](Home)
 
-## Biffer
-
-### Statistics
+# Biffer
 
 **Speed:** 4  
 **Initiative:** +0  
@@ -13,33 +11,30 @@
 **Fatigue Tolerance:** 12  
 **Stress Tolerance:** 10  
 
-### Actions
+## Actions
 
-#### Biff (Physical Attack, Range 1, One enemy)
+### Biff (Physical Attack, Range 1, One enemy)
 
 **Success:** Deal **Fatigue**, **+1 Dazed**  
 
-#### Shove (Physical Attack, Range 1, One enemy)
+### Shove (Physical Attack, Range 1, One enemy)
 
 **Success:** Deal **Fatigue** and push the target 1 space in any direction  
 
-#### Bottle Toss (Physical Attack, Range 3, One enemy)
+### Bottle Toss (Physical Attack, Range 3, One enemy)
 
 **Success:** Deal **Fatigue**  
 
-### Stances
+## Stances
 
-#### Body Block
+### Body Block
 
 **Range:** 2  
 **Trigger:** An enemy targets one of the Biffer's allies in range with an ability.  
 **Effect:** The Biffer may move 1 toward the targeted ally, potentially providing **Cover** as if the Biffer were terrain at +1 elevation relative to their new space.
 
 
-
-## Plinker
-
-### Statistics
+# Plinker
 
 **Speed:** 4  
 **Initiative:** +1  
@@ -50,29 +45,27 @@
 **Fatigue Tolerance:** 10  
 **Stress Tolerance:** 10  
 
-### Actions
+## Actions
 
-#### Plink (Physical Attack, Range 6, One enemy)
+### Plink (Physical Attack, Range 6, One enemy)
 
 **Success:** Deal **Fatigue**
 
-### Stances
+## Stances
 
-#### Hide
+### Hide
 
 **Effect:** Become **Hidden**
 
-### Passives
+## Passives
 
-#### Fragile Focus
+### Fragile Focus
 
 **Effect:** Their attacks are at **+1 Boon** if no enemies are in Range 2. If an enemy is adjacent to them at the start of their turn, they take **Stress**, and their attacks this turn are at **+1 Bane**. 
 
 
 
-## Boomer
-
-### Statistics
+# Boomer
 
 **Speed:** 4  
 **Initiative:** +1  
@@ -83,27 +76,25 @@
 **Fatigue Tolerance:** 10  
 **Stress Tolerance:** 11  
 
-### Actions
+## Actions
 
-#### Boom (Physical Attack, Range 4, Area 2)
+### Boom (Physical Attack, Range 4, Area 2)
 
 **Success:** Deal **Fatigue**
 
-#### Hit and Run (Physical Attack, Range 1, One Enemy)
+### Hit and Run (Physical Attack, Range 1, One Enemy)
 
 **Success:** Deal **Fatigue**  
 **Effect:** Move up to half speed  
 
-### Stances
+## Stances
 
-#### Cower
+### Cower
 
 **Effect:** While adjacent to an ally, attacks targeting the Boomer are at **+1 Bane** 
 
 
-## Berserker
-
-### Statistics
+# Berserker
 
 **Speed:** 4  
 **Initiative:** +1  
@@ -114,35 +105,33 @@
 **Fatigue Tolerance:** 11  
 **Stress Tolerance:** 10  
 
-### Actions
+## Actions
 
-#### Berserk (Physical Attack, Range 1, One Enemy)
+### Berserk (Physical Attack, Range 1, One Enemy)
 
 **Effect:** The Berserker may rush up to X spaces to get in range before attacking, where X is their current Fatigue Load. Each step of this movement must get them closer to their target.  
 **Success:** Deal **Fatigue**  
 **Critical:** If the Berserker rushed at least 2 spaces prior to attacking, both the Berserker and the target are **+1 Vulnerable**  
 
-#### Slam (Physical Attack, Range 1, One Enemy)
+### Slam (Physical Attack, Range 1, One Enemy)
 
 **Success:** Deal Fatigue  
 **Critical:** The target is **+1 Dazed**  
 
-### Stances
+## Stances
 
-#### You Want a Piece of Me
+### You Want a Piece of Me
 
 **Trigger:** The Berserker takes **Fatigue** or **Stress** from an enemy at distance 3 or more  
 **Effect:** The Berserker may immediately move up to half its speed toward the attacker
 
-#### Rage
+### Rage
 
 **Effect:** At the start of the Berserker's turn, it takes **Fatigue** and gains **+1 Boon** on its next attack
 
 
 
-## Haunter
-
-### Statistics
+# Haunter
 
 **Speed:** 4  
 **Initiative:** +2  
@@ -153,30 +142,27 @@
 **Fatigue Tolerance:** 10  
 **Stress Tolerance:** 10  
 
-### Actions
+## Actions
 
-#### Haunt (Mental Attack, Range 1, One Enemy)  
+### Haunt (Mental Attack, Range 1, One Enemy)  
 
 **Success:** Deal **Stress**. If the target has no allies within range 2, it is **Disoriented** until the end of its next turn.  
 **Effect:** The Haunter moves up to half its speed and is **Hidden**
 
-#### Scurrying Claw (Physical Attack, Range 1, One Enemy)  
+### Scurrying Claw (Physical Attack, Range 1, One Enemy)  
 
 **Special:** May be taken before the Haunter's Move  
 **Success:** Deal **Fatigue** and **+1 Blinded**  
 
-### Stances
+## Stances
 
-#### Acrobatics
+### Acrobatics
 
 **Trigger:** An enemy moves into an adjacent square  
 **Effect:** The Haunter may move up to half its speed. This movement does not trigger triggered effects.
 
 
-
-## Rallyer
-
-### Statistics
+# Rallyer
 
 **Speed:** 4  
 **Initiative:** +1  
@@ -187,31 +173,28 @@
 **Fatigue Tolerance:** 10  
 **Stress Tolerance:** 12  
 
-### Actions
+## Actions
 
-#### Rally (Buff, Aura 1)
+### Rally (Buff, Aura 1)
 
 **Effect:** Allies gain +1 Speed and **+1 Boon** on attacks on a turn they start adjacent to the Rallyer
 
-#### Bagpipes (Mental Attack, Range 4, Area 2)
+### Bagpipes (Mental Attack, Range 4, Area 2)
 
 **Success:** Deal **Stress**  
 
-### Stances
+## Stances
 
-#### Presence
+### Presence
 
 **Effect:** The Rallyer's Areas of Effect are increased in size by 1
 
-#### Bracket
+### Bracket
 
 **Effect:** When the Rallyer makes an Incapacity roll, it gains +1 temporary tolerance for each adjacent ally
 
 
-
-## Grenadier
-
-### Statistics
+# Grenadier
 
 **Speed:** 4  
 **Initiative:** +1  
@@ -222,19 +205,19 @@
 **Fatigue Tolerance:** 10  
 **Stress Tolerance:** 11  
 
-### Actions
+## Actions
 
-#### Grenadi (Physical Attack, Range 3, One Enemy)
+### Grenadi (Physical Attack, Range 3, One Enemy)
 
 **Success:** Inflict **+(1+X) Burning** where X is the Bandolier count (see **Bandoli**) and reset the Bandolier count to 0  
 **Critical:** Deal **Fatigue**  
 
-#### Smokebomb (Terrain Effect, Range 0, Area 3)
+### Smokebomb (Terrain Effect, Range 0, Area 3)
 
 **Effect:** Creatures other than the Grenadier who start their turn in the area or who enter it for the first time on a turn are **+1 Blinded**. When the area appears and when the Grenadier moves into it on its turn it is **Hidden** until the start of its next turn.
 
-### Stances
+## Stances
 
-#### Bandoli
+### Bandoli
 
 **Effect:** Set the Bandolier count to 1 or increase it by one
