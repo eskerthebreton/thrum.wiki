@@ -6,14 +6,14 @@
 </figure>
 
 
-## Three Body Problem
+## Two Body Problem
 
 **Type:** Action (Physical Attack)  
 **Range:** 1  
-**Target:** One character in range and a second character within 4 and sharing a row or column with the first  
+**Target:** One ally or enemy in range and a second character (can be Self) within 4 who shares a row or column with the first target  
 **Effect:** Propel one or both targets closer to each other along the line until they are adjacent  
 **Succeed:** You may deal **Fatigue** to one [Tier 2: or both] of the targets  
-**Critical:** The target gainst +1 **Dazed**.
+**Critical:** You may impose +1 **Dazed** on the first (Tier 2: or both) target(s).
 
 ## Vector Field
 

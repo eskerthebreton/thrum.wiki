@@ -12,7 +12,7 @@
 **Target:** One enemy  
 **Success:** Force the target to move up to their speed to any other space within range  
 **Critical:** Deal **Stress**  
-**Overexert:** The target is **Immobilized** until the end of their turn. You may choose to pay the **Overexert** cost after the roll.
+**Overexert:** The target is **Immobilized** until the end of their turn. You may choose to use **Overexert** after the roll.
 
 ## Addle
 

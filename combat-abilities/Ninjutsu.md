@@ -28,8 +28,8 @@
 **Type:** Action (Mental Attack)  
 **Range:** 3  
 **Target:** Area 2  
-**Succeed:** Deal **Stress**, and target gains +[Tier] **Blinded**.  
-**Critical:** The target is also **Disoriented**.  
+**Succeed:** Deal **Stress**, and characters in the area gain +[Tier] **Blinded**.  
+**Critical:** Characters in the area are also **Disoriented**.  
 
 ## Quiet Mind
 

@@ -21,7 +21,7 @@
 ## Fierce Competitor
 
 **Type:** Passive  
-**Effect:** When an ally Critically Succeeds on any Gambit, you regain 1 Effort
+**Effect:** When an ally Critically Succeeds on any **Powerful** Gambit, you regain 1 Effort
 
 ## Quick Rescue
 

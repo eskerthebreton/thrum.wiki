@@ -19,7 +19,7 @@
 **Range:** 6  
 **Target:** One enemy  
 **Succeed:** Deal **Fatigue**  
-**Critical:** Repeat this action immediately, targeting an enemy that has not been targeted by this ability this turn as if you were standing in the space of the first target. You have **+1 Bane** on the attack for each previous target of this ability this 
+**Critical:** Repeat this action immediately, targeting an enemy that has not been targeted by this ability this turn as if you were standing in the space of the first target. You have **+1 Bane** on the attack for each previous target of this ability this turn.
 
 ## Flaming Arrow
 
@@ -42,7 +42,7 @@
 **Type:** Stance  
 **Effect:** Gain Aura 6  
 **Trigger:** An enemy moves into the Aura  
-**Effect:** You may make a Physical Attack against the triggering enemy. If you do, end this stance and you cannot take an action during your next turn (you can still move and take a new stance).
+**Effect:** You may make a Physical Attack against the triggering enemy. If you do, end this stance and you cannot take an action during your next turn (you can still move and take a new stance).  
 **Succeed:** Deal **Fatigue**.  
 
 ## Sniper
