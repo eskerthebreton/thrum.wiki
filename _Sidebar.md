@@ -37,4 +37,4 @@
 * [Reconnaissance](Reconnaissance)
 ## Allies and Adversaries  
 ### [Faction Overview](Faction-Overview)  
-### [Combat Stat Blocks (TBD)](Combat-Stat-Blocks)  
+### [Combat Stat Blocks](Combat-Stat-Blocks)  
