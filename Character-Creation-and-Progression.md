@@ -7,7 +7,10 @@
 
 ## Character Sheet
 
-A dynamic character sheet in Libre Office Calc format (should be largely compatible with other spreadsheet software) is available [here](https://github.com/eskerthebreton/thrum/raw/refs/heads/main/resources/character-sheet.ods)
+A dynamic character sheet is available here for
+* [Libre Office Calc](https://github.com/eskerthebreton/thrum/raw/refs/heads/main/resources/character-sheet.ods)
+* [Google Sheets](https://docs.google.com/spreadsheets/d/1s5NREOoGnZYZ-7b9nH2zNnYfsEdsdeS6FJpP3gtM444/edit?usp=sharing)
+* Excel (at least on Windows) messes up some formatting (Windows uses its own nonstandard version of a line break, so ability descriptions don't display properly), but with some judicious Find and Replace it can probably be addressed.
 
 ## Steps to Create a Character
 
