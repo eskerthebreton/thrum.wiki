@@ -14,19 +14,27 @@ A dynamic character sheet is available here for
 
 ## Steps to Create a Character
 
-Creating a new character involves the following mechanically impactful steps (in addition to purely narrative choices like name, background, etc.)
+Creating a new character at Level 1 involves the following mechanically impactful steps (in addition to purely narrative choices like name, background, etc.)
 
-1. Allocating **General Attribute** points (start with 1 at Level 1)
-2. Allocating **Specific Attribute** points (start with 2 at Level 1)
-3. Allocating **Utility Training** points (start with 3 at Level 1)
-4. Allocating **Combat Training** points (start with 3 at Level 1)
-5. Allocating **Utility Ability Points** (start with 3 at Level 1) to select **Utility Abilities**
-6. Allocating **Combat Ability Points** (start with 3 at Level 1) to select and/or upgrade **Combat Abilities**
+1. Allocating **General Attribute** points (start with 1)
+2. Allocating **Specific Attribute** points (start with 2)
+3. Allocating **Utility Training** points (start with 3)
+4. Allocating **Combat Training** points (start with 3)
+5. Allocating **Utility Ability** (start with 3) to select **Utility Abilities**
+6. Allocating **Combat Ability** (start with 3) to select and/or upgrade **Combat Abilities**
+
+### Alternative Level 0 Start
+
+If the table is new to TTRPGs and/or wants a simplified start, they can start with characters at **Level 0**, leveling up to Level 1 after the first session or two. To start at Level 0, reduce the number of **Training** and **Ability** points from 3 to 2. Characters then gain their third point of each of these types when they become Level 1.
+
+### Starting at Higher Levels
+
+For a one shot or campaign beginning with more powerful characters, consult the table under [Leveling Up](#Leveling-Up) for the number of points of each type.
 
 ## General Attributes
 
 Each General Attribute point invested adds +1 to one of Physique (PHY), Nimbleness (NIM) and/or Cognition (COG). This in turn raises the modifiers for the two 
-**Specific Attributes** associated with that General Attribute. Level 1 characters start with 1 General Attribute point.
+**Specific Attributes** associated with that General Attribute. Characters start with 1 General Attribute point.
 
 ## Specific Attributes
 
