@@ -39,4 +39,4 @@
 ### [Faction Overview](Faction-Overview)  
 ### [Encounter Building](Encounter-Building)  
 ### [Basic Enemies](Basic-Enemies)  
-### [Faction Traits](Faction Traits)  
+### [Faction Traits](Faction-Traits)  
