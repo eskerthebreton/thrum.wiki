@@ -165,3 +165,6 @@ Level | General Attribute | Specific Attribute | Utility Training | Combat Train
   10  |       3           |          4         |        7         |     **8**  
   11  |       3           |        **5**       |      **8**       |       8    
   12  |       3           |          5         |      **9**       |     **9**   
+
+**Previous:** [Conditions](Character-Creation-and-Progression) | **Next:** [Combat Abilities by Art](Combat-Abilities-by-Art) |
+----------------------------------|-----------------------------:|

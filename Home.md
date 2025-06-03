@@ -29,3 +29,6 @@ The game system is flexible enough to accommodate alternate settings besides urb
 ## Art Statement
 
 All of the art pieces in this document are placeholders, to be replaced by pieces commissioned for this project. The placeholder images are under the Public Domain, digital captures of physical pieces (mostly ink, mostly 19th century) as served via a Creative Commons Zero (CC0) license by the Metropolitan Museum of Art's [Open Access Program](https://www.metmuseum.org/perspectives/open-access-at-the-met). I intend to add the artists and titles in captions, but I am bad at HTML and my initial attempt to do this looked bad.
+
+ **Next:** [Dice Rolls](Dice-Rolls) |
+-----------------------------------------------------------:|

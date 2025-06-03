@@ -29,3 +29,5 @@ For parties above Level 1, you can use the following rough point system:
 
 If these two point totals are roughly equal then the encounter should be challenging but not overwhelming for an average party, provided the ratio of enemies to PCs doesn't stray too far away from 3 to 2 (in general, hesitate to go below 1 or above 2 enemies per PC).
 
+**Previous:** [Faction Overview](Faction-Overview) | **Next:** [Basic Enemies](Basic-Enemies) |
+----------------------------------|-----------------------------:|

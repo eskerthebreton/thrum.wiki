@@ -180,3 +180,6 @@ Since the **Load** ticks down each turn a character spends Incapacitated, they w
 ### Recovering Fatigue and Stress Tolerance
 
 Although Fatigue and Stress Load can be reduced during combat in several ways and are reset to zero at the end of combat, diminished **Fatigue Tolerance** and **Stress Tolerance** can only be restored by downtime or perhaps by particularly powerful items or narrative objectives.
+
+**Previous:** [Combat and Utility Arts](Combat-and-Utility-Arts) | **Next:** [Basic Combat Abilities](Basic-Combat-Abilities) |
+----------------------------------|-----------------------------:|

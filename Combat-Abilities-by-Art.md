@@ -23,3 +23,5 @@
 
 ## [Elementalism](Elementalism)
 
+**Previous:** [Character Creation and Progression](Character-Creation-and-Progression) | **Next:** [Utility Abilities by Art](Utility-Abilities-by-Art) |
+----------------------------------|-----------------------------:|

@@ -19,3 +19,6 @@ Certain abilities or situational factors can confer **Boons** or impose **Banes*
 
 Each net Boon or Bane adds an additional d6 to the roll. For each net Boon, the lowest d6 result is dropped, and for each net Bane the highest is dropped. For instance, if a roll has two Boons and one Bane, the Bane cancels with one of the Boons, leaving one net Boon. So a total of 3d6 would be rolled, with the lowest result dropped. The remaining two results are added together with the appropriate modifier to obtain the final result. So, supposing the three dice showed a 3, a 4, and a 6, the 3 (the lowest result) would be dropped due to the net Boon, and the 4 and 6 added, leaving a total of 10 plus whatever modifier is used for that roll.
 
+**Previous:** [Introduction](Home) | **Next:** [Threads and Tapestries](Threads-and-Tapestries) |
+----------------------------------|-----------------------------:|
+

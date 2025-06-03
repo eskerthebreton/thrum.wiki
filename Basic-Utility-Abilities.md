@@ -71,3 +71,6 @@ everyone has access to all of the following Universal Abilities without needing 
 
 **Type:** Downtime Activity  
 **Succeed:** Choose one Utility Art. You have **+1 Boon** on all Gambit rolls using that art while this buff is active.
+
+**Previous:** [Resources and Reputation](Resources-and-Reputation) | **Next:** [Character Attributes](Character-Attributes) |
+----------------------------------|-----------------------------:|

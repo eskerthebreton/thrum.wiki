@@ -73,3 +73,6 @@ Powerful   | A Critical Success results in the player achieving amplified versio
 Costly     | Even a normal (non-critical) Success comes at a cost  
 Controlled | The objective can be achieved even on a normal (non-critical) fumble, albeit with a cost  
 Risky      | A Critical Failure results in an amplified version of the consequence of failure  
+
+**Previous:** [Threads and Tapestries](Threads-and-Tapestries) | **Next:** [Resources and Reputation](Resources-and-Reputation) |
+----------------------------------|-----------------------------:|

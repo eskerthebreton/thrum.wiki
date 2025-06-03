@@ -306,3 +306,5 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Effect:** The Zapper gains +2 Stress Tolerance while this stance is active
 
+**Previous:** [Encounter Building](Encounter-Building) | **Next:** [Faction Traits](Faction-Traits) |
+----------------------------------|-----------------------------:|

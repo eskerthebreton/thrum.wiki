@@ -72,3 +72,6 @@ At the end of the affected character's turn, they gain **+1 Mark** and this effe
 Does not have any inherent effect, but some offensive abilities behave differently against targets with this condition. Does not count as a status and unlike statuses this does not tick down on its own at the end of the affected character's turns.
 
 **Next:** [Character Creation and Progression](Character-Creation)
+
+**Previous:** [Basic Combat Abilities](Basic-Combat-Abilities) | **Next:** [Character Creation and Progression](Character-Creation-and-Progression) |
+----------------------------------|-----------------------------:|

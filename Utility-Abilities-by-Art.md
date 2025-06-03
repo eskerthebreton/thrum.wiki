@@ -24,4 +24,6 @@
 
 ## [Reconnaissance](Reconnaissance)
 
+**Previous:** [Combat Abilities by Art](Combat-Abilities-by-Art) | **Next:** [Faction Overview](Faction-Overview) |
+----------------------------------|-----------------------------:|
 

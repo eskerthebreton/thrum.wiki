@@ -84,3 +84,5 @@ One especially common and useful way to employ **Clocks** is to create a pair of
 
 Note that it is not necessary for every action that impacts a clock to be a Gambit, i.e., not every meaningful action has to have a roll attached. Many Gambit rolls likely will have some impact on one or both of these clocks, but it is also completely reasonable for some player actions tick a clock segment without any roll involved. However, in cases where a Gambit has multiple "tiers" of possible outcomes (such as in the case of Critical Successes or Critical Fumbles for some kinds of Gambits), Clocks provide a ready-made way to scale up the impact if it is not apparent how to do so in specific terms in the fiction.
 
+**Previous:** [Dice Rolls](Dice-Rolls) | **Next:** [Gambits](Gambits) |
+----------------------------------|-----------------------------:|

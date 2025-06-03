@@ -1,3 +1,8 @@
+**Previous:** [Basic Enemies](Basic-Enemies) | |
+----------------------------------|-----------------------------:|
+
+When adding a faction trait to the stat block of a Basic Enemy, consider them to be one Tier higher than their other stats would indicate for the purpose of encounter balancing.
+
 ## Condottieri
 
 ### Faction Trait: Phalanx Formation
@@ -51,3 +56,6 @@ When this character takes an Action with a target other than Self, they resolve 
 ### Faction Trait: Logic Bomb
 
 When this character uses an ability that would deal **Fatigue**, they can have it deal **Stress** instead
+
+**Previous:** [Basic Enemies](Basic-Enemies) | |
+----------------------------------|-----------------------------:|

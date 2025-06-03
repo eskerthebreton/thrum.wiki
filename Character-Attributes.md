@@ -100,3 +100,6 @@ Several Utility Abilities cost **Effort** to use. All characters start with an *
 ## Combat and Utility Arts Training
 
 In addition to their "fundamental" attributes, much of what characters do is also influenced by their level of specific training in the nine Combat Arts and the nine Utility Arts. When characters take actions associated with one of these arts, the modifier they use is a combination of the primary and secondary attributes associated with that Art as well as their specific training in it. The [Combat and Utility Arts](Combat-and-Utility-Arts) are described in detail in the next section.
+
+**Previous:** [Resources and Reputation](Resources-and-Reputation) | **Next:** [Combat and Utility Arts](Combat-And-Utility-Arts) |
+----------------------------------|-----------------------------:|
