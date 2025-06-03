@@ -1,4 +1,4 @@
-**Previous:** [Utility Abilities by Art](Utility-Abilities-by-Art) | **Next:** [Combat Stat Blocks](Combat-Stat-Blocks) |
+**Previous:** [Utility Abilities by Art](Utility-Abilities-by-Art) | **Next:** [Encounter Building](Encounter-Building) |
 ----------------------------------|-----------------------------:|
 
 The backdrop of the world of _The THRUM_ is that of competing oligarchs at the heads of their respective corporations. However, while most people's lives are controlled on some level by these organizations, the actual corporate heads are a remote, somewhat inscrutable force, and their day-to-day interactions are shaped more directly by groups closer to the ground.

@@ -37,4 +37,6 @@
 * [Reconnaissance](Reconnaissance)
 ## Allies and Adversaries  
 ### [Faction Overview](Faction-Overview)  
-### [Combat Stat Blocks](Combat-Stat-Blocks)  
+### [Encounter Building](Encounter-Building)  
+### [Basic Enemies](Basic-Enemies)  
+### [Faction Traits](Faction Traits)  

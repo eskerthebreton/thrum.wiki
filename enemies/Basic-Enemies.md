@@ -1,4 +1,10 @@
-[Main Table of Contents](Home)
+**Previous:** [Encounter Building](Encounter-Building) | **Next:** [Faction Traits](Faction-Traits) |
+----------------------------------|-----------------------------:|
+
+## Modular Archetypes
+
+The stat blocks in this section represent combat archetypes -- collections of abilities, strengths and weaknesses that represent a particular approach to combat. Each one can and should be flavored in different ways to represent different kinds of characters in narrative, either on their own or augmented by a **Faction Trait**.
+
 
 ## Biffer
 
