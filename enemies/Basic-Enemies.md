@@ -10,11 +10,11 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Speed:** 4  
 **Initiative:** +0  
-**Attack:** +1  
-**Resilience:** +1  
+**Attack:** +1+[Tier]  
+**Resilience:** +1+[Tier]  
 **Evasion:** +0  
 **Resolve** +0  
-**Fatigue Tolerance:** 12  
+**Fatigue Tolerance:** 12+[Tier]/2  
 **Stress Tolerance:** 10  
 
 ### Actions
@@ -22,10 +22,11 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 #### _Biff (Physical Attack, Range 1, One enemy)_
 
 **Success:** Deal **Fatigue**, **+1 Dazed**  
+[Tier 2+] **Critical:** Target is **Stunned**
 
 #### _Shove (Physical Attack, Range 1, One enemy)_
 
-**Success:** Deal **Fatigue** and push the target 1 space in any direction  
+**Success:** Deal **Fatigue** and push the target 1+[Tier] space(s) in any direction  
 
 #### _Bottle Toss (Physical Attack, Range 3, One enemy)_
 
@@ -37,19 +38,22 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Range:** 2  
 **Trigger:** An enemy targets one of the Biffer's allies in range with an ability.  
-**Effect:** The Biffer may move 1 toward the targeted ally, potentially providing **Cover** as if the Biffer were terrain at +1 elevation relative to their new space.
+**Effect:** The Biffer may move 1+[Tier] toward the targeted ally, potentially providing **Cover** as if the Biffer were terrain at +1 elevation relative to their new space.
 
+### [Tier 1+] _Stalwart_ 
+
+**Effect:** The Biffer gains **+1 Boon** on **Resilience** rolls and cannot be moved involuntarily
 
 
 ## Plinker
 
 **Speed:** 4  
-**Initiative:** +1  
-**Attack:** +1  
+**Initiative:** +1+[Tier]  
+**Attack:** +1+[Tier]  
 **Resilience**: +0  
-**Evasion:** +1  
+**Evasion:** +1+[Tier]  
 **Resolve:**  +0  
-**Fatigue Tolerance:** 10  
+**Fatigue Tolerance:** 10+[Tier]/2  
 **Stress Tolerance:** 10  
 
 ### Actions
@@ -62,13 +66,13 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 #### _Hide_
 
-**Effect:** Become **Hidden**
+**Effect:** Become **Hidden**. [Tier 1+] Gain **+1 Boon** on attacks while Hidden
 
 ### Passives
 
 #### _Fragile Focus_
 
-**Effect:** The Plinker's attacks are at **+1 Boon** for each difference in elevation level beyond the first between the Plinker and the target if no enemies are in Range 2 of the Plinker. If an enemy is adjacent to them at the start of their turn, they take **Stress**, and their attacks this turn are at **+1 Bane**. 
+**Effect:** The Plinker's attacks are at **+1 Boon** for each difference in elevation level beyond the first between the Plinker and the target if no enemies are in Range 2 [or Tier 2+: 1] of the Plinker. If an enemy is adjacent to them at the start of their turn, they take **Stress**, and their attacks this turn are at **+1 Bane**. 
 
 
 ## Boomer
@@ -97,7 +101,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 #### _Cower_
 
-**Effect:** While adjacent to an ally, attacks targeting the Boomer are at **+1 Bane** 
+**Effect:** While the Boomer is adjacent to an ally, attacks targeting them are at **+1 Bane** 
 
 
 ## Berserker

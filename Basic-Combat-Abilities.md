@@ -16,7 +16,7 @@ All characters have access to the following abilities in addition to the ones th
 **Type:** Action (Physical Attack)  
 **Range:** 3  
 **Target:** One enemy  
-**Effect:** Roll an attack using your highest Discipline modifier  
+**Effect:** Roll an attack using your highest Combat Art modifier  
 **Success:** Deal **Fatigue**  
 
 ### Dash
