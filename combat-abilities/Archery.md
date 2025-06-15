@@ -5,6 +5,8 @@
 <img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP805693.jpg" width=100%></img>  
 </figure>
 
+**Special:** Attacks made using abilities from this Art are at **+1 Boon** when the attacker has an enemy adjacent to them when they make the attack
+
 ## Piercing Shot
 
 **Type:** Action (Physical Attack)  
@@ -33,9 +35,8 @@
 **Type:** Action (Physical Attack)  
 **Range:** 2  
 **Target:** One enemy  
-**Special:** You have **+1 Bane** on the attack if you are adjacent to the target  
-**Succeed:** Deal **Fatigue** and push the target up to 1+[Tier] spaces (you may move them any direction provided each square of movement is in the same direction and leaves them further from you than they started)  
-**Critical:** Push the target up to 1+2[Tier] spaces instead
+**Succeed:** Deal **Fatigue** and push the target up to [Tier] spaces (you may move them any direction provided each square of movement is in the same direction and leaves them further from you than they started)  
+**Critical:** Push the target up to 2[Tier] spaces instead
 
 ## Prepared Shot
 
@@ -48,7 +49,7 @@
 ## Sniper
 
 **Type:** Passive  
-**Effect:** If you do not move during your turn your offensive ability rolls until the start of your next turn have +[Tier] Boons
+**Effect:** If you do not move during your turn your Attacks until the start of your next turn have +[Tier] Boons provided you have no enemies within Range 2 when you make the attack
 
 ## Strafe
 

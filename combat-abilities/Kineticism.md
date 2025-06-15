@@ -19,7 +19,7 @@
 
 **Type:** Action (Terrain Effect)  
 **Range:** 4  
-**Target:** Area 3+[Tier]  
+**Target:** Area 2+[Tier]  
 **Effect:** Indicate a side or corner of the area. Whenever a character moves into any space in the area they are pushed one space toward the indicated side or corner unless they spend an extra space of movement to resist this effect. Movement triggered by this effect does not trigger this effect.
 
 ## Accelerate

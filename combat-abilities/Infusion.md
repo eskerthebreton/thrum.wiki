@@ -34,7 +34,7 @@ If you critically succeed, push them an additional [Tier] spaces. The attack oth
 ## Magnetic Armor
 
 **Type:** Stance  
-**Trigger:** An enemy attempts to exit adjacency with you  
+**Trigger:** An enemy attempts to exit adjacency with you for the first time on their turn.  
 **Effect:** You may make an Infusion roll contested by the triggering enemy's Resilience.  
 **Success:** The triggering enemy spends 2 squares of movement and does not move.  
 **Critical:** The triggering enemy spends 4 squares of movement instead.  

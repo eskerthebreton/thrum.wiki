@@ -44,7 +44,7 @@
 ## Living Spark
 
 **Type:** Passive  
-**Effect:** Whenever a character in Range 6 removes the **Burning** condition, you may apply **+1 Burning** to another character within range 1+[Tier] of them
+**Effect:** Whenever a character in Range 6 removes the **Burning** condition without using the **Recover** action, you may apply **+1 Burning** to another character within range 1+[Tier] of them
 
 ## Deep Freeze
 

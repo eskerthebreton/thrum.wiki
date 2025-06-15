@@ -33,7 +33,7 @@
 **Type:** Stance  
 **Range:** 1  
 **Trigger:** An enemy in range targets you with an attack.  
-**Effect:** You may contest using Dueling, resolving as with Resilience. If your contesting roll is a **Critical**, make a Physical Attack against the triggering enemy, dealing **Fatigue** on a success.
+**Effect:** You may contest using Dueling, resolving as with Resilience. If you do, end this stance. If your contesting roll is a **Critical**, make a Physical Attack against the triggering enemy, dealing **Fatigue** on a success.
 
 ## Pivot
 
@@ -44,7 +44,7 @@
 ## Press Advantage
 
 **Type:** Passive  
-**Effect:** Your attack abilities that target an enemy suffering a **Status** are at +1 Boon
+**Effect:** Your attacks that target an enemy suffering a **Status** are at +1 Boon
 
 ## Long Reach
 
