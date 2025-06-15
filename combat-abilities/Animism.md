@@ -29,7 +29,7 @@ Some Animism abilities refer to a **Minion**. This is a creature that counts as 
 **Type:** Action (Physical Attack)  
 **Range:** 2  
 **Effect:** When you take this action, if you do not already have a **Minion** in play, place a **Minion** in a space in range. If you already have a Minion in play, instead move it up to 4. You may then have your minion make a Physical Attack against an enemy adjacent to it.  
-**Success:** Deal **Fatigue**. 
+**Success:** Deal **Fatigue**.   
 **Critical:** Push the enemy [Tier] spaces.  
 
 ## Command Protector
