@@ -27,7 +27,7 @@
 **Range:** Self  
 **Target:** One adjacent enemy  
 **Success:** Deal **Stress** and the target is +1 **Dazed**  
-**Overexert:** The target becomes **Aura 1+[Tier]** and on a Success you may repeat this action immediately, except the attack is resolved as you were the previous target, and you cannot target an enemy that has been targeted by this ability this turn.
+**Overexert:** The target becomes **Aura 1+[Tier]** and on a Success you may repeat this action immediately, except the attack is resolved as if you were the previous target, and you cannot target an enemy that has been targeted by this ability this turn.
 
 ## Earthen Hide
 
@@ -44,7 +44,7 @@
 ## Living Spark
 
 **Type:** Passive  
-**Effect:** Whenever a character in Range 6 removes the **Burning** condition without using the **Recover** action, you may apply **+1 Burning** to another character within range 1+[Tier] of them
+**Effect:** Whenever a character in Range 6 removes the **Burning** condition without using the **Recover** action, you may apply **+1 Burning** to another character within range 1+[Tier] of them.
 
 ## Deep Freeze
 

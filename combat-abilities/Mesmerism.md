@@ -9,9 +9,9 @@
 
 **Type:** Action (Mental Attack)  
 **Range:** 4  
-**Target:** One enemy  
-**Success:** Force the target to move up to their speed to any other space within range  
-**Critical:** Deal **Stress**  
+**Target:** One character. If the target is an ally they must be willing.  
+**Success:** Force the target to move up to their speed to any other space of your choice within range.  
+**Critical:** If the target is an Enemy, deal **Stress**  
 **Overexert:** The target is **Immobilized** until the end of their turn. You may choose to use **Overexert** after the roll.
 
 ## Addle
@@ -45,7 +45,7 @@
 ## Composed
 
 **Type:** Passive  
-**Effect:** Increase your maximum **Stress Tolerance** by 1+[Tier]
+**Effect:** Increase your maximum **Stress Tolerance** by [Tier]
 
 ## Disappearing Act
 

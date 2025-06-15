@@ -28,7 +28,7 @@
 **Type:** Action (Physical Attack)  
 **Range:** 1  
 **Target:** One character  
-**Succeed:** Target is **Immobilized** and **Weakened** until the end of your next turn or until you are no longer in range. They may use their Action to attempt to break this effect on their turn by making a Physical Attack contested by your **Resilience**. On a Critical Success they may take another action. You may attempt to maintain the effect on up to [Tier] targets immediately after any other action (no action cost) on subsequent turns as long as you remain in range. You may drag immobilized targets at a cost of +1 additional square per square moved.   
+**Succeed:** Target is **Immobilized** and **Weakened** until you are no longer in range or you choose to release them. You can only have up to [Tier] targets in this effect at a time. If you would exceed this number, you can choose which to release. An affected target may use their Action to attempt to break this effect on their turn by making a Physical Attack contested by your **Resilience**. On a Critical Success they may take another action. You may drag immobilized targets at a cost of +1 additional square per square moved.   
 **Critical:** Deal **Fatigue**
 
 ## Guardian
