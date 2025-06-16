@@ -121,11 +121,19 @@ Abilities that target an [Area](#Areas-of-Effect) affect all characters in the a
 
 ### Physical and Mental Attacks
 
+The character making an attack rolls using their modifier for the Art that grants the attack. In the case of a Basic Attack, use the highest Art modifier.
+
 When a character is targeted by an ability with the Attack type, they always have the chance to defend themselves using either a standard defensive roll (their choice of **Resilience** or **Evasion** for Physical Attacks, or **Evasion** or **Resolve** for Mental Attacks), or an ability that provides an alternative defensive option. This is the only time characters act outside their turn, unless their current stance has a **Triggered Effect** that can occur outside their turn.
+
+When the defender has a choice of defensive options they must decide which one they are using before the attack is rolled, unless an ability specifies otherwise.
+
+### Ranged Attacks
+
+Some attack abilities have the **Ranged** tag. These abilities have **+1 Bane** on the roll for each enemy adjacent to the ability user.
 
 ### Overexert
 
-Some abilities allow the ability user to voluntarily take **Stress** in order to increase the impact of the ability. The additional effects or enhanced effects are tagged with **Overexert** in the ability description.
+Some abilities allow the ability user to voluntarily take **Stress** in order to increase the impact of the ability. The additional effects or enhanced effects are tagged with **Overexert** in the ability description. Unless the ability specifies otherwise, Overexert needs to be declared and Stress taken before any rolls occur.
 
 ### Terrain Effects and Buffs
 

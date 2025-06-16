@@ -11,7 +11,7 @@
 **Range:** 1  
 **Target:** One enemy  
 **Succeed:** Deal **Fatigue**. The target gains +[Tier] **Bleed**.  
-**Critical:** The target gains +2[Tier] **Bleed** instead  
+**Critical:** Deal 2 Fatigue instead and the target gains an additional [Tier] **Bleed**.  
 
 ## Pressure Points
 
@@ -19,7 +19,7 @@
 **Range:** 1  
 **Target:** One enemy  
 **Succeed:** Deal **Fatigue**. The target gains +[Tier] **Dazed**.  
-**Critical:** The target also gains +1 **Vulnerable**.
+**Critical:** Deal 2 Fatigue instead and the target also gains +1 **Vulnerable**.
 
 ## Whirling Slice
 

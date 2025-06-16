@@ -13,7 +13,7 @@ All characters have access to the following abilities in addition to the ones th
 
 ### Basic Attack
 
-**Type:** Action (Physical Attack)  
+**Type:** Action (Physical Attack, Ranged)  
 **Range:** 3  
 **Target:** One enemy  
 **Effect:** Roll an attack using your highest Combat Art modifier  

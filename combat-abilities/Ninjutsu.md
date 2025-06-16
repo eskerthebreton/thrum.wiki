@@ -19,7 +19,8 @@
 **Type:** Action (Physical Attack)  
 **Range:** 1  
 **Target:** One enemy  
-**Succeed:** The target is **Scouted**, **+1 Vulnerable**, and is **Weakened** until the end of their next turn  
+**Effect:** The target is **Scouted** and is **Weakened** until the end of their next turn.
+**Succeed:** The target is also **+1 Bleeding**.
 **Critical** Deal **Fatigue**
 **Effect:** You may move up to half your speed (round up) (plus [Tier]-1 additional spaces) after this ability resolves, hit or miss.  
 
@@ -28,7 +29,8 @@
 **Type:** Action (Mental Attack)  
 **Range:** 3  
 **Target:** Area 2  
-**Succeed:** Deal **Stress**, and characters in the area gain +[Tier] **Blinded**.  
+**Effect:** Characters in the area gain +[Tier] **Blinded**  
+**Succeed:** Deal **Stress**  
 **Critical:** Characters in the area are also **Disoriented**.  
 
 ## Quiet Mind

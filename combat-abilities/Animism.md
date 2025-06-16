@@ -47,7 +47,7 @@ Some Animism abilities refer to a **Minion**. This is a creature that counts as 
 **Type:** Stance  
 **Range:** 2  
 **Effect:** When you take or renew this stance, Position a Minion.  
-**Effect:** The minion gains **Aura [Tier]**. You and your allies have +1 to all defensive rolls while in the aura.  
+**Effect:** The minion has **Aura [Tier]**. You and your allies have +1 to all defensive rolls while in the aura.  
 
 ## Channel Will
 

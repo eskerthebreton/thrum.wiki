@@ -35,12 +35,12 @@
 
 **Type:** Stance  
 **Trigger:** You are targeted by an enemy attack  
-**Effect:** If there is another character adjacent to you, you may swap places with them, causing them to be targeted by the triggering attack instead of you. If the other character is an enemy, roll Mesmerism contested by their Resolve. If they succeed this effect fails but you may contest the triggering attack normally. Alternatively, or if there is no adjacent character, you may move to an adjacent space before the triggering attack resolves. If this puts you out of its range, it automatically fails. Otherwise, contest it normally. After this effect triggers, end this stance.
+**Effect:** If there is another character adjacent to you, you may swap places with them, causing them to be targeted by the triggering attack instead of you. If the other character is an enemy, roll Mesmerism contested by their Resolve. If they succeed this effect fails but you may contest the triggering attack normally. Alternatively, or if there is no adjacent character, you may move to an adjacent space before the triggering attack resolves. If this puts you out of its range, it automatically fails. Otherwise, contest it normally. After this effect triggers, end this stance unless you take **Stress** to maintain it.
 
 ## Mind Over Matter
 
 **Type:** Stance  
-**Effect:** If you would take **Fatigue**, you may choose to take **Stress** instead. If you do, end this stance.  
+**Effect:** If you would take **Fatigue**, you may choose to take **Stress** instead. If you do, end this stance unless you take an additional **Stress**  
 
 ## Composed
 

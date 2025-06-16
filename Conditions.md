@@ -16,7 +16,7 @@ When the affected character takes **Fatigue** or **Stress**, they take an additi
 
 ### Bleed X
 
-At the end of the affected character's turns, they must make an **Incapacity Roll** as if from taking Fatigue.
+The affected character has **+1 Bane** on **Incapacity Rolls**.
 
 ### Blinded X
 
@@ -24,7 +24,7 @@ Abilities used by the affected character have their range halved (rounded up) an
 
 ### Dazed X
 
-The affected character has **+1 Bane** on all defensive rolls.
+The affected character has **+1 Bane** on all rolls made to defend against attacks.
 
 ### Burning X
 

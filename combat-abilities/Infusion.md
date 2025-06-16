@@ -8,7 +8,9 @@
 ## Infuse Weapon
 
 **Type:** Action  
-**Effect:** Make a Basic Attack against a valid target resolved using Infusion. If you succeed, choose one of the following statuses to apply to the target: **+1 Burning**, +1 **Slowed**, +1 **Blinded** or +1 **Dazed**  
+**Effect:** Make a Basic Attack against a valid target resolved using Infusion. If the target is adjacent to you, the Attack loses the Ranged tag for this use.   
+**Succeed:** Choose one of the following to apply to the target: **+1 Burning**, +1 **Slowed**, +1 **Blinded** or +1 **Dazed**  
+**Critical:** Deal 1 additional Fatigue
 
 ## Selective Ward
 
@@ -34,10 +36,9 @@ If you critically succeed, push them an additional [Tier] spaces. The attack oth
 ## Magnetic Armor
 
 **Type:** Stance  
-**Trigger:** An enemy attempts to exit adjacency with you for the first time on their turn.  
-**Effect:** You may make an Infusion roll contested by the triggering enemy's Resilience.  
-**Success:** The triggering enemy spends 2 squares of movement and does not move.  
-**Critical:** The triggering enemy spends 4 squares of movement instead.  
+**Range:** 1  
+**Trigger:** An enemy attempts to exit a space in range for the first time on their turn, or an enemy ability would move an ally out of an adjacent square.  
+**Effect:** The enemy attempting to move is **+1 Slowed** and does not move, or the ally is **Immobilized** until the end of the current turn.  
 
 ## Transmuter
 

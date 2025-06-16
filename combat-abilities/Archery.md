@@ -5,19 +5,18 @@
 <img style="display: block;" src="https://images.metmuseum.org/CRDImages/dp/original/DP805693.jpg" width=100%></img>  
 </figure>
 
-**Special:** Attacks made using abilities from this Art are at **+1 Boon** when the attacker has an enemy adjacent to them when they make the attack
-
 ## Piercing Shot
 
-**Type:** Action (Physical Attack)  
+**Type:** Action (Physical Attack, Ranged)  
 **Range:** 6  
 **Target:** One enemy  
 **Special:** Does not trigger any Triggered Effects normally triggered by being targeted or attacked  
 **Succeed:** Deal **Fatigue**
+**Critical:** Deal 2 Fatigue instead
 
 ## Trick Shot
 
-**Type:** Action (Physical Attack)  
+**Type:** Action (Physical Attack, Ranged)  
 **Range:** 6  
 **Target:** One enemy  
 **Succeed:** Deal **Fatigue**  
@@ -25,18 +24,18 @@
 
 ## Flaming Arrow
 
-**Type:** Action (Physical Attack)  
+**Type:** Action (Physical Attack, Ranged)  
 **Range:** 6  
 **Target:** One enemy  
 **Succeed:** Deal **Fatigue** and inflict **+1 Burning**.
 
 ## Point Blank Shot
 
-**Type:** Action (Physical Attack)  
+**Type:** Action (Physical Attack, Ranged)  
 **Range:** 2  
 **Target:** One enemy  
 **Succeed:** Deal **Fatigue** and push the target up to [Tier] spaces (you may move them any direction provided each square of movement is in the same direction and leaves them further from you than they started)  
-**Critical:** Push the target up to 2[Tier] spaces instead
+**Critical:** Push the target up to 2x[Tier] spaces instead
 
 ## Prepared Shot
 
@@ -45,11 +44,12 @@
 **Trigger:** An enemy moves into the Aura  
 **Effect:** You may make a Physical Attack against the triggering enemy. If you do, end this stance and you cannot take an action during your next turn (you can still move and take a new stance).  
 **Succeed:** Deal **Fatigue**.  
+**Critical:** Deal 2 Fatigue instead.  
 
 ## Sniper
 
 **Type:** Passive  
-**Effect:** If you do not move during your turn your Attacks until the start of your next turn have +[Tier] Boons provided you have no enemies within Range 2 when you make the attack
+**Effect:** If you do not move during your turn your Ranged Attacks until the start of your next turn have +[Tier] Boons. Subtract 1 Boon for each enemy up to [Tier] in range 2 of you when making the attack.
 
 ## Strafe
 
