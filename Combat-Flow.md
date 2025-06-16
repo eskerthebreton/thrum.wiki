@@ -72,6 +72,14 @@ This produces a simple rule: The distance between any two squares is always **th
 
 A target is valid for an ability with Range X if the distance between them is X or less.
 
+### Movement 
+
+Characters can use a number of squares of movement up to their Speed during the Move phase of their turn. Moving to an adjacent square costs 1 square of movement unless something changes that cost (such as [Elevation](#Elevation) or [Difficult Terrain](Difficult-Terrain). Characters can move through the space of allies as if the square were open but cannot stop there or be pushed there. Characters cannot move into the space of an enemy unless something specifically allows this.
+
+### Teleportation
+
+Some abilities allow characters to Teleport to a space within a specified range. When teleporting a character does not pass through intervening spaces. If a Teleportation effect uses movement, it ignores effects that would increase the movement cost associated with leaving the origin space or entering the destination space.
+
 ### Areas of Effect
 
 When something targets an area, its area of effect is either listed as **Area X**, **Line X** or **Aura X** (where X is an integer). 
@@ -83,7 +91,6 @@ A **Line X** consists of X consecutive squares sharing a row, column, or diagona
 Area and Line effects must have at least one space within the range of the ability that places it. If the ability has Range 0, the ability user's space must be in the area.
 
 An **Aura X** area consists of all squares at a distance X or less from the ability user other than the ability user's space itself, and remains centered on the target even if they move. So, an Aura 1 effect impacts a 3x3 square centered on the source, an Aura 2 effect impacts a 5x5 square, etc., with a "hole" in the center.
-
 
 ### Elevation 
 
@@ -97,14 +104,6 @@ contested by the environment, which has an opposition level equal to the differe
 ### Difficult Terrain
 
 Moving into a space designated as **Difficult Terrain** costs +1 square of movement.
-
-### Cover
-
-Characters adjacent to terrain which is +2 or more levels of elevation higher than their space have **Cover** against Physical Attacks originating from spaces on the opposite side of and at a lower elevation level than the source of cover. To determine whether cover applies, draw a line perpendicular to the one connecting the target and the adjacent source of cover (whether cardinal or diagonal). If the attacker is on the opposite side of the line, then cover applies. 
-
-For example, if the target is directly to the right of the higher ground, then they would have cover from attacks originating anywhere to the left of the vertical line squares containing the higher terrain. If the target is directly adjacent down and to the right, the dividing diagonal would run through higher terrain from the lower left to the upper right, and the character would have cover from attacks originating to the "northwest" of that diagonal.
-
-If the two squares adjacent to the one providing cover along the dividing line are _also_ +2 or more elevation levels higher than the target, then the character cannot be targeted. Otherwise, an attacker targeting a character with **Cover** rolls their attack at +1 Bane.
 
 ## Action Types and Properties
 
@@ -130,6 +129,16 @@ When the defender has a choice of defensive options they must decide which one t
 ### Ranged Attacks
 
 Some attack abilities have the **Ranged** tag. These abilities have **+1 Bane** on the roll for each enemy adjacent to the ability user.
+
+### Cover and Obstruction
+
+Characters adjacent to spaces occuped to terrain which is +2 or more levels of elevation higher than their space or by another character have **Cover** against Physical Attacks originating from spaces on the opposite side of and at a lower elevation level than the source of cover. To determine whether cover applies, draw a line perpendicular to the one connecting the target and the adjacent source of cover (whether cardinal or diagonal). If the attacker is on the opposite side of the line, then cover applies. 
+
+For example, if the target is directly to the right of the higher ground, then they would have cover from attacks originating anywhere to the left of the vertical line squares containing the higher terrain. If the target is directly adjacent down and to the right, the dividing diagonal would run through higher terrain from the lower left to the upper right, and the character would have cover from attacks originating to the "northwest" of that diagonal.
+
+If the two squares adjacent to the one providing cover along the dividing line **also** qualify for providing cover (occupied by terrain +2 elevation or more above the attack target or by a character), then the path between the attacker and target is **Obstructed** and that space or a character in it cannot be targeted by that attack (characters can still be affected by areas however, provided some other space in the area is not obstructed). 
+
+An attacker targeting a character with **Cover** rolls their attack at +1 Bane.
 
 ### Overexert
 
