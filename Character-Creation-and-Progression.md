@@ -97,7 +97,7 @@ They start with 1 **General Attribute** point, which they put in **Nimbleness (N
 
 Sid wants their character to be light on their feet, but figure they'll probably be in the thick of danger, so they want to be able to take some hits.
 
-They decides to put their 2 **Specific Attribute** points in  **FIN** and **END**. 
+They decide to put their 2 **Specific Attribute** points in  **FIN** and **END**. 
 
 Their specific attributes are then:
 
