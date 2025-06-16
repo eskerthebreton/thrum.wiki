@@ -200,7 +200,7 @@ When a ability deals Fatigue or Stress, the target receives +1 to their **Fatigu
 
 At the start of a character's turn, if their **Stress Load** exceeds their **Stress Tolerance**, they make a **[Panic Roll](#Panic-Rolls)**. 
 
-When a character's **Fatigue Load** increases as a result of an enemy ability, if the resulting value is greater than that character's **Fatigue Tolerance**, an **Incapacity Roll** is made to determine whether the target becomes **Incapacitated** or can stay on their feet. 
+When a character's **Fatigue Load** increases as a result of an enemy ability, if the resulting value is greater than that character's **Fatigue Tolerance**, an **[Incapacity Roll](#Incapacity-Rolls)** is made to determine whether the target becomes **Incapacitated** or can stay on their feet. 
 
 ### Panic Rolls
 
