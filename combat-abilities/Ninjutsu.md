@@ -11,7 +11,7 @@
 **Range:** 3  
 **Target:** One enemy  
 **Special:** You have **+1 Boon** on the attack for each stack of **Mark** on the target  
-**Succeed:** Deal **Fatigue** equal to one or the number of stacks of **Mark** on the target (whichever is greater). If the target becomes incapacitated, clear all stacks of **Mark** and become **Hidden**. Otherwise, reduce their **Mark** by one.  
+**Succeed:** Deal **Fatigue** equal to 1 + the number of stacks of **Mark** on the target (whichever is greater). If the target becomes incapacitated, clear all stacks of **Mark** and become **Hidden**. Otherwise, reduce their **Mark** by one.  
 **Critical:** If the target becomes incapacitated, they retain half their stacks of **Mark** (round up). Otherwise, they retain all of them.  
 
 ## Poison Dagger
