@@ -79,7 +79,7 @@ This target allows for some investment in a second Art, "unlocking" Stance or Pa
 
 Finally, abilities associated with Utility Arts and Combat Arts are selected and/or upgraded by spending Ability Points.
 
-In both cases, the number of Ability Points avaiable is equal to the total Training Level across all Arts of that kind. This number starts at 3 and increases as characters level up. 
+In both cases, the number of Ability Points available is equal to the total Training Level across all Arts of that kind. This number starts at 3 and increases as characters level up. 
 
 Some Combat Abilities can be upgraded by spending additional points on an ability that has already been selected. These abilities refer to [Tier] in their description. The Tier of an ability is equal to the number of Ability Points invested in it.
 
