@@ -10,7 +10,7 @@
 A dynamic character sheet is available here for
 * [Libre Office Calc](https://github.com/eskerthebreton/thrum/raw/refs/heads/main/resources/character-sheet.ods)
 * [Google Sheets](https://docs.google.com/spreadsheets/d/1s5NREOoGnZYZ-7b9nH2zNnYfsEdsdeS6FJpP3gtM444)
-* Excel (at least on Windows) messes up some formatting (Windows uses its own nonstandard version of a line break, so ability descriptions don't display properly), but with some judicious Find and Replace it can probably be addressed.
+* Excel (at least on Windows) messes up some formatting (Windows uses a different line break convention, so ability descriptions don't display properly), but with some judicious Find and Replace it can probably be addressed.
 
 ## Steps to Create a Character
 
@@ -50,8 +50,8 @@ Derived attributes are not raised directly, but inherit their modifiers from thr
 * **Initiative** and **Evasion** are both equal to REF
 * **Resilience** is equal to END
 * **Resolve** is equal to FOC
-* **Maximum Fatigue Tolerance** is 10 plus END
-* **Maximum Stress Tolerance** is 10 plus FOC
+* **Maximum Fatigue Tolerance** is 2 plus END
+* **Maximum Stress Tolerance** is 2 plus FOC
 
 In addition, **Speed** and **Maximum Effort** start at 4 regardless of Attribute modifiers.
 
@@ -153,6 +153,7 @@ Characters can raise modifiers and gain and upgrade abilities as they level up. 
 
 Level | General Attribute | Specific Attribute | Utility Training | Combat Training
 :----:|:-----------------:|:------------------:|:----------------:|:--------------:  
+   0  |     **1**         |        **2**       |      **2**       |     **2**   
    1  |     **1**         |        **2**       |      **3**       |     **3**   
    2  |       1           |          2         |        3         |     **4**   
    3  |       1           |        **3**       |      **4**       |       4    

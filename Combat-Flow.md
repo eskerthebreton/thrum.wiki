@@ -34,17 +34,23 @@ Turns within a round take place in descending order of Initiative. This order re
 
 A player (or the GM) can choose to delay acting in a round until a specified point in the initiative order. If they do, their turns take place at that later position for the rest of the combat. This can only be done once per round, so if for instance Bob rolled the highest initiative total, and elects to delay their turn until after Alice, Alice could choose in turn to delay her turn until after Bob, but at that point Bob would have to act (he cannot delay again).
 
-## Round Zero
+### Round Zero
 
 At the start of combat a special **Round Zero** occurs, in which characters take no actions, but on their turn can position themselves within the **Deployment Zone** designated by the GM, and enter a **[Stance](#The-Structure-of-a-Turn)**
 
-### The Structure of a Turn
+## The Structure of a Turn
 
 On their turn, a character does the following in order:
 
+0. Start of Turn
+   a. If Stress Load exceeds Stress Tolerance, make a [Panic Roll](#Panic-Rolls)
+   b. Resolve other **Start of Turn** effects
 1. **Move** up to their **Speed** (See [Movement](#Movement-and-the-Grid))
 2. Take an **Action** provided by either a **[Basic Combat Ability](Basic-Combat-Abilities)** or an ability selected from a [Combat Art](Combat-Abilities-by-Art)
 3. Take a new **Stance** (provided by either a **[Basic Combat Ability](Basic-Combat-Abilities)** or an ability selected from a Combat Art) ending the current one, or remain in the current one
+4. End of Turn
+   a. Resolve **End of Turn** effects
+   b. Decrement stacks of any **Statuses** that tick down at the end of the turn
 
 Once a character stops moving to take an action, they cannot continue moving afterwards unless their action tells them they can. Characters can only maintain one Stance at a time. All characters have access to all of the [Basic Combat Abilities](Basic-Combat-Abilities) at any time, which provide options for Actions and Stances that supplement those they gain from abilities they select from Combat Arts.
 
@@ -68,11 +74,16 @@ A target is valid for an ability with Range X if the distance between them is X 
 
 ### Areas of Effect
 
-When something targets an area, its area of effect is either listed as **Area X** or as an **Aura X** (where X is an integer). 
+When something targets an area, its area of effect is either listed as **Area X**, **Line X** or **Aura X** (where X is an integer). 
 
-An **Area X** consists of a square on the grid which is X unit squares on a side. So, an Area 2 is a 2x2 square, Area 3 is a 3x3, and so on. The area must have at least one of its spaces within the range of the ability that places it.
+An **Area X** consists of a square on the grid which is X unit squares on a side. So, an Area 2 is a 2x2 square, Area 3 is a 3x3, and so on.
 
-An **Aura X** area consists of all squares at a distance X or less from the ability user and remains centered on the target even if they move. So, an Aura 1 effect impacts a 3x3 square centered on the source, an Aura 2 effect impacts a 5x5 square, etc.
+A **Line X** consists of X consecutive squares sharing a row, column, or diagonal.
+
+Area and Line effects must have at least one space within the range of the ability that places it. If the ability has Range 0, the ability user's space must be in the area.
+
+An **Aura X** area consists of all squares at a distance X or less from the ability user other than the ability user's space itself, and remains centered on the target even if they move. So, an Aura 1 effect impacts a 3x3 square centered on the source, an Aura 2 effect impacts a 5x5 square, etc., with a "hole" in the center.
+
 
 ### Elevation 
 
@@ -96,6 +107,17 @@ For example, if the target is directly to the right of the higher ground, then t
 If the two squares adjacent to the one providing cover along the dividing line are _also_ +2 or more elevation levels higher than the target, then the character cannot be targeted. Otherwise, an attacker targeting a character with **Cover** rolls their attack at +1 Bane.
 
 ## Action Types and Properties
+
+### Targets
+
+The following categories of characters (or their combinations) are designated as potential targets of abilities.
+
+**Self:** The ability user  
+**Ally:** A character other than Self fighting on the same side as the ability user (this can be either a PC or NPC)  
+**Enemy:** A character fighting on an opposing side from the ability user  
+**Character:** Any of the above  
+
+Abilities that target an [Area](#Areas-of-Effect) affect all characters in the area unless otherwise specified.
 
 ### Physical and Mental Attacks
 
@@ -124,7 +146,7 @@ When targeted by a Mental Attack, **Resolve** is used in place of **Resilience**
 To contest a roll using Resilience, a character uses their **Resilience** modifier (normally equal to their **END** modifier). The possible outcomes are as follows:
 
 * **Success**: Avoid the effect.
-* **Failure**: Take the effect, but delay the incapacity roll until the end of your next turn, unless the roll against you is a **Critical**
+* **Failure**: Take the effect.
 
 #### Resolve
 
@@ -159,21 +181,41 @@ Unlike in many other games, characters do not have hit points (or a health pool)
 
 When a ability deals Fatigue or Stress, the target receives +1 to their **Fatigue Load** or **Stress Load** respectively. These load scores start out at 0, and are reset to 0 when combat ends.
 
-Immediately after Fatigue or Stress is added to a target's **Fatigue Load** or **Stress Load**, an **Incapacity Roll** is made to determine whether the target becomes **Incapacitated** or can stay on their feet. 
+At the start of a character's turn, if their **Stress Load** exceeds their **Stress Tolerance**, they make a **[Panic Roll](#Panic-Rolls)**. 
+
+When a character's **Fatigue Load** increases as a result of an enemy ability, if the resulting value is greater than that character's **Fatigue Tolerance**, an **Incapacity Roll** is made to determine whether the target becomes **Incapacitated** or can stay on their feet. 
+
+### Panic Rolls
+
+A character making a **Panic Roll** rolls 2d6 and adds their **Resolve** modifier. The total must exceed (not tie) the character's **Stress Load**, or else they suffer the following:
+
+* They are **[Stunned](Conditions#Stunned)**  
+* Their Stress Load in excess of their new Stress Tolerance is converted to Fatigue Load  
+* Their **Stress Tolerance** decreases by 1  
+
+After a failed Panic Roll, the character's Stress Load is reset to zero
 
 ### Incapacity Rolls
 
-To make an **Incapacity Roll**, roll 2d6 and add the character's **Fatigue Load** or **Stress Load** (depending on which triggered the roll). If the total exceeds (not ties) the character's **Fatigue Tolerance** or **Stress Tolerance** (respectively), they are **Incapacitated (Fatigue)** or **Incapacitated (Stress)** and cannot move, act, or take stances until they are no longer Incapacitated.
+A character making an **Incapacity Roll** rolls 2d6 and adds their **Resilience** modifier. The total must exceed (not tie) the character's **Fatigue Load**, or else they are **Incapacitated**. 
 
-Upon becoming Incapacitated, and at the end of each of their turns while Incapacitated, a character's corresponding **Tolerance** score (Fatigue or Stress depending on which form of Incapacitated they are) is reduced by 1 as is their **Fatigue Load** or **Stress Load**. If either of a character's tolerance scores ever reaches zero, they cannot continue participating in the campaign. This may not necessarily mean they are dead -- it could be that are comatose, or require extended convalescence, etc. It is up to the table to decide whether this means the player controlling that character needs to make a new character, whether their character can return to the action after some amount of downtime, etc.
+### Incapacitated
+
+An Incapacitated character cannot move, act, or take stances until they are no longer Incapacitated.
+
+Upon becoming Incapacitated, and at the end of each of their turns while Incapacitated, the character's **Fatigue Tolerance** and **Fatigue Load**  are both decreased by 1. 
+
+### Wounds and Defeat
+
+If a character ends a turn Incapacitated while their Fatigue Tolerance is zero, they take a **Wound**. Upon accumulating three Wounds, they cannot continue normal campaign activities. This may not necessarily mean they are dead -- it could be that are comatose, or require extended convalescence, etc. It is up to the table to decide whether this means the player controlling that character needs to make a new character, whether their character can return to the action after some amount of downtime, etc.
 
 ### Ending Incapacity
 
 **Incapacity** can end in three ways:
 
-* The corresponding **Load** (Fatigue/Stress) is reduced to zero while the character's **Tolerance** is still positive
-* Another character targets them with the **Resuscitate** action
-* Another ability is used that ends Incapacitated
+* The corresponding **Load** (Fatigue/Stress) is reduced to zero while the character's **Tolerance** is still positive  
+* Another character targets them with the **Resuscitate** action  
+* Another ability is used that ends Incapacitated  
 
 Since the **Load** ticks down each turn a character spends Incapacitated, they will eventually revive on their own (at the expense of lost **Tolerance**), even during combat. Both Load scores are immediately set to zero when combat ends, so any Incapacitated characters can immediately return to action, provided their Tolerance has not been reduced to zero by then.
 

@@ -5,6 +5,7 @@
 ### [Threads and Tapestries](Threads-and-Tapestries)  
 ### [Gambits](Gambits)  
 ### [Resources and Reputation](Resources-and-Reputation)  
+### [Downtime](Downtime)  
 ### [Basic Utility Abilities](Basic-Utility-Abilities)  
 ## Player Characters  
 ### [Character Attributes](Character-Attributes)  

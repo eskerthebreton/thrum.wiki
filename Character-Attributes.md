@@ -79,7 +79,9 @@ There are three basic defensive reactions taken in combat: **Resilience**, **Eva
 
 ### Tolerance
 
-The **END** and **FOC** modifiers also determine a character's **Fatigue Tolerance** and **Stress Tolerance** respectively (see Incapacity and Death), which start out equal to 10 plus the corresponding modifier.
+The **END** and **FOC** modifiers also determine a character's **Maximum Fatigue Tolerance** and **Maximum Stress Tolerance** respectively (see Incapacity and Death), 
+which start out equal to **2 plus the corresponding modifier**. These represent the amount of Fatigue and Stress Load that a character can take on during combat before they start to risk adverse 
+consequences.
 
 <figure>
 <img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP143140.jpg" width=100%></img>  

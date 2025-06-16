@@ -19,7 +19,7 @@
 **Range:** 4  
 **Target:** Area 3+[Tier]  
 **Effect:** The area is **Difficult Terrain**.  
-**Overexert:** Whenever a character starts their turn in the area or enters it for the first time on a turn, roll Elementalism contested by their **Resilience**. If you succeed, they take **Fatigue**. At the start of your turn you may maintain this effect by paying the **Overexert** cost again.
+**Overexert:** Whenever a character starts their turn in the area or enters it for the first time on a turn, roll Elementalism contested by their **Resilience**. If you succeed, they take **Fatigue**. At the start of your turn (but after making any necessary Panic Rolls) you may maintain this effect by paying the **Overexert** cost again.
 
 ## Unlimited Power
 
