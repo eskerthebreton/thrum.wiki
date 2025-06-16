@@ -231,7 +231,7 @@ If a character ends a turn Incapacitated while their Fatigue Tolerance is zero, 
 **Incapacity** can end in three ways:
 
 * **Fatigue Load** is reduced to zero  
-* Another character targets them with the [**Resuscitate**](Basic-Combat-Actions#Resuscitate) action  
+* Another character targets them with the [**Resuscitate**](Basic-Combat-Abilities#Resuscitate) action  
 * Another ability is used that ends Incapacitated  
 
 Since **Fatigue Load** ticks down each turn a character spends Incapacitated, they will eventually revive on their own (at the expense of lost **Fatigue Tolerance**), even during combat. Fatigue Load is immediately set to zero when combat ends, so any Incapacitated characters can immediately return to action, provided their Tolerance has not been reduced to zero by then.
