@@ -237,7 +237,7 @@ Since **Fatigue Load** ticks down each turn a character spends Incapacitated, th
 
 ### Recovering Fatigue and Stress Tolerance and Healing Wounds
 
-Although Fatigue and Stress Load can be reduced during combat in several ways and are reset to zero at the end of combat, diminished **Fatigue Tolerance** and **Stress Tolerance** can only be restored, and Wounds healed, by [Downtime](Downtime) or perhaps by particularly powerful items or narrative objectives.
+Although Fatigue and Stress Load can be reduced during combat in several ways and are reset to zero at the end of combat, diminished **Fatigue Tolerance** and **Stress Tolerance** can only be restored, and **Wounds** healed, by [**Downtime**](Downtime) or perhaps by particularly powerful items or narrative objectives.
 
 **Previous:** [Combat and Utility Arts](Combat-and-Utility-Arts) | **Next:** [Basic Combat Abilities](Basic-Combat-Abilities) |
 ----------------------------------|-----------------------------:|
