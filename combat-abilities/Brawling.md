@@ -11,9 +11,9 @@
 **Type:** Action (Physical Attack)  
 **Range:** 1  
 **Target:** One enemy  
-**Effect:** Choose one: move the target [Tier] squares in any direction, or target gains +[Tier] **Slowed**
-**Succeed:** Deal **Fatigue**
-**Critical:** Deal 2 Fatigue instead and the target is **Stunned**.
+**Effect:** Choose one: move the target [Tier] squares in any direction, or target gains +[Tier] **Slowed**  
+**Succeed:** Deal **Fatigue**  
+**Critical:** Deal 2 Fatigue instead and the target is **Stunned**.  
 
 ## Bull Rush
 
@@ -36,9 +36,9 @@
 
 **Type:** Stance  
 **Trigger:** An enemy that has not triggered this stance on the current turn exits a square adjacent to you as part of their Move, Action or Stance effect  
-**Effect:** They must spend [Tier] extra squares of movement or else return to the square they exited. Make a Physical Attack against the triggering enemy.
+**Effect:** They must spend [Tier] extra squares of movement or else return to the square they exited. Make a Physical Attack against the triggering enemy.  
 **Success:** Deal **Fatigue**.  
-**Critical:** The target is **Immobilized** until the end of the turn.
+**Critical:** The target is **Immobilized** until the end of the turn.  
 
 ## Pounce
 
