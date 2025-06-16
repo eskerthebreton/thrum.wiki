@@ -5,6 +5,7 @@
 <img style="display: block;" src="https://images.metmuseum.org/CRDImages/ad/original/266538.jpg" width=100%></img>  
 </figure>
 
+The abilities available for selection within each Utility Art are on the pages linked below. See [Combat and Utility Arts](Combat-and-Utility-Arts) for a general overview of the nine utility arts, including the primary and secondary attributes each one depends on.
 
 ## [Struction](Struction)
 

@@ -77,11 +77,11 @@ This target allows for some investment in a second Art, "unlocking" Stance or Pa
 
 ## Ability Selection
 
-Finally, abilities associated with Utility Arts and Combat Arts are selected and/or upgraded by spending Ability Points.
+Finally, abilities associated with [Utility Arts](Utility-Abilities-by-Art) and [Combat Arts](Combat-Abilities-by-Art) are selected and/or upgraded by spending Ability Points.
 
 In both cases, the number of Ability Points available is equal to the total Training Level across all Arts of that kind. This number starts at 3 and increases as characters level up. 
 
-Some Combat Abilities can be upgraded by spending additional points on an ability that has already been selected. These abilities refer to [Tier] in their description. The Tier of an ability is equal to the number of Ability Points invested in it.
+Some [Combat Abilities](Combat-Abilities-by-Art) can be upgraded by spending additional points on an ability that has already been selected. These abilities refer to [Tier] in their description. The Tier of an ability is equal to the number of Ability Points invested in it.
 
 The only restriction on spending Ability Points is that the maximum Tier that an ability can have is equal to the character's **Training Level** in the corresponding Art. This means Abilities cannot be selected in an Art until at least 1 Training point has been allocated to it. Investing even a single point in an Art unlocks all of the abilities associated with that Art at Tier 1, even if no further points are allocated there, though they cannot be upgraded until additional Training points have been allocated there.
 
