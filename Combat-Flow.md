@@ -235,9 +235,9 @@ If a character ends a turn Incapacitated while their Fatigue Tolerance is zero, 
 
 Since **Fatigue Load** ticks down each turn a character spends Incapacitated, they will eventually revive on their own (at the expense of lost **Fatigue Tolerance**), even during combat. Fatigue Load is immediately set to zero when combat ends, so any Incapacitated characters can immediately return to action, provided their Tolerance has not been reduced to zero by then.
 
-### Recovering Fatigue and Stress Tolerance
+### Recovering Fatigue and Stress Tolerance and Healing Wounds
 
-Although Fatigue and Stress Load can be reduced during combat in several ways and are reset to zero at the end of combat, diminished **Fatigue Tolerance** and **Stress Tolerance** can only be restored by downtime or perhaps by particularly powerful items or narrative objectives.
+Although Fatigue and Stress Load can be reduced during combat in several ways and are reset to zero at the end of combat, diminished **Fatigue Tolerance** and **Stress Tolerance** can only be restored, and Wounds healed, by downtime or perhaps by particularly powerful items or narrative objectives.
 
 **Previous:** [Combat and Utility Arts](Combat-and-Utility-Arts) | **Next:** [Basic Combat Abilities](Basic-Combat-Abilities) |
 ----------------------------------|-----------------------------:|
