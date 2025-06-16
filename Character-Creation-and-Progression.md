@@ -116,8 +116,8 @@ Their **Derived Attributes** are as follows:
 * **Resilience** is +1 (inherited from **END**)
 * **Evasion** is +1 (inherited from **REF**)
 * **Resolve** is +0 (inherited from **FOC**)
-* **Fatigue Tolerance** is 11 (10 + **END**)
-* **Stress Tolerance** is 10 (10 + **FOC**)
+* **Fatigue Tolerance** is 3 (2 + **END**)
+* **Stress Tolerance** is 2 (2 + **FOC**)
 
 ### Combat Arts
 
