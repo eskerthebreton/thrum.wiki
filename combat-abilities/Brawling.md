@@ -51,9 +51,9 @@
 ## Indefatigable
 
 **Type:** Passive  
-**Effect:** Increase your maximum **Fatigue Tolerance** by 1+[Tier]  
+**Effect:** Increase your **Maximum Fatigue Tolerance** by [Tier]  
 
 ## Adrenaline
 
 **Type:** Passive  
-**Effect:** When you are dealt **Fatigue** and are not incapacitated, you may end or ignore one **Status** of your choice affecting (or that would effect) you. Once per round when you are dealt **Stress** you may choose to take **Fatigue** instead.
+**Effect:** When you are dealt **Fatigue** and are not incapacitated, you may end or ignore one **Status** of your choice affecting (or that would effect) you. While your Fatigue Load exceeds your Fatigue Tolerance you have **+[Tier] Boons** on **Panic Rolls**

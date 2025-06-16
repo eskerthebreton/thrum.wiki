@@ -46,7 +46,6 @@ Affected character has **+1 Bane** on all offensive rolls.
 
 When the affected character tries to move to an adjacent space, they must roll 2d6. On a result of 7 they move as intended and this effect ends. If the result is greater than 7, count a number of spaces clockwise from 8 to the result beginning with the intended destination on 8. They move instead to the resulting space (so, on an 8 they move to the intended position). If the result is less than 7, instead count down to the result starting with 6, proceeding counterclockwise.
 
-
 ### Stunned 
 
 The affected character can Move, Act or take a Stance on their turn, but only one. At the end of their turn, this effect ends.

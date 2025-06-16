@@ -9,7 +9,7 @@
 
 **Type:** Action (Mental Attack)  
 **Range:** 4  
-**Target:** One character. If the target is an ally they must be willing.  
+**Target:** One character. If the target is an ally they must be willing and the attack automatically Succeeds.  
 **Success:** Force the target to move up to their speed to any other space of your choice within range.  
 **Critical:** If the target is an Enemy, deal **Stress**  
 **Overexert:** The target is **Immobilized** until the end of their turn. You may choose to use **Overexert** after the roll.
@@ -26,7 +26,7 @@
 
 **Type:** Action (Mental Attack)  
 **Range:** 4  
-**Target:** One character in range  
+**Target:** One character in range. If the target is an ally the attack automatically Succeeds.  
 **Success:** The target makes a **Basic Attack** against a valid target, resolved using your Mesmerism.  
 **Overexert:** You may direct the target to use a different action you have access to instead of a **Basic Attack**  
 **Critical:** If the target is an enemy, deal **Stress**  
@@ -45,7 +45,7 @@
 ## Composed
 
 **Type:** Passive  
-**Effect:** Increase your maximum **Stress Tolerance** by [Tier]
+**Effect:** Increase your **Maximum Stress Tolerance** by [Tier]
 
 ## Disappearing Act
 
