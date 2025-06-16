@@ -11,7 +11,7 @@
 **Range:** 1  
 **Target:** One enemy  
 **Succeed:** Deal **Fatigue**. The target gains +[Tier] **Bleed**.  
-**Critical:** Deal 2 Fatigue instead and the target gains an additional [Tier] **Bleed**.  
+**Critical:** Deal 2 Fatigue instead and the target gains an additional +[Tier] **Bleed**.  
 
 ## Pressure Points
 
