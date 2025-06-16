@@ -204,13 +204,12 @@ When a character's **Fatigue Load** increases as a result of an enemy ability, i
 
 ### Panic Rolls
 
-A character making a **Panic Roll** rolls 2d6 and adds their **Resolve** modifier. The total must exceed (not tie) the character's **Stress Load**, or else they suffer the following:
+A character making a **Panic Roll** rolls 2d6 and adds their **Resolve** modifier. The total must exceed (not tie) the character's **Stress Load**, or else the following occur:
 
 * They are **[Stunned](Conditions#Stunned)**  
-* Their Stress Load in excess of their new Stress Tolerance is converted to Fatigue Load  
+* Their Stress Load is added to their Fatigue Load  
 * Their **Stress Tolerance** decreases by 1  
-
-After a failed Panic Roll, the character's Stress Load is reset to zero
+* Their Stress Load is reset to zero
 
 ### Incapacity Rolls
 
