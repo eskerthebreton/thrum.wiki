@@ -129,7 +129,7 @@ For now, this is equal to 2 + 0 + 1 = 3, as half of the +1 from **END** rounds d
 
 Their **Kineticism** modifier has **REA** as its primary attribute and **REF** as its secondary. Sid has not raised **REA**, and **REF** is at +1. Since the primary ability modifier is 0 and the secondary modifier and the training level are both only 1, which rounds down to 0 after halving, Sid's character still has a +0 modifier in Kineticism; however, by spending the Training point there, they can select one or more Kineticism abilities, many of which do not rely on the modifier.
 
-They also have +2 in Ninjutsu and Mesmerism (both of which have **FIN** as their primary attribute), however they cannot yet select abilities from these disciplines until they invest at least one direct point (see **Ability Selection**).
+They also have +2 in Ninjutsu and Mesmerism (both of which have **FIN** as their primary attribute), however they cannot yet select abilities from these disciplines until they invest at least one direct point (see [**Ability Selection**](#Ability-Selection)).
 
 ### Utility Arts
 
