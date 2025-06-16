@@ -224,17 +224,17 @@ Upon becoming Incapacitated, and at the end of each of their turns while Incapac
 
 ### Wounds and Defeat
 
-If a character ends a turn Incapacitated while their Fatigue Tolerance is zero, they take a **Wound**. Upon accumulating three Wounds, they cannot continue normal campaign activities. This may not necessarily mean they are dead -- it could be that are comatose, or require extended convalescence, etc. It is up to the table to decide whether this means the player controlling that character needs to make a new character, whether their character can return to the action after some amount of downtime, etc.
+If a character ends a turn Incapacitated while their Fatigue Tolerance is zero, they take a **Wound**. Upon accumulating three Wounds, they are removed from combat and cannot continue normal campaign activities. This may not necessarily mean they are dead -- it could be that are comatose, or require extended convalescence, etc. It is up to the table to decide whether this means the player controlling that character needs to make a new character, whether their character can return to the action after some amount of downtime, etc.
 
 ### Ending Incapacity
 
 **Incapacity** can end in three ways:
 
-* The corresponding **Load** (Fatigue/Stress) is reduced to zero while the character's **Tolerance** is still positive  
-* Another character targets them with the **Resuscitate** action  
+* **Fatigue Load** is reduced to zero  
+* Another character targets them with the [**Resuscitate**](Basic-Combat-Actions#Resuscitate) action  
 * Another ability is used that ends Incapacitated  
 
-Since the **Load** ticks down each turn a character spends Incapacitated, they will eventually revive on their own (at the expense of lost **Tolerance**), even during combat. Both Load scores are immediately set to zero when combat ends, so any Incapacitated characters can immediately return to action, provided their Tolerance has not been reduced to zero by then.
+Since **Fatigue Load** ticks down each turn a character spends Incapacitated, they will eventually revive on their own (at the expense of lost **Fatigue Tolerance**), even during combat. Fatigue Load is immediately set to zero when combat ends, so any Incapacitated characters can immediately return to action, provided their Tolerance has not been reduced to zero by then.
 
 ### Recovering Fatigue and Stress Tolerance
 
