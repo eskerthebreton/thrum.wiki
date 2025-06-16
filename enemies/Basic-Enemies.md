@@ -14,35 +14,37 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Resilience:** +1+[Tier]  
 **Evasion:** +0  
 **Resolve** +0  
-**Fatigue Tolerance:** 12+[Tier]/2  
-**Stress Tolerance:** 10  
+**Fatigue Tolerance:** 3+[Tier]/2  
+**Stress Tolerance:** 1  
 
 ### Actions
 
 #### _Biff (Physical Attack, Range 1, One enemy)_
 
 **Success:** Deal **Fatigue**, **+1 Dazed**  
-[Tier 2+] **Critical:** Target is **Stunned**
+**Critical:** Deal 2 Fatigue instead. (Tier 1+: target is **Stunned**)
 
 #### _Shove (Physical Attack, Range 1, One enemy)_
 
-**Success:** Deal **Fatigue** and push the target 1+[Tier] space(s) in any direction  
+**Effect:** Push the target 1+[Tier] space(s) in any direction  
+**Success:** Deal **Fatigue**  
+**Critical:** Deal 2 Fatigue instead  
 
-#### _Bottle Toss (Physical Attack, Range 3, One enemy)_
+#### _Bottle Toss (Physical Attack, Ranged, Range 3, One Enemy)_
 
 **Success:** Deal **Fatigue**  
 
 ### Stances
+
+#### _Stalwart_
+
+**Effect:** Gain +1 Boon on Resilience rolls. (Tier 1+: The Biffer cannot be moved involuntarily)
 
 #### _Body Block_
 
 **Range:** 2  
 **Trigger:** An enemy targets one of the Biffer's allies in range with an ability.  
 **Effect:** The Biffer may move 1+[Tier] toward the targeted ally, potentially providing **Cover** as if the Biffer were terrain at +1 elevation relative to their new space.
-
-### [Tier 1+] _Stalwart_ 
-
-**Effect:** The Biffer gains **+1 Boon** on **Resilience** rolls and cannot be moved involuntarily
 
 
 ## Plinker
@@ -53,16 +55,21 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Resilience**: +0  
 **Evasion:** +1+[Tier]  
 **Resolve:**  +0  
-**Fatigue Tolerance:** 10+[Tier]/2  
-**Stress Tolerance:** 10  
+**Fatigue Tolerance:** 1+[Tier]/2  
+**Stress Tolerance:** 1  
 
 ### Actions
 
-#### _Plink (Physical Attack, Range 6, One enemy)_
+#### _Plink (Physical Attack, Ranged, Range 6, One enemy)_
 
-**Success:** Deal **Fatigue**
+**Success:** Deal **Fatigue**  
+**Critical:** Deal 2 Fatigue instead
 
 ### Stances
+
+#### _Dodge_
+
+**Effect:** Gain +1 Boon on **Evasion**
 
 #### _Hide_
 
@@ -83,13 +90,14 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Resilience:** +0  
 **Evasion:** +1  
 **Resolve:** +1  
-**Fatigue Tolerance:** 10  
-**Stress Tolerance:** 11  
+**Fatigue Tolerance:** 1  
+**Stress Tolerance:** 2+[Tier]  
 
 ### Actions
 
 #### _Boom (Physical Attack, Range 4, Area 2)_
 
+**Overexert:** Increase the Area to 4  
 **Success:** Deal **Fatigue**
 
 #### _Hit and Run (Physical Attack, Range 1, One Enemy)_
@@ -98,6 +106,10 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Effect:** Move up to half speed  
 
 ### Stances
+
+#### _Concentrate_
+
+**Effect:** Gain **+1 Boon** on **Resolve**
 
 #### _Cower_
 
@@ -112,21 +124,22 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Resilience:** +0  
 **Evasion:** +0  
 **Resolve:** +0  
-**Fatigue Tolerance:** 11  
-**Stress Tolerance:** 10  
+**Fatigue Tolerance:** 3  
+**Stress Tolerance:** 1  
 
 ### Actions
 
 #### _Berserk (Physical Attack, Range 1, One Enemy)_
 
-**Effect:** The Berserker may rush up to X spaces to get in range before attacking, where X is their current Fatigue Load. Each step of this movement must get them closer to their target.  
+**Effect:** The Berserker may rush up to X spaces to get in range before attacking, where X is their current Fatigue Load. Each step of this movement must get them closer to their target. If the Berserker has at least 2 Fatigue Load, both the Berserker and the target are **+1 Vulnerable**
 **Success:** Deal **Fatigue**  
-**Critical:** If the Berserker rushed at least 2 spaces prior to attacking, both the Berserker and the target are **+1 Vulnerable**  
+**Critical:** Deal 2 Fatigue instead  
 
 #### _Slam (Physical Attack, Range 1, One Enemy)_
 
+**Effect:** The target is **+1 Dazed**  
 **Success:** Deal Fatigue  
-**Critical:** The target is **+1 Dazed**  
+**Critical:** Deal 2 Fatigue instead  
 
 ### Stances
 
@@ -140,7 +153,6 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Effect:** At the start of the Berserker's turn, it takes **Fatigue** and gains **+1 Boon** on its next attack
 
 
-
 ## Haunter
 
 **Speed:** 4  
@@ -149,28 +161,35 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Resilience:** +0  
 **Evasion:** +2  
 **Resolve:** +0  
-**Fatigue Tolerance:** 10  
-**Stress Tolerance:** 10  
+**Fatigue Tolerance:** 2  
+**Stress Tolerance:** 2  
 
 ### Actions
 
 #### _Haunt (Mental Attack, Range 1, One Enemy)_
 
-**Success:** Deal **Stress**. If the target has no allies within range 2, it is **Disoriented** until the end of its next turn.  
+**Effect:** If the target has no allies within range 2, it is **Disoriented** until the end of its next turn.  
+**Success:** Deal **Stress**.   
+**Critical:** Deal an extra **Stress**.
 **Effect:** The Haunter moves up to half its speed and is **Hidden**
 
 #### _Scurrying Claw (Physical Attack, Range 1, One Enemy)_
 
 **Special:** May be taken before the Haunter's Move  
-**Success:** Deal **Fatigue** and **+1 Blinded**  
+**Effect:** Target is **+1 Blinded**  
+**Success:** Deal **Fatigue**  
+**Critical:** Deal an extra **Fatigue**  
 
 ### Stances
+
+#### _Dodge_
+
+**Effect:** The Haunter gains **+1 Boon** on **Evasion**
 
 #### _Acrobatics_
 
 **Trigger:** An enemy moves into an adjacent square  
 **Effect:** The Haunter may move up to half its speed. This movement does not trigger triggered effects.
-
 
 
 ## Rallyer
@@ -181,14 +200,14 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Resilience:** +0  
 **Evasion:** +1  
 **Resolve:** +2  
-**Fatigue Tolerance:** 10  
-**Stress Tolerance:** 12  
+**Fatigue Tolerance:** 2  
+**Stress Tolerance:** 3  
 
 ### Actions
 
 #### _Rally (Buff, Aura 1)_
 
-**Effect:** Allies gain +1 Speed and **+1 Boon** on attacks on a turn they start adjacent to the Rallyer
+**Effect:** Allies gain **+1 Boon** on attacks and are **Hastened** until the end of their turn on a turn they start adjacent to the Rallyer, and the Rallyer may take 2 stances this turn.
 
 #### _Bagpipes (Mental Attack, Range 4, Area 2)_
 
@@ -202,8 +221,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 #### _Bracket_
 
-**Effect:** When the Rallyer makes an Incapacity roll, it gains +1 temporary tolerance for each adjacent ally
-
+**Effect:** The Rallyer has +1 temporary Fatigue and Stress tolerance for each adjacent ally
 
 
 ## Grenadier
@@ -214,15 +232,15 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Resilience:** +0  
 **Evasion:** +1  
 **Resolve:** +1  
-**Fatigue Tolerance:** 10  
-**Stress Tolerance:** 11  
+**Fatigue Tolerance:** 2  
+**Stress Tolerance:** 3  
 
 ### Actions
 
 #### _Grenadi (Physical Attack, Range 3, One Enemy)_
 
-**Success:** Inflict **+(1+X) Burning** where X is the Bandolier count (see **Bandoli**) and reset the Bandolier count to 0  
-**Critical:** Deal **Fatigue**  
+**Success:** Deal Fatigue and inflict **+(1+X) Burning** where X is the Bandolier count (see **Bandoli**) and reset the Bandolier count to 0  
+**Critical:** Deal an extra **Fatigue**  
 
 #### _Smokebomb (Terrain Effect, Range 0, Area 3)_
 
@@ -243,8 +261,8 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Resilience:** +0  
 **Evasion:** +2  
 **Resolve:** +0  
-**Fatigue Tolerance:** 10  
-**Stress Tolerance:** 10  
+**Fatigue Tolerance:** 2  
+**Stress Tolerance:** 2  
 
 ### Actions
 
@@ -281,24 +299,28 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Resilience:** +0  
 **Evasion:** +0  
 **Resolve:** +1  
-**Fatigue Tolerance:** 10  
-**Stress Tolerance:** 11  
+**Fatigue Tolerance:** 2  
+**Stress Tolerance:** 3  
 
 ### Actions
 
 #### _Zap (Mental Attack, Range 4, One Enemy)_
 
-**Success:** Deal **X Stress** where X is less than or equal to the Charge Level and reduce the charge level by X. The target is **Weakened** until the end of their next turn  
+**Effect:** The target is **Weakened** until the end of their next turn  
+**Success:** Deal **1+X Stress** where X is less than or equal to the Charge Level and reduce the charge level by X.  
 
 #### _Hurl Shrapnel (Physical Attack, Range 2, One Enemy)_
 
 **Success:** Deal **Fatigue**  
 **Effect:** The Zapper may move 1  
+**Critical:** Deal an extra **Fatigue**  
 
 #### _Overload (Mental Attack, Aura X)_
 
 **Special:** The parameter X is equal to the Charge Level  
-**Success:** Characters in the area (including the Zapper) take **Stress** and **+1 Vulnerable**. Reset the Charge Level to 0
+**Effect:** Take **Stress** and become **+1 Vulnerable**. Reset the Charge Level to 0  
+**Success:** Deal **Stress** and **+1 Vulnerable**.   
+**Critical:** Deal an additional **Stress**  
 
 ### Stances
 
