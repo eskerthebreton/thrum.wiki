@@ -23,7 +23,7 @@ Some Animism abilities refer to a **Minion**. This is a creature that counts as 
 
 **Type:** Action (Buff)  
 **Range:** 2  
-**Target:** One ally  
+**Target:** One Ally or Self  
 **Effect:** If the target fails a **Resilience** roll, they may treat the result as a success. Alternatively if they fail a roll to become **Incapacitated** they may reroll. Either way, end this Buff after it is used.  
 
 ## Command Aggressor
