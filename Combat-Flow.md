@@ -42,15 +42,15 @@ At the start of combat a special **Round Zero** occurs, in which characters take
 
 On their turn, a character does the following in order:
 
-0. Start of Turn
-   a. If Stress Load exceeds Stress Tolerance, make a [Panic Roll](#Panic-Rolls)
-   b. Resolve other **Start of Turn** effects
-1. **Move** up to their **Speed** (See [Movement](#Movement-and-the-Grid))
-2. Take an **Action** provided by either a **[Basic Combat Ability](Basic-Combat-Abilities)** or an ability selected from a [Combat Art](Combat-Abilities-by-Art)
-3. Take a new **Stance** (provided by either a **[Basic Combat Ability](Basic-Combat-Abilities)** or an ability selected from a Combat Art) ending the current one, or remain in the current one
-4. End of Turn
-   a. Resolve **End of Turn** effects
-   b. Decrement stacks of any **Statuses** that tick down at the end of the turn
+0. Start of Turn  
+   a. If Stress Load exceeds Stress Tolerance, make a [Panic Roll](#Panic-Rolls)  
+   b. Resolve other **Start of Turn** effects  
+1. **Move** up to their **Speed** (See [Movement](#Movement-and-the-Grid))  
+2. Take an **Action** provided by either a **[Basic Combat Ability](Basic-Combat-Abilities)** or an ability selected from a [Combat Art](Combat-Abilities-by-Art)  
+3. Take a new **Stance** (provided by either a **[Basic Combat Ability](Basic-Combat-Abilities)** or an ability selected from a Combat Art) ending the current one, or remain in the current one  
+4. End of Turn  
+   a. Resolve **End of Turn** effects  
+   b. Decrement stacks of any **Statuses** that tick down at the end of the turn  
 
 Once a character stops moving to take an action, they cannot continue moving afterwards unless their action tells them they can. Characters can only maintain one Stance at a time. All characters have access to all of the [Basic Combat Abilities](Basic-Combat-Abilities) at any time, which provide options for Actions and Stances that supplement those they gain from abilities they select from Combat Arts.
 
