@@ -9,7 +9,7 @@
 
 Some Animism abilities refer to a **Minion**. This is a creature that counts as an ally of you and your other allies for the purpose of other abilities, but it does not take a turn or have its own statistics and it is unaffected by conditions (positive and negative). If it is targeted with an Attack, its controller contests with their **Resolve**. If it would take any **Fatigue** or **Stress** it disappears. 
 
-**Position a Minion:** When an ability allows you to "position a minion", if you do not already have a **Minion** in play, place a **Minion** in a space in range of the ability. If you already have a Minion in play, you may move it up to a number of spaces equal to the Range of the ability. If it is already within the range of the ability when you use it, you may teleport it to a new space in range instead of moving it.
+**Position a Minion:** When an ability allows you to "position a minion", if you do not already have a **Minion** in play, place a **Minion** in a space in range of the ability. If you already have a Minion in play, you may move it up to a number of spaces equal to the Range of the ability or teleport it to a new space in range instead.
 
 ## Ameliorate
 
@@ -31,13 +31,14 @@ Some Animism abilities refer to a **Minion**. This is a creature that counts as 
 **Type:** Action (Physical Attack)  
 **Range:** 4  
 **Effect:** Position a Minion. You may have your minion make a Physical Attack against an enemy adjacent to it (resolve using your Animism).  
-**Success:** Deal **Fatigue** and Push the enemy 1 space.   
+**Effect:** Push the target 1 space
+**Success:** Deal **Fatigue**   
 
 ## Command Protector
 
 **Type:** Stance  
 **Range:** 2  
-**Effect:** When you take or renew this stance, Position a Minion.  
+**Effect:** When you take or renew this stance, Position a Minion  
 **Trigger:** An enemy exits a space adjacent to your minion for the first time on their turn.  
 **Effect:** You may make a Physical Attack against the triggering enemy. If you do, end this stance.  
 **Success:** Deal **Fatigue**  

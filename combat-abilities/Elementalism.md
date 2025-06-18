@@ -10,8 +10,9 @@
 **Type:** Action (Physical Attack)  
 **Range:** 4  
 **Target:** Area 1+[Tier]  
-**Success:** Characters in the area take **Fatigue** and **+1 Burning**  
-**Overexert:** Increase the area to Area 3+[Tier]
+**Success:** Characters in the area take **Fatigue**  
+**Critical:** The target gains **+1 Burning**  
+**Overexert:** Choose 1: Increase the area to Area 3+[Tier], treat normal Successes as Criticals, or increase the Critical effect by an additional **+[Tier] Burning**
 
 ## Blizzard
 
@@ -19,7 +20,7 @@
 **Range:** 4  
 **Target:** Area 2+[Tier]  
 **Effect:** The area is **Difficult Terrain**.  
-**Overexert:** Whenever a character starts their turn in the area or enters it for the first time on a turn, roll Elementalism contested by their **Resilience**. If you succeed, they take **Fatigue**. At the start of your turn (but after making any necessary Panic Rolls) you may maintain this effect by paying the **Overexert** cost again.
+**Overexert:** Whenever a character starts their turn in the area or enters it for the first time on a turn, roll Elementalism contested by their **Resilience**. If you succeed, they take **Fatigue**. At the start of your turn you may maintain this effect by paying the **Overexert** cost again.
 
 ## Unlimited Power
 

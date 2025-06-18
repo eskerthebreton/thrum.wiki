@@ -9,15 +9,15 @@
 
 **Type:** Action  
 **Effect:** Make a Basic Attack against a valid target resolved using Infusion. If the target is adjacent to you, the Attack loses the Ranged tag for this use.   
-**Succeed:** Choose one of the following to apply to the target: **+1 Burning**, +1 **Slowed**, +1 **Blinded** or +1 **Dazed**  
-**Critical:** Deal 1 additional Fatigue
+**Critical:** Deal 1 additional Fatigue  
+**Effect:** Choose of the following to apply to the target: **+1 Burning**, +1 **Slowed**, +1 **Blinded** or +1 **Dazed**. If the attack was a Success, choose [Tier] additional times (you may choose the same one more than once)  
 
-## Selective Ward
+## Wave of Mutilation
 
-**Type:** Action (Buff)  
-**Range:** 3  
-**Target:** Self or an Ally in Range  
-**Effect:** Choose one of the following statuses: **Burning**, **Slowed**, **Blinded**, **Dazed**. The target is immune to the effects of the chosen status and cannot receive additional stacks, though any stacks they have when this effect is applied remain and are reduced at the end of their turns as normal. Rather than choose a status you may instead grant the target the ability to selectively ignore the impact of terrain and terrain effects on their movement.
+**Type:** Action  
+**Range:** 0  
+**Target:** Area 2+[Tier]  
+**Effect:** Choose of the following statuses: **Burning**, **Slowed**, **Blinded**, **Dazed**. All characters in the area (including Self) receive +1 of that status.
 
 ## Homing Beacon
 

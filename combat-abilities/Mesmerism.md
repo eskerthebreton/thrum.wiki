@@ -9,10 +9,11 @@
 
 **Type:** Action (Mental Attack)  
 **Range:** 4  
-**Target:** One character. If the target is an ally they must be willing and the attack automatically Succeeds.  
-**Success:** Force the target to move up to their speed to any other space of your choice within range.  
+**Target:** One character. If the target is an ally they must be willing and the attack automatically Succeeds  
+**Effect:** Force the target to move up to half their Speed to any other space of your choice within range  
+**Success:** Force the target to move up to their full Speed instead
 **Critical:** If the target is an Enemy, deal **Stress**  
-**Overexert:** If the attack succeeds, the target is **Immobilized** until the end of their turn. You may choose to use **Overexert** after the attack resolves.
+**Overexert:** If the attack Succeeds, the target is **Immobilized** until the end of their turn. You may choose to use **Overexert** after the attack resolves.
 
 ## Addle
 

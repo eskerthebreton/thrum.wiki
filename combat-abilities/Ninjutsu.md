@@ -11,8 +11,8 @@
 **Range:** 3  
 **Target:** One enemy  
 **Special:** You have **+1 Boon** on the attack for each stack of **Mark** on the target  
-**Succeed:** Deal **Fatigue** equal to 1 + the number of stacks of **Mark** on the target (whichever is greater). If the target becomes incapacitated, clear all stacks of **Mark** and become **Hidden**. Otherwise, reduce their **Mark** by one.  
-**Critical:** If the target becomes incapacitated, they retain half their stacks of **Mark** (round up). Otherwise, they retain all of them.  
+**Succeed:** Deal **Fatigue** equal to 1 + the number of stacks of **Mark** on the target. If the target becomes Incapacitated, clear all stacks of **Mark** and become **Hidden**. Otherwise, reduce the target's **Mark** by one.  
+**Critical:** If the target becomes Incapacitated, apply **+1 Mark** to another target in range. Otherwise, the target retains all **Mark** instead of reducing it.  
 
 ## Poison Dagger
 
@@ -36,8 +36,8 @@
 ## Quiet Mind
 
 **Type:** Stance  
-**Trigger:** You fail an **Evasion** roll  
-**Effect:** You may treat the roll as a success. If you do, end this stance.
+**Trigger:** You make an **Evasion** roll  
+**Effect:** If you Critically Succeeded, you may remove all stacks of any one status from yourself. Otherwise, you may treat the outcome as one category better than the roll. In either case, end this stance.
 
 ## Study
 

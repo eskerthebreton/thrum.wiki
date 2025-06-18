@@ -11,7 +11,7 @@
 **Range:** 6  
 **Target:** One enemy  
 **Special:** Does not trigger any Triggered Effects normally triggered by being targeted or attacked  
-**Succeed:** Deal **Fatigue**
+**Succeed:** Deal **Fatigue**  
 **Critical:** Deal 2 Fatigue instead
 
 ## Trick Shot
@@ -34,8 +34,9 @@
 **Type:** Action (Physical Attack, Ranged)  
 **Range:** 2  
 **Target:** One enemy  
-**Succeed:** Deal **Fatigue** and push the target up to [Tier] spaces (you may move them any direction provided each square of movement is in the same direction and leaves them further from you than they started)  
-**Critical:** Push the target up to 2x[Tier] spaces instead
+**Effect:** Push the target up to [Tier] spaces (you may move them any direction provided each square of movement is in the same direction and leaves them further from you than they started)  
+**Succeed:** Deal **Fatigue**  
+**Critical:** Deal 2 Fatigue instead and push the target up to an additional [Tier] spaces  
 
 ## Prepared Shot
 

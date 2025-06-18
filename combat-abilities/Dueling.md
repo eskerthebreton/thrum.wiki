@@ -10,16 +10,18 @@
 **Type:** Action (Physical Attack)  
 **Range:** 1  
 **Target:** One enemy  
-**Succeed:** Deal **Fatigue**. The target gains +[Tier] **Bleed**.  
-**Critical:** Deal 2 Fatigue instead and the target gains an additional +[Tier] **Bleed**.  
+**Succeed:** Deal **Fatigue**  
+**Effect:** The target gains +[Tier] **Bleed**  
+**Critical:** Deal **Fatigue** again
 
 ## Pressure Points
 
 **Type:** Action (Physical Attack)  
 **Range:** 1  
 **Target:** One enemy  
-**Succeed:** Deal **Fatigue**. The target gains +[Tier] **Dazed**.  
-**Critical:** Deal 2 Fatigue instead and the target also gains +1 **Vulnerable**.
+**Succeed:** Deal **Fatigue**   
+**Critical:** Deal 2 Fatigue instead and the target also gains +1 **Vulnerable**  
+**Effect:** The target gains +[Tier] **Dazed**.  
 
 ## Whirling Slice
 
@@ -27,13 +29,15 @@
 **Range:** 1  
 **Target:** 1+[Tier] enemies within range  
 **Succeed:** Deal **Fatigue**  
+**Critical:** You may move the target 1 space to an unoccupied space within range
 
 ## Parry and Riposte
 
 **Type:** Stance  
 **Range:** 1  
 **Trigger:** An enemy in range targets you with an attack.  
-**Effect:** You may contest using Dueling, resolving as with Resilience. If you do, end this stance. If your contesting roll is a **Critical**, make a Physical Attack against the triggering enemy, dealing **Fatigue** on a success.
+**Effect:** You may contest using Dueling, resolving as with Resilience. If you do, end this stance. If your contesting roll is a **Critical**, make a Physical Attack against 
+the triggering enemy, dealing **Fatigue** on a success.  
 
 ## Pivot
 
