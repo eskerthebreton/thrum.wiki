@@ -27,7 +27,8 @@
 **Type:** Action (Mental Attack)  
 **Range:** Self  
 **Target:** One adjacent enemy  
-**Success:** Deal **Stress** and the target is **+1 Dazed**  
+**Success:** Deal **Stress**  
+**Effect:** The target gains **+1 Dazed**  
 **Overexert:** The target becomes **Aura [Tier]** and on a Success you may repeat this action immediately, except the targets are resolved as if you were the previous target, and you cannot target a character that has been targeted by this ability this turn.
 
 ## Earthen Hide
@@ -39,7 +40,7 @@
 ## Cloak of Wind
 
 **Type:** Stance  
-**Trigger:** You are targeted by a Physical Attack  
+**Trigger:** You are targeted by an Attack  
 **Effect:** In lieu of rolling Evasion you may roll Elementalism, with **+X Banes** where X is your current **Fatigue Load**. Resolve the effect as if you had rolled Evasion. If you roll a Critical success, you may remain in this stance. Otherwise, end this stance unless you take **Stress** to stay in it.
 
 ## Living Spark

@@ -45,7 +45,7 @@
 ## Relay
 
 **Type:** Passive  
-**Effect:** Allies may bounce abilities off of your space as if they were originating from you. You must be in range of their ability and they must have a clear line of effect to you which is not interrupted by cover.
+**Effect:** Allies may bounce abilities off of your space as if they were originating from you. You must be in range of their ability and they must have an unobstructed path to you.
 
 ## Newtonian Mechanics
 

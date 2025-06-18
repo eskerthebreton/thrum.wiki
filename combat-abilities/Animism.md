@@ -17,7 +17,7 @@ Some Animism abilities refer to a **Minion**. This is a creature that counts as 
 **Range:** [Tier]  
 **Target:** One Ally or Self  
 **Effect:** Reduce the target's **Fatigue** or **Stress** by 1 or end one Status. (Tier 2+: You may end a Status at the same time that you reduce Fatigue or Stress)  
-**Overexert:** When targeting an ally, reduce the target's **Fatigue** or **Stress** by 2 instead, or reduce both by 1.
+**Overexert:** Reduce the target's **Fatigue** or **Stress** by 2 instead, or reduce both by 1.
 
 ## Spirit Armor
 
@@ -31,7 +31,7 @@ Some Animism abilities refer to a **Minion**. This is a creature that counts as 
 **Type:** Action (Physical Attack)  
 **Range:** 4  
 **Effect:** Position a Minion. You may have your minion make a Physical Attack against an enemy adjacent to it (resolve using your Animism).  
-**Effect:** Push the target 1 space
+**Effect:** Push the target 1 space  
 **Success:** Deal **Fatigue**   
 
 ## Command Protector

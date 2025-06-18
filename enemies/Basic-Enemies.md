@@ -21,8 +21,9 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 #### _Biff (Physical Attack, Range 1, One enemy)_
 
-**Success:** Deal **Fatigue**, **+1 Dazed**  
-**Critical:** Deal 2 Fatigue instead. (Tier 1+: target is **Stunned**)
+**Success:** Deal **Fatigue**  
+**Critical:** Deal 2 Fatigue instead. (Tier 1+: target is **Stunned**)  
+**Effect:** Target is **+1 Dazed**  
 
 #### _Shove (Physical Attack, Range 1, One enemy)_
 
@@ -44,8 +45,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Range:** 2  
 **Trigger:** An enemy targets one of the Biffer's allies in range with an ability.  
-**Effect:** The Biffer may move 1+[Tier] toward the targeted ally, potentially providing **Cover** as if the Biffer were terrain at +1 elevation relative to their new space.
-
+**Effect:** The Biffer may move 1+[Tier] toward the targeted ally, potentially providing **Cover**
 
 ## Plinker
 
@@ -143,7 +143,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 ### Stances
 
-#### _You Want a Piece of Me_
+#### _You Want a Piece of Me?_
 
 **Trigger:** The Berserker takes **Fatigue** or **Stress** from an enemy at distance 3 or more  
 **Effect:** The Berserker may immediately move up to half its speed toward the attacker
@@ -169,8 +169,8 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 #### _Haunt (Mental Attack, Range 1, One Enemy)_
 
 **Effect:** If the target has no allies within range 2, it is **Disoriented** until the end of its next turn.  
-**Success:** Deal **Stress**.   
-**Critical:** Deal an extra **Stress**.
+**Success:** Deal **Stress**   
+**Critical:** Deal 2 **Stress** instead
 **Effect:** The Haunter moves up to half its speed and is **Hidden**
 
 #### _Scurrying Claw (Physical Attack, Range 1, One Enemy)_
@@ -178,7 +178,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Special:** May be taken before the Haunter's Move  
 **Effect:** Target is **+1 Blinded**  
 **Success:** Deal **Fatigue**  
-**Critical:** Deal an extra **Fatigue**  
+**Critical:** Deal 2 **Fatigue** instead  
 
 ### Stances
 
@@ -209,7 +209,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Effect:** Allies gain **+1 Boon** on attacks and are **Hastened** until the end of their turn on a turn they start adjacent to the Rallyer, and the Rallyer may take 2 stances this turn.
 
-#### _Bagpipes (Mental Attack, Range 4, Area 2)_
+#### _Bagpipes (Mental Attack, Range 4, Area 2+[Tier])_
 
 **Success:** Deal **Stress**  
 
@@ -239,18 +239,19 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 #### _Grenadi (Physical Attack, Range 3, One Enemy)_
 
-**Success:** Deal Fatigue and inflict **+(1+X) Burning** where X is the Bandolier count (see **Bandoli**) and reset the Bandolier count to 0  
-**Critical:** Deal an extra **Fatigue**  
+**Effect:** Inflict **+(1+X) Burning** where X is the Bandolier count (see **Bandoli**) and reset the Bandolier count to 0  
+**Success:** Deal **Fatigue**  
 
 #### _Smokebomb (Terrain Effect, Range 0, Area 3)_
 
-**Effect:** Creatures other than the Grenadier who start their turn in the area or who enter it for the first time on a turn are **+1 Blinded**. When the area appears and when the Grenadier moves into it on its turn it is **Hidden** until the start of its next turn.
+**Effect:** Creatures other than the Grenadier who start their turn in the area or who enter it for the first time on a turn are **+1 Blinded**. 
+When the area appears and when the Grenadier moves into it on its turn it is **Hidden** until the start of its next turn.
 
 ### Stances
 
 #### _Bandoli_
 
-**Effect:** Set the Bandolier count to 1 or increase it by one
+**Effect:** Set the Bandolier count to 1 or increase it by 1
 
 
 ## Trapper
