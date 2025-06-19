@@ -10,7 +10,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Speed:** 4  
 **Initiative:** +0  
-**Attack:** +1+[Tier]  
+**Attack:** +2+[Tier]  
 **Resilience:** +1+[Tier]  
 **Evasion:** +0  
 **Resolve** +0  
@@ -27,7 +27,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 #### _Shove (Physical Attack, Range 1, One enemy)_
 
-**Effect:** Push the target 1+[Tier] space(s) in any direction  
+**Effect:** Push the target up to 1+[Tier] space(s) in any direction then move up to 2 in the same direction  
 **Success:** Deal **Fatigue**  
 **Critical:** Deal 2 Fatigue instead  
 
@@ -51,7 +51,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Speed:** 4  
 **Initiative:** +1+[Tier]  
-**Attack:** +1+[Tier]  
+**Attack:** +2+[Tier]  
 **Resilience**: +0  
 **Evasion:** +1+[Tier]  
 **Resolve:**  +0  
@@ -86,7 +86,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Speed:** 4  
 **Initiative:** +1  
-**Attack:** +0  
+**Attack:** +2  
 **Resilience:** +0  
 **Evasion:** +1  
 **Resolve:** +1  
@@ -120,7 +120,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Speed:** 4  
 **Initiative:** +1  
-**Attack:** +2  
+**Attack:** +3  
 **Resilience:** +0  
 **Evasion:** +0  
 **Resolve:** +0  
@@ -157,7 +157,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Speed:** 4  
 **Initiative:** +2  
-**Attack:** +1  
+**Attack:** +2  
 **Resilience:** +0  
 **Evasion:** +2  
 **Resolve:** +0  
@@ -191,12 +191,17 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Trigger:** An enemy moves into an adjacent square  
 **Effect:** The Haunter may move up to half its speed. This movement does not trigger triggered effects.
 
+### Passives
+
+#### _Incorporeal_
+
+**Effect:** The Haunter may move through the spaces of enemies
 
 ## Rallyer
 
 **Speed:** 4  
 **Initiative:** +1  
-**Attack:** +0  
+**Attack:** +1  
 **Resilience:** +0  
 **Evasion:** +1  
 **Resolve:** +2  
@@ -207,7 +212,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 #### _Rally (Buff, Aura 1)_
 
-**Effect:** Allies gain **+1 Boon** on attacks and are **Hastened** until the end of their turn on a turn they start adjacent to the Rallyer, and the Rallyer may take 2 stances this turn.
+**Effect:** Allies gain **+1 Boon** on attacks and are **Hastened** until the end of their turn on a turn they start adjacent to the Rallyer
 
 #### _Bagpipes (Mental Attack, Range 4, Area 2+[Tier])_
 
@@ -219,6 +224,8 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Effect:** The Rallyer's Areas of Effect are increased in size by 1
 
+### Passives
+
 #### _Bracket_
 
 **Effect:** The Rallyer has +1 temporary Fatigue and Stress tolerance for each adjacent ally
@@ -228,7 +235,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Speed:** 4  
 **Initiative:** +1  
-**Attack:** +1  
+**Attack:** +2  
 **Resilience:** +0  
 **Evasion:** +1  
 **Resolve:** +1  
@@ -258,7 +265,7 @@ When the area appears and when the Grenadier moves into it on its turn it is **H
 
 **Speed:** 4  
 **Initiative:** +2  
-**Attack:** +0  
+**Attack:** +2  
 **Resilience:** +0  
 **Evasion:** +2  
 **Resolve:** +0  
@@ -296,7 +303,7 @@ When the area appears and when the Grenadier moves into it on its turn it is **H
 
 **Speed:** 4  
 **Initiative:** +1  
-**Attack:** +1  
+**Attack:** +2  
 **Resilience:** +0  
 **Evasion:** +0  
 **Resolve:** +1  
