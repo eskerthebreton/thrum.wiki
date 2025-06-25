@@ -130,6 +130,10 @@ When the defender has a choice of defensive options they must decide which one t
 
 Some attack abilities have the **Ranged** tag. These abilities have **+1 Bane** on the roll for each enemy adjacent to the ability user.
 
+### Finisher
+
+Attacks with the **Finisher** tag have a special effect when used against **[Exhausted](#Exhausted)** targets, triggering an immediate [**Incapacity Roll**](Incapacity-Rolls).
+
 ### Cover and Obstruction
 
 Characters adjacent to spaces occuped to terrain which is +2 or more levels of elevation higher than their space or by another character have **Cover** against Physical Attacks originating from spaces on the opposite side of and at a lower elevation level than the source of cover. To determine whether cover applies, draw a line perpendicular to the one connecting the target and the adjacent source of cover (whether cardinal or diagonal). If the attacker is on the opposite side of the line, then cover applies. 
@@ -199,6 +203,8 @@ Unlike in many other games, characters do not have hit points (or a health pool)
 When a ability deals Fatigue or Stress, the target receives +1 to their **Fatigue Load** or **Stress Load** respectively. These load scores start out at 0, and are reset to 0 when combat ends.
 
 At the start of a character's turn, if their **Stress Load** exceeds their **Stress Tolerance**, they make a **[Panic Roll](#Panic-Rolls)**. 
+
+### Exhausted
 
 When a character's **Fatigue Load** exceeds their **Fatigue Tolerance**, they are **Exhausted** until their Fatigue Load no longer Exceeds their Tolerance. Exhausted characters have **+1 Bane** on all offensive rolls, and must make an **[Incapacity Roll](#Incapacity-Rolls)** after they take an Action, unless the Action removes Exhaustion. Attacks with the **Finisher** tag trigger Incapacity Rolls immediately after the attack resolves if their target is Exhausted.
 
