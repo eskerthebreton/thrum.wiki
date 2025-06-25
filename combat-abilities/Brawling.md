@@ -8,7 +8,7 @@
 
 ## Sockem
 
-**Type:** Action (Physical Attack)  
+**Type:** Action (Physical Attack, Finisher)  
 **Range:** 1  
 **Target:** One enemy  
 **Effect:** Choose one: move the target **[1]** square in any direction, or target gains **+[1] Slowed**  
@@ -21,7 +21,7 @@
 
 ## Bull Rush
 
-**Type:** Action (Physical Attack)  
+**Type:** Action (Physical Attack, Finisher)  
 **Range:** 3  
 **Target:** One character  
 **Effect:** Move to any open space adjacent to the target which is within half your speed of your starting position.   

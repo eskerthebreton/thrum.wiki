@@ -7,7 +7,7 @@
 
 ## Assassinate
 
-**Type:** Action (Physical Attack)  
+**Type:** Action (Physical Attack, Finisher)  
 **Range:** 3  
 **Target:** One enemy  
 **Special:** You have **+1 Boon** on the attack for each stack of **Mark** on the target  

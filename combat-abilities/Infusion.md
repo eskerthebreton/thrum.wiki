@@ -8,7 +8,7 @@
 ## Infuse Weapon
 
 **Type:** Action  
-**Effect:** Make a Basic Attack against a valid target resolved using Infusion. If the target is adjacent to you, the Attack loses the Ranged tag for this use.   
+**Effect:** Make a Basic Attack against a valid target resolved using Infusion. If the target is adjacent to you, the Attack loses the Ranged tag for this use and gains Finisher.   
 **Critical:** Deal **[1]** additional Fatigue  
 **Effect:** Choose of the following to apply to the target: **+1 Burning**, +1 **Slowed**, +1 **Blinded** or +1 **Dazed**. If the attack was a Success, choose **[1]** additional times (you may choose the same one more than once)  
 **Upgrades:**  

@@ -7,7 +7,7 @@
 
 ## Piercing Shot
 
-**Type:** Action (Physical Attack, Ranged)  
+**Type:** Action (Physical Attack, Ranged, Finisher)  
 **Range:** 6  
 **Target:** One enemy  
 **Special:** Does not trigger any Triggered Effects normally triggered by being targeted or attacked  
@@ -18,7 +18,7 @@
 
 ## Trick Shot
 
-**Type:** Action (Physical Attack, Ranged)  
+**Type:** Action (Physical Attack, Ranged, Finisher)  
 **Range:** 6  
 **Target:** One enemy  
 **Succeed:** Deal **2 Fatigue**  

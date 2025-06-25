@@ -32,7 +32,7 @@
 
 ## Whirling Slice
 
-**Type:** Action (Physical Attack)  
+**Type:** Action (Physical Attack, Finisher)  
 **Range:** 1  
 **Target:** Up to **[2]** enemies within range  
 **Succeed:** Deal **[1] Fatigue**  
@@ -46,7 +46,7 @@
 **Type:** Stance  
 **Range:** 1  
 **Trigger:** An enemy in range targets you with an attack.  
-**Effect:** You may add your Dueling Training Level to your defense roll. If you do, end this stance. If your contesting roll is a **Critical**, make a Physical Attack against 
+**Effect:** You may add your Dueling Training Level to your defense roll. If you do, end this stance. If your contesting roll is a **Critical**, make a Physical Attack with Finisher against 
 the triggering enemy, dealing **[1] Fatigue** on a Success.  
 **Upgrades:**  
     a. Add half your POW to the damage you deal on a Success  
