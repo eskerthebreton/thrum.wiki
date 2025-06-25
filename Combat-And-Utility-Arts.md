@@ -7,40 +7,42 @@
 
 ## Training and Specialization
 
-The special actions characters take during play are organized into **Combat Arts** for use during violent conflict, and **Utility Arts**, used the rest of the time. Both combat and utility arts are linked to a **Primary Attribute**, which is one of the three active Specific Attributes, and a **Secondary Attribute**, one of the three reactive/passive Specific Attributes. A character's facility with an art is influenced by both of its corresponding attributes, though the active attribute has a greater influence.
+The special actions characters take during play are organized into **Combat Arts** for use during violent conflict, and **Utility Arts**, used the rest of the time. Combat Arts are linked to a **Primary Attribute**, which is one of the three offensive attributes. The Primary Attribute, alongside the Training Level in the Art, influences rolls using abilities with that Art. Each Combat Art also lists a Main Defense, corresponding to one of the three defensive attributes. This designation is a guideline intended to capture the prototypical playstyle of a character focusing primarily on that art, though there is not a specific mechanical effect of the correspondence between Art and Main Defense.
+
+Each Utility Art lists a Proactive and Reactive attribute. Unlike the Combat Arts, these are both mechanically impactful, influencing rolls using that Art alongside the character's Training Level.
 
 ## Combat Arts
 
 The nine combat arts are listed here along with their primary and secondary associated **Specific Attributes** power profiles, and signature mechanics.
 
-Art          | Primary | Secondary | Damage   | Defense | Flexibility | Control | Signature  
--------------|---------|-----------|----------|---------|-------------|---------|----------  
-Brawling     |  MIG    |    END    | Moderate |  High   |    Low      | Moderate| Movement Restriction, Resisting Damage and Physical Statuses  
-Dueling      |  FIN    |    END    |   High   | Moderate|    Low      |   Low   | Counterattacks, Inflicting Statuses  
-Infusion     |  REA    |    END    | Moderate | Moderate|    High     |   Low   | Balanced, Adaptable Fighting Style  
-Archery      |  MIG    |    REF    | Moderate | Moderate|    High     |   Low   | Range  
-Ninjutsu     |  FIN    |    REF    | Low-High | Low-High|  Moderate   | Moderate| Mobility, Prepared Kill Shots  
-Kineticism   |  REA    |    REF    |   Low    |   Low   |    High     |   High  | Terrain Effects, Movement Manipulation  
-Animism      |  MIG    |    FOC    |   Low    |  High   |  Moderate   | Moderate| Buffs, Healing, Summoning  
-Mesmerism    |  FIN    |    FOC    | Low-Mid  | Moderate|  Moderate   | Mid-High| Debuffs, Redirection  
-Elementalism |  REA    |    FOC    |   High   |   Low   |  Moderate   | Moderate| Area of Effect Damage, Damage over Time  
+Art          | Primary | Main Defense | Damage   | Defense | Flexibility | Control | Signature  
+-------------|---------|--------------|----------|---------|-------------|---------|----------  
+Brawling     |  POW    |    END       | Moderate |  High   |    Low      | Moderate| Movement Restriction, Resisting Damage and Physical Statuses  
+Dueling      |  FIN    |    END       |   High   | Moderate|    Low      |   Low   | Counterattacks, Debuffs to Enemy Defense  
+Infusion     |  REA    |    END       | Moderate | Moderate|    High     | Moderate| Inflicting Statuses, Adaptability  
+Archery      |  POW    |    REF       | Mid-High | Moderate|    High     |   Low   | Range  
+Ninjutsu     |  FIN    |    REF       | Mid-High | Moderate|  Moderate   | Moderate| Mobility, Damage Build Up  
+Kineticism   |  REA    |    REF       |   Low    |   Low   |    High     |   High  | Terrain Effects, Triggered Movement Manipulation  
+Animism      |  POW    |    FOC       |   Low    |   High  |  Moderate   | Moderate| Buffs, Healing, Summoning  
+Mesmerism    |  FIN    |    FOC       | Low-Mid  | Moderate|  Moderate   | Mid-High| Targeted Movement Manipulation, Redirection  
+Elementalism |  REA    |    FOC       |   High   |   Low   |  Moderate   | Moderate| Terrain Effects, Area of Effect Damage  
 
 
 ## Utility Arts
 
 Like Combat Arts, the Utility Arts also have a primary and secondary **Specific Attribute** associated with them. These are listed here.
 
-Art            | Primary  | Secondary | Function
----------------|----------|-----------|-----------
-Struction      |   MIG    |    END    | Creation, repair and destruction of static structures such as buildings and fortifications  
-Craft          |   FIN    |    END    | Creation, repair, and use of portable items; fine motor control  
-Research       |   REA    |    END    | Obtaining archival information and synthesizing new knowledge    
-Athletics      |   MIG    |    REF    | Feats of physical prowess such jumping long distances, maintaining poise; gross motor control  
-Stealth        |   FIN    |    REF    | Moving without being detected, blending in to a crowd  
-Problem-Solving|   REA    |    REF    | Piecing together evidence, solving puzzles  
-Leadership     |   MIG    |    FOC    | Rallying groups to a cause or intimidating them into submission  
-Influence      |   FIN    |    FOC    | Persuading or deceiving individuals by argument and/or performance  
-Reconnaissance |   REA    |    FOC    | Gathering information through direct observation  
+Art            | Proactive Attribute  | Reactive Attribute  | Function
+---------------|----------------------|-----------|-----------
+Struction      |   POW             |    END    | Creation, repair and destruction of static structures such as buildings and fortifications  
+Craft          |   FIN             |    END    | Creation, repair, and use of portable items; fine motor control  
+Research       |   REA             |    END    | Obtaining archival information and synthesizing new knowledge    
+Athletics      |   POW             |    REF    | Feats of physical prowess such jumping long distances, maintaining poise; gross motor control  
+Stealth        |   FIN             |    REF    | Moving without being detected, blending in to a crowd  
+Problem-Solving|   REA             |    REF    | Piecing together evidence, solving puzzles  
+Leadership     |   POW             |    FOC    | Rallying groups to a cause or intimidating them into submission  
+Influence      |   FIN             |    FOC    | Persuading or deceiving individuals by argument and/or performance  
+Reconnaissance |   REA             |    FOC    | Gathering information through direct observation  
 
 ## Determining the Modifier for an Art
 

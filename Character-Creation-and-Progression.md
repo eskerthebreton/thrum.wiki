@@ -16,32 +16,27 @@ A dynamic character sheet is available here for
 
 Creating a new character at Level 1 involves the following mechanically impactful steps (in addition to purely narrative choices like name, background, etc.)
 
-1. Allocating **General Attribute** points (start with 1)
-2. Allocating **Specific Attribute** points (start with 2)
+1. Allocating **1** Attribute Point each to two different Attributes
+2. Allocating **2** additional Attribute Points
 3. Allocating **Utility Training** points (start with 3)
 4. Allocating **Combat Training** points (start with 3)
-5. Allocating **Utility Ability** (start with 3) to select **Utility Abilities**
-6. Allocating **Combat Ability** (start with 3) to select and/or upgrade **Combat Abilities**
+5. Allocating **Utility Ability** (start with 4) to select **Utility Abilities**
+6. Allocating **Combat Ability** (start with 4) to select and/or upgrade **Combat Abilities**
 
 ### Alternative Level 0 Start
 
-If the table is new to TTRPGs and/or wants a simplified start, they can start with characters at **Level 0**, leveling up to Level 1 after the first session or two. To start at Level 0, reduce the number of **Training** and **Ability** points from 3 to 2. Characters then gain their third point of each of these types when they become Level 1.
+If the table is new to TTRPGs and/or wants a simplified start, they can start with characters at **Level 0**, leveling up to Level 1 after the first session or two. To start at Level 0, reduce the number of **Combat Abilities** and **Utility Abilities** selected by 1 each. Characters then gain their fourth Ability for each of these types when they become Level 1.
 
 ### Starting at Higher Levels
 
 For a one shot or campaign beginning with more powerful characters, consult the table under [Leveling Up](#Leveling-Up) for the number of points of each type.
 
-## General Attributes
+## Attribute Points
 
-Each General Attribute point invested adds +1 to one of Physique (PHY), Nimbleness (NIM) and/or Cognition (COG). This in turn raises the modifiers for the two 
-**Specific Attributes** associated with that General Attribute. Characters start with 1 General Attribute point.
+Attribute Points are used to raise the modifiers for **Power (POW)**, **Endurance (END)**, **Finesse (FIN)**, **Reflex (REF)**, **Reasoning (REA)** and **Focus (FOC)**. 
+The first two Attribute points must be used to raise different attributes; the next two can be used to raise any attributes in any combination.
 
-## Specific Attributes
-
-Next, Specific Attribute points are used to further raise the modifiers for **Might (MIG)**, **Endurance (END)**, **Finesse (FIN)**, **Reflex (REF)**, **Reasoning (REA)** and **Focus (FOC)**. 
-These are added to any points these attributes inherit from their corresponding General Attribute. Level 1 characters start with 2 Specific Attribute points.
-
-Unless a character is intended to be an offensive specialist with low defenses in combat, it is generally advisable to allocate at least one of the Specific Attribute points to one of the three "reactive" Attribute.
+It is generally advisable to allocate at least one Attribute point at character creation to one of the three "defensive" Attributes (**END**, **REF**, **FOC**).
 
 ### Calculating Derived Attributes
 
@@ -50,24 +45,24 @@ Derived attributes are not raised directly, but inherit their modifiers from thr
 * **Initiative** and **Evasion** are both equal to REF
 * **Resilience** is equal to END
 * **Resolve** is equal to FOC
-* **Maximum Fatigue Tolerance** is 2 plus END
+* **Maximum Fatigue Tolerance** is 3 plus END
 * **Maximum Stress Tolerance** is 2 plus FOC
 
 In addition, **Speed** and **Maximum Effort** start at 4 regardless of Attribute modifiers.
 
 ## Utility and Combat Training
 
-Each Training point is used to raise the **Training Level** for a Utility or Combat Art. Level 1 characters start with 3 Utility Training points and 3 Combat Training points.
+Each Training point is used to raise the **Training Level** for a Utility or Combat Art. Level 1 characters start with 3 Utility Training points and 3 Combat Training points. See [Combat and Utility Arts](Combat-and-Utility-Arts) for a table listing the Arts and the Attributes they depend on.
 
-### Modifiers for Utility and Combat Arts
+### Modifiers for Utility Arts
 
-The actual modifer for each Utility and Combat Art is a mix of attributes and training, and is the sum of three components: 
+The actual modifer for each Utility Art is a mix of attributes and training. To calculate it add three things: the **Proactive Attribute**, the **Reactive Attribute** and the **Training Level** in the Art and then divide by 2 (rounding down).
 
-* The full modifier of its **Primary Attribute**
-* Half of the modifier (rounded down) of its **Secondary Attribute**
-* Half (rounded down) of its **Training Level**
+### Modifiers for Combat Arts
 
-On the Combat Arts side, it is likely a good idea to try to start with a modifier of at least +3 in at least one Combat Art in which you plan to select an Attack. This can be accomplished in a few ways:
+The modifier for a Combat Art is half the sum of the **Primary Attribute** and **Training Level** for that Art rounded down, plus 1/4 of the characters **Level** rounded up (in other words, the Level bonus starts at 1 and goes up at levels 5, 9 and 13). 
+
+It is likely a good idea to try to start with a modifier of at least +3 in at least one Combat Art in which you plan to select an Attack. This can be accomplished in a few ways:
 
 * +1 or more in the Primary Attribute, +2 or more in the Secondary Attribute and 2 or more Training
 * +2 more more in the Primary Attribute, and 2 or more Training
@@ -79,34 +74,36 @@ This target allows for some investment in a second Art, "unlocking" Stance or Pa
 
 Finally, abilities associated with [Utility Arts](Utility-Abilities-by-Art) and [Combat Arts](Combat-Abilities-by-Art) are selected and/or upgraded by spending Ability Points.
 
-In both cases, the number of Ability Points available is equal to the total Training Level across all Arts of that kind. This number starts at 3 and increases as characters level up. 
+In both cases, the number of Ability Points available starts at 4 at Level 1 and character gain an Ability Point whenever they gain a Training point. Characters can only select Abilities in Arts where their Training Level is at least 1, but the number of different abilities they can have in an Art is not otherwise restricted by Training Level.
 
-Some [Combat Abilities](Combat-Abilities-by-Art) can be upgraded by spending additional points on an ability that has already been selected. These abilities refer to [Tier] in their description. The Tier of an ability is equal to the number of Ability Points invested in it.
+### Upgrading Combat Abilities
 
-The only restriction on spending Ability Points is that the maximum Tier that an ability can have is equal to the character's **Training Level** in the corresponding Art. This means Abilities cannot be selected in an Art until at least 1 Training point has been allocated to it. Investing even a single point in an Art unlocks all of the abilities associated with that Art at Tier 1, even if no further points are allocated there, though they cannot be upgraded until additional Training points have been allocated there.
+Some [Combat Abilities](Combat-Abilities-by-Art) list **Upgrades** in the ability definition, some of which provide a fixed benefit, and some of which cause a specific aspect of the ability to scale based on one of the character's Attributes (not always the Primary Attribute for the Art). When an upgrade references half of an Attribute, **round down** unless otherwise specific. 
+
+It costs 1 Ability Point to Upgrade an ability that has previously been selected, and the maximum number of Upgrades a character can apply to any single ability is equal to half their Training Level in the corresponding Art.
+
+### Combat Masteries
+
+At higher levels, characters gain access to **Combat Masteries**. These are powerful and broad-based Passive abilities that allow a character to enhance their abilities in a particular Combat Art, either by doubling down on the core characteristics of that Art or by spicing them up with characteristics from another Art. These are listed for each Art under [Combat Masteries](Combat-Masteries).
 
 ## Worked Example
 
 Suppose Sid is creating a Level 1 character, and the concept they have in mind is a rakish Swashbuckler type that has a little bit of magic.
 
-### General Attributes
-
-They start with 1 **General Attribute** point, which they put in **Nimbleness (NIM)**. This indirectly raises their modifiers for **Finesse (FIN)** and **Reflex (REF)**.
-
-### Specific Attributes
+### Attributes
 
 Sid wants their character to be light on their feet, but figure they'll probably be in the thick of danger, so they want to be able to take some hits.
 
-They decide to put their 2 **Specific Attribute** points in  **FIN** and **END**. 
+They start by adding 1 to **Finesse (FIN)** and **Endurance (END)**, and then add an additional point to **FIN**, and one to **Reflex (REF)**. 
 
 Their specific attributes are then:
 
-* +0 for **MIG** (no indirect or direct investment)
-* +1 for **END** (from the direct investment)
-* +2 for **FIN** (+1 from both indirect and direct investment)
-* +1 for **REF** (+1 from indirect investment)
-* +0 for **REA** (no investment)
-* +0 for **FOC** (no investment)
+* +0 for **POW** 
+* +1 for **END** 
+* +2 for **FIN** 
+* +1 for **REF** 
+* +0 for **REA** 
+* +0 for **FOC** 
 
 ### Derived Attributes
 
@@ -116,32 +113,34 @@ Their **Derived Attributes** are as follows:
 * **Resilience** is +1 (inherited from **END**)
 * **Evasion** is +1 (inherited from **REF**)
 * **Resolve** is +0 (inherited from **FOC**)
-* **Fatigue Tolerance** is 3 (2 + **END**)
+* **Fatigue Tolerance** is 4 (3 + **END**)
 * **Stress Tolerance** is 2 (2 + **FOC**)
 
 ### Combat Arts
 
 Sid figures a magical swashbuckler will probably carry a light sword and weave through the battlefield, so they decide to allocate 2 Training points to **Dueling** and 1 to **Kineticism**. 
 
-Their **Dueling** modifier is equal to the full **FIN** modifier (its primary attribute), half the **END** modifier (its secondary attribute), and half of the Training Level. 
+Their **Dueling** modifier is equal half the sum of their **FIN** modifier (its primary attribute) and Dueling Training Level, plus 1/4 of their Level rounded up.
 
-For now, this is equal to 2 + 0 + 1 = 3, as half of the +1 from **END** rounds down to 0, whereas half of the +2 from Dueling Training contributes a +1.
+For now, this is equal to (2+2)/2 + 1 = 3 (at Level 1, the level bonus is 1).
 
-Their **Kineticism** modifier has **REA** as its primary attribute and **REF** as its secondary. Sid has not raised **REA**, and **REF** is at +1. Since the primary ability modifier is 0 and the secondary modifier and the training level are both only 1, which rounds down to 0 after halving, Sid's character still has a +0 modifier in Kineticism; however, by spending the Training point there, they can select one or more Kineticism abilities, many of which do not rely on the modifier.
+Their **Kineticism** modifier has **REA** as its Primary Attribute. Sid has not raised **REA** and their Kineticism Training Level is only 1, so this modifier is (0+1)/2 + 1 = 1, because the sum of the Primary and Training Level is only 1, which rounds down to 0 after halving.
 
-They also have +2 in Ninjutsu and Mesmerism (both of which have **FIN** as their primary attribute), however they cannot yet select abilities from these disciplines until they invest at least one direct point (see [**Ability Selection**](#Ability-Selection)).
+Despite a relatively low modifier in Kineticism, Sid still gets to choose from the full list of its abilities, though they cannot add any Upgrades yet.
+
+They also have +2 in Ninjutsu and Mesmerism (both of which have **FIN** as their primary attribute), however they cannot yet select abilities from these disciplines unless and until they invest at least one Training point there (see [**Ability Selection**](#Ability-Selection)).
 
 ### Utility Arts
 
 Sid decides they want their character to be quick witted, good with their hands, and versatile, so they allocate their Utility Arts points to three different Arts: Influence, representing their capacity to deftly navigate social interactions, Craft, representing their manual dexterity, and Problem Solving, because they will use their wits to get into and out of trouble.
 
-* **Influence** is governed by **FIN** and **FOC**, so they have a +2 there (+2 from **FIN** and +1 halved to 0 from the direct investment)
-* **Craft** is governed by **FIN** and **REF**, so they have a +2 there as well (+2 from **FIN** and +1 halved from each of **REF** and the direct investment)
-* **Problem Solving** is governed by **REA** and **REF**. They have +0 for now, but both **REF** and the direct investment are poised to increase this soon
+* **Influence** is governed by **FIN** and **FOC**, so they have a +1 there (half of 3 rounded down: 2 from **FIN**, 0 from FOC, 1 from Training)
+* **Craft** is governed by **FIN** and **REF**, so they have a +2 there (half of 4: 2 from **FIN** 1 from **REF**, and 1 from Training)
+* **Problem Solving** is governed by **REA** and **REF**. They have +1 there (half of 2: 1 from **REF** and 1 from Training)
 
 ### Ability Choices
 
-Sid can choose any three Combat Abilities divided in any way they like between **Dueling** and **Kineticism**. Alternatively they could choose only two abilities if they want to take a Dueling Ability to Tier 2 (they can't upgrade a Kineticism ability yet as their Training Level in Kineticism is only 1) 
+Sid can choose any three Combat Abilities divided in any way they like between **Dueling** and **Kineticism**. Alternatively they could choose only two abilities and an Upgrade in a Dueling ability (they cannot upgrade a Kineticism ability as their training level is only 1 there).
 
 <figure>
 <img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/DP341225.jpg" width=50%></img>  
@@ -149,23 +148,25 @@ Sid can choose any three Combat Abilities divided in any way they like between *
 
 ## Leveling Up
 
-Characters can raise modifiers and gain and upgrade abilities as they level up. The table below indicates the cumulative number of Attribute Points and Training Points a character should have by any given level. The number Combat Ability Points is always equal to the total Combat Training level, and likewise for  Utility Ability points.
+Characters can raise modifiers and gain and upgrade abilities as they level up. The table below indicates the cumulative number of Attribute Points and Training Points a character should have by any given level. Whenever a level-up grants more than one new Attribute Point, these must split across at least two _different_ Attributes. 
 
-Level | General Attribute | Specific Attribute | Utility Training | Combat Training
-:----:|:-----------------:|:------------------:|:----------------:|:--------------:  
-   0  |     **1**         |        **2**       |      **2**       |     **2**   
-   1  |     **1**         |        **2**       |      **3**       |     **3**   
-   2  |       1           |          2         |        3         |     **4**   
-   3  |       1           |        **3**       |      **4**       |       4    
-   4  |       1           |          3         |        4         |     **5**   
-   5  |     **2**         |          3         |      **5**       |       5    
-   6  |       2           |          3         |        5         |     **6**   
-   7  |       2           |        **4**       |      **6**       |       6    
-   8  |       2           |          4         |        6         |     **7**    
-   9  |     **3**         |          4         |      **7**       |       7    
-  10  |       3           |          4         |        7         |     **8**  
-  11  |       3           |        **5**       |      **8**       |       8    
-  12  |       3           |          5         |      **9**       |     **9**   
+Except at Level 0, the number Combat Ability Points is always equal to one more than the total Combat Training level, and likewise for Utility Ability points.
+
+Level | Attribute Points    | Utility Training   | Combat Training  | Utility APs | Combat APs
+:----:|:-------------------:|:------------------:|:----------------:|:-----------:|:-----------:  
+   0  |     **4**           |        **3**       |      **3**       |     **3**   |     **3**   
+   1  |     **4**           |        **3**       |      **3**       |     **4**   |     **4**   
+   2  |       4             |          3         |      **4**       |       4     |     **5**   
+   3  |     **5**           |        **4**       |        4         |     **5**   |       5     
+   4  |       5             |          4         |      **5**       |       5     |     **6**   
+   5  |     **7**           |        **5**       |        5         |     **6**   |       6     
+   6  |       7             |          5         |      **6**       |       6     |     **7**   
+   7  |     **8**           |        **6**       |        6         |     **7**   |       7     
+   8  |       8             |          6         |      **7**       |       7     |     **8**   
+   9  |    **10**           |        **7**       |        7         |     **8**   |       8     
+  10  |      10             |          7         |      **8**       |       8     |     **9**   
+  11  |    **11**           |        **8**       |        8         |     **9**   |       9     
+  12  |      11             |          8         |        8         |       9     |       9     
 
 **Previous:** [Conditions](Character-Creation-and-Progression) | **Next:** [Combat Abilities by Art](Combat-Abilities-by-Art) |
 ----------------------------------|-----------------------------:|

@@ -7,8 +7,7 @@
 
 ## Statuses
 
-Some statuses have a parameter X. When a character is affected by one of these statuses, reduce X by 1 at the end of each of their turns after any other "end of turn" effects resolve. 
-If X is reduced to 0 the status ends.
+Some statuses have a parameter X. When an ability says something like "the target gains **+1 [status]**", X is incremented, or set to the number listed if the target was not suffering from that status already. The parameter X is reduced by 1 at the end of the target's turn, after any other "end of turn" effects resolve.
 
 ### Vulnerable X
 
@@ -18,29 +17,43 @@ When the affected character takes **Fatigue** or **Stress**, they take an additi
 
 The affected character has **+1 Bane** on **Incapacity Rolls**.
 
-### Blinded X
-
-Abilities used by the affected character have their range halved (rounded up) and attacks targeting enemies in nonadjacent spaces are at **+1 Bane**.
-
 ### Dazed X
 
 The affected character has **+1 Bane** on all rolls made to defend against attacks.
+
+### Blinded X
+
+Abilities used by the affected character have their range halved (rounded up) and attacks targeting enemies in nonadjacent spaces are at **+1 Bane**.
 
 ### Burning X
 
 The affected character takes **Fatigue** at the end of their turn. If they take the **Recover** action, this status ends.
 
+### Shocked X
+
+The affected character has **+1 Bane** on **Panic Rolls**
+
 ### Slowed X 
 
-Affected character has -2 Speed and cannot use **Evasion**
+The affected character has -2 Speed and cannot use **Evasion**
+
+### Weakened X
+
+The affected character has **+1 Bane** on all offensive rolls.
+
+## Other Conditions
+
+### Scouted 
+
+At the end of the affected character's turn, they gain **+1 Mark** and this effect ends. 
+
+### Mark X 
+
+Does not have any inherent effect, but some offensive abilities behave differently against targets with this condition. Does not count as a status and unlike statuses this does not tick down on its own at the end of the affected character's turns.
 
 ### Immobilized 
 
 Affected character cannot move except via teleportation or being moved by another effect.
-
-### Weakened
-
-Affected character has **+1 Bane** on all offensive rolls.
 
 ### Disoriented 
 
@@ -60,19 +73,17 @@ Abilities targeting the affected character have their range halved (rounded up) 
 
 Affected character has +2 Speed and **+1 Boon** on **Evasion** rolls
 
-## Other Conditions
+## Special Conditions
 
-### Scouted 
+The following conditions cannot be directly applied by Abilities, but have special mechanics surrounding their application and removal, described in [Fatigue, Stress and Incapacity](Combat-Flow#Fatigue-Stress-and-Incapacity).
 
-At the end of the affected character's turn, they gain **+1 Mark** and this effect ends. 
+### Exhausted
 
-### Mark X 
+Characters are Exhausted whenever their Fatigue Load exceeds their Fatigue Tolerance. The effect of Exhausted is the same as the effect of Weakened (+1 Bane on all offensive rolls), except whereas multiple Weakness stacks extend the duration of the effect, being both Weakened and Exhausted results in +2 Banes.
 
-Does not have any inherent effect, but some offensive abilities behave differently against targets with this condition. Does not count as a status and unlike statuses this does not tick down on its own at the end of the affected character's turns.
+### Incapacitated
 
-## Incapacitated
-
-Incapacitated is a special condition that only results from failing an Incapacity Roll. Its mechanics are described in [Fatigue, Stress and Incapacity](Combat-Flow#Fatigue-Stress-and-Incapacity)
+Incapacitated is a special condition that only results from failing an Incapacity Roll. Upon becoming Incapacitated, any current Stance ends, and Incapacitated characters cannot move, act or take stances until they are no longer incapacitated. 
 
 **Next:** [Character Creation and Progression](Character-Creation)
 

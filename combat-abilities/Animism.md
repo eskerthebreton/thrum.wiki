@@ -14,25 +14,35 @@ Some Animism abilities refer to a **Minion**. This is a creature that counts as 
 ## Ameliorate
 
 **Type:** Action  
-**Range:** [Tier]  
+**Range:** **[1]**  
 **Target:** One Ally or Self  
-**Effect:** Reduce the target's **Fatigue** or **Stress** by 1 or end one Status. (Tier 2+: You may end a Status at the same time that you reduce Fatigue or Stress)  
-**Overexert:** Reduce the target's **Fatigue** or **Stress** by 2 instead, or reduce both by 1.
+**Effect:** Choose 1: Reduce the target's **Fatigue** by 1, reduce the target's **Stress** by 1, or reduce the stacks of a Status by 2  
+**Overexert:** Choose 2 instead, or choose the same one twice  
+**Upgrades:**  
+    a. Increase the Range by half your REA  
+    b. When you use this ability (in either its normal or Overexert modes) you may choose an additional option not already selected  
 
 ## Spirit Armor
 
 **Type:** Action (Buff)  
 **Range:** 2  
 **Target:** One Ally or Self  
-**Effect:** If the target fails a **Resilience** roll, they may treat the result as a success. Alternatively if they fail a roll to become **Incapacitated** they may reroll. Either way, end this Buff after it is used.  
+**Effect:** The target may add your Animism Training level to a Defense roll, reducing any **Fatigue** or **Stress** taken by 1. Alternatively if they fail a Panic or Incapacity Roll they may reroll. Either way, end this Buff after it is used unless you take **Stress** to maintain it  
+**Upgrades:**  
+    a. The bonus granted to the roll increases by half your FOC  
+    b. The target may add your Animism Training to their reroll  
 
 ## Command Aggressor
 
 **Type:** Action (Physical Attack)  
 **Range:** 4  
 **Effect:** Position a Minion. You may have your minion make a Physical Attack against an enemy adjacent to it (resolve using your Animism).  
-**Effect:** Push the target 1 space  
-**Success:** Deal **Fatigue**   
+**Effect:** Push the target **[1]** spaces  
+**Success:** Deal **2 Fatigue**   
+**Critical:** Deal an additional **[1] Fatigue**   
+**Upgrades:**  
+    a. Increase the additional Fatigue on a Critical by half your POW  
+    b. Increase the distance pushed by half your REA  
 
 ## Command Protector
 
@@ -41,19 +51,26 @@ Some Animism abilities refer to a **Minion**. This is a creature that counts as 
 **Effect:** When you take or renew this stance, Position a Minion  
 **Trigger:** An enemy exits a space adjacent to your minion for the first time on their turn.  
 **Effect:** You may make a Physical Attack against the triggering enemy. If you do, end this stance.  
-**Success:** Deal **Fatigue**  
+**Success:** Deal **[1] Fatigue**  
+**Upgrades:**  
+    a. Increase the Fatigue on a success by half your POW  
 
 ## Bolster
 
 **Type:** Stance  
 **Range:** 2  
 **Effect:** When you take or renew this stance, Position a Minion.  
-**Effect:** The minion has **Aura [Tier]**. You and your allies have +1 to all defensive rolls while in the aura.  
+**Effect:** The minion has **Aura [1]**. You and your allies have +**[1]** to all defensive rolls while in the aura.  
+**Upgrades:**  
+    a. Increase the size of the Aura by half your REA  
+    a. Increase the bonus to defensive rolls by half your FOC  
 
 ## Channel Will
 
 **Type:** Passive  
-**Effect:** When you take the **Basic Attack**, **Resuscitate** or **Coup de Grace** action or the **Assist** or **Protect** stances, you may use your **Minion**'s space instead of your own for the purpose of determining whether a target is in Range. You may also select targets for other abilities you have as if you were in your Minion's space, but if they have a Range greater than [Tier], they are treated as if they had a Range of [Tier] instead (this does not apply to basic actions and stances).
+**Effect:** When you take the **Basic Attack** or **Resuscitate** actions or the **Assist** or **Protect** stances, you may use your **Minion**'s space instead of your own for the purpose of determining whether a target is in Range. You may also select targets for other abilities you have as if you were in your Minion's space, but if they have a Range greater than **[1]**, they are treated as if they had a Range of **[1]** instead (this does not apply to basic actions and stances).  
+**Upgrades:**  
+    a. Increase the maximum Range of channeled non-Basic abilities by half your REA  
 
 ## Soul Bond
 

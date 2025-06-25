@@ -44,7 +44,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 #### _Body Block_
 
 **Range:** 2  
-**Trigger:** An enemy targets one of the Biffer's allies in range with an ability.  
+**Trigger:** An enemy targets one of the Biffer's allies in range with an attack.  
 **Effect:** The Biffer may move 1+[Tier] toward the targeted ally, potentially providing **Cover**
 
 ## Plinker
@@ -66,10 +66,6 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Critical:** Deal 2 Fatigue instead
 
 ### Stances
-
-#### _Dodge_
-
-**Effect:** Gain +1 Boon on **Evasion**
 
 #### _Hide_
 
@@ -111,6 +107,8 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Effect:** Gain **+1 Boon** on **Resolve**
 
+### Passives
+
 #### _Cower_
 
 **Effect:** While the Boomer is adjacent to an ally, attacks targeting them are at **+1 Bane** 
@@ -134,12 +132,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Effect:** The Berserker may rush up to X spaces to get in range before attacking, where X is their current Fatigue Load. Each step of this movement must get them closer to their target. If the Berserker has at least 2 Fatigue Load, both the Berserker and the target are **+1 Vulnerable**
 **Success:** Deal **Fatigue**  
 **Critical:** Deal 2 Fatigue instead  
-
-#### _Slam (Physical Attack, Range 1, One Enemy)_
-
 **Effect:** The target is **+1 Dazed**  
-**Success:** Deal Fatigue  
-**Critical:** Deal 2 Fatigue instead  
 
 ### Stances
 
@@ -182,10 +175,6 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 ### Stances
 
-#### _Dodge_
-
-**Effect:** The Haunter gains **+1 Boon** on **Evasion**
-
 #### _Acrobatics_
 
 **Trigger:** An enemy moves into an adjacent square  
@@ -218,17 +207,15 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Success:** Deal **Stress**  
 
-### Stances
-
-#### _Presence_
-
-**Effect:** The Rallyer's Areas of Effect are increased in size by 1
-
 ### Passives
 
 #### _Bracket_
 
 **Effect:** The Rallyer has +1 temporary Fatigue and Stress tolerance for each adjacent ally
+
+#### _Presence_
+
+**Effect:** The Rallyer's Areas of Effect are increased in size by 1 as long as it has at least one ally adjacent
 
 
 ## Grenadier
@@ -296,7 +283,7 @@ When the area appears and when the Grenadier moves into it on its turn it is **H
 #### _Trip_
 
 **Trigger:** An enemy enters a space adjacent to the Trapper  
-**Effect:** The Trapper may make a Physical Attack against the triggering enemy. On a success, they are moved 1 in a direction of the Trapper's choice  
+**Effect:** The Trapper may make a Physical Attack against the triggering enemy. On a Success, they are moved 1 in a direction of the Trapper's choice  
 
 
 ## Zapper
@@ -317,11 +304,9 @@ When the area appears and when the Grenadier moves into it on its turn it is **H
 **Effect:** The target is **Weakened** until the end of their next turn  
 **Success:** Deal **1+X Stress** where X is less than or equal to the Charge Level and reduce the charge level by X.  
 
-#### _Hurl Shrapnel (Physical Attack, Range 2, One Enemy)_
+#### _Hurl Shrapnel (Physical Attack, Range 3, One Enemy)_
 
 **Success:** Deal **Fatigue**  
-**Effect:** The Zapper may move 1  
-**Critical:** Deal an extra **Fatigue**  
 
 #### _Overload (Mental Attack, Aura X)_
 

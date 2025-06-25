@@ -36,6 +36,7 @@
 * [Leadership](Leadership)
 * [Influence](Influence)
 * [Reconnaissance](Reconnaissance)
+### [Combat Masteries](Combat-Masteries)  
 ## Allies and Adversaries  
 ### [Faction Overview](Faction-Overview)  
 ### [Encounter Building](Encounter-Building)  

@@ -17,7 +17,7 @@ All characters have access to the following abilities in addition to the ones th
 **Range:** 3  
 **Target:** One enemy  
 **Effect:** Roll an attack using your highest Combat Art modifier  
-**Success:** Deal **Fatigue**  
+**Success:** Deal **2 Fatigue**  
 
 ### Dash
 
@@ -28,7 +28,7 @@ All characters have access to the following abilities in addition to the ones th
 
 **Type:** Action  
 **Target:** Self  
-**Effect:** Reduce current **Fatigue** or **Stress** by 1  
+**Effect:** Reduce current **Fatigue** or **Stress** by 1 or end one **Status**  
 
 ### Resuscitate
 
@@ -36,13 +36,6 @@ All characters have access to the following abilities in addition to the ones th
 **Range:** 1  
 **Target:** One ally who is **Incapacitated**  
 **Effect:** The target is no longer **Incapacitated**, their **Fatigue** and **Stress** are halved (round down), and they clear any negative **statuses**
-
-### Coup de Grace
-
-**Type:** Action  
-**Range:** 1  
-**Target:** One enemy who is **Incapacitated**  
-**Effect:** The enemy is removed from combat
 
 ## Stances
 
@@ -66,7 +59,7 @@ All characters have access to the following abilities in addition to the ones th
 **Type:** Stance  
 **Range:** 1  
 **Trigger:** An ally targets an enemy within range  
-**Effect:** You may grant the ally gains +1 Boon on their offensive roll. If you do, end this stance.  
+**Effect:** You may impose **+1 Bane** on the enemy's defensive roll. If you do, end this stance.  
 
 ### Protect
 

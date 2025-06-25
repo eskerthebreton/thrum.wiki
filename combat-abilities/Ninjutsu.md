@@ -11,33 +11,44 @@
 **Range:** 3  
 **Target:** One enemy  
 **Special:** You have **+1 Boon** on the attack for each stack of **Mark** on the target  
-**Succeed:** Deal **Fatigue** equal to 1 + the number of stacks of **Mark** on the target. If the target becomes Incapacitated, clear all stacks of **Mark** and become **Hidden**. Otherwise, reduce the target's **Mark** by one.  
-**Critical:** If the target becomes Incapacitated, apply **+1 Mark** to another target in range. Otherwise, the target retains all **Mark** instead of reducing it.  
+**Succeed:** Deal **2 Fatigue** plus additional Fatigue equal to the number of stacks of **Mark** on the target. If the target becomes Incapacitated, clear all stacks of **Mark** and become **Hidden**. Otherwise, reduce the target's **Mark** by one.  
+**Critical:** If the target becomes Incapacitated, apply **+[1] Mark** to another target in range. Otherwise, the target retains all **Mark** instead of reducing it.  
+**Upgrades:**  
+    a. Add half your FIN to the number of stacks of Mark you apply on a Critical  
 
 ## Poison Dagger
 
 **Type:** Action (Physical Attack)  
 **Range:** 1  
 **Target:** One enemy  
-**Effect:** The target is **Scouted** and is **Weakened** until the end of their next turn.
-**Succeed:** The target is also **+1 Bleeding**.
-**Critical** Deal **Fatigue**
-**Effect:** You may move up to half your speed (round up) (plus [Tier]-1 additional spaces) after this ability resolves, hit or miss.  
-
+**Effect:** The target is **Scouted** and **+[1] Weakened**  
+**Succeed:** The target takes **1 Fatigue** and **+[1] Bleeding**  
+**Critical** Deal an additional **[1] Fatigue**  
+**Effect:** You may move up to half your speed (round up) (plus **[FIN/2]** additional spaces) after this ability resolves, hit or miss.  
+**Upgrades:**  
+    a. Add half your FIN to the number of stacks of Weakened and Bleeding  
+    b. Add half your POW to the additional Fatigue you deal on a Critical  
+    
 ## Flashbang
 
 **Type:** Action (Mental Attack)  
 **Range:** 3  
-**Target:** Area 2  
-**Effect:** Characters in the area gain +[Tier] **Blinded**  
-**Succeed:** Deal **Stress**  
-**Critical:** Characters in the area are also **Disoriented**.  
+**Target:** Area **[2]**  
+**Effect:** Characters in the area gain **+[1] Blinded**  
+**Succeed:** Deal **2 Stress**  
+**Critical:** Deal an additional **[1] Stress**, and characters in the area are **Disoriented**.  
+**Upgrades:**  
+    a. Add half your REA to the additional Stress you deal on a Critical  
+    b. Add half your FIN to the stacks of Blinded  
+    c. You may increase the area by up to half your REA (you can set the area on each use)  
 
 ## Quiet Mind
 
 **Type:** Stance  
 **Trigger:** You make an **Evasion** roll  
-**Effect:** If you Critically Succeeded, you may remove all stacks of any one status from yourself. Otherwise, you may treat the outcome as one category better than the roll. In either case, end this stance.
+**Effect:** If you Critically Succeeded, you may remove **[2]** stacks of any one status from yourself after the attack resolves. Otherwise, you may treat the outcome as one category better than the roll. In either case, end this stance.  
+**Upgrades:**  
+    a. Add half your REA to the number of stacks removed  
 
 ## Study
 
@@ -46,14 +57,21 @@
 **Target:** One enemy  
 **Effect:** The target is **Scouted** and you become **Hidden**.  
 **Trigger:** A **Scouted** enemy enters a square adjacent to you  
-**Effect:** The target immediately gains **+1 Mark**  
+**Effect:** The target immediately gains **+[1] Mark**  
+**Upgrades:**  
+    a. Add half your FIN to the number of stacks of Mark applied  
+
 
 ## Fleet Footed
 
 **Type:** Passive  
-**Effect:** Increase your Speed by [Tier].
+**Effect:** Increase your Speed by **[1]**  
+**Upgrades:**  
+    a. Increase your Speed by an additional 1  
 
 ## Transpositional
 
 **Type:** Passive  
-**Effect:** During your move you may spend 1 space of movement to swap places with an adjacent ally (Tier 2: You may use this effect to swap with an enemy, and when you swap with an ally it does not cost movement.)
+**Effect:** During your move you may spend 1 space of movement to swap places with an adjacent ally  
+**Upgrades:**  
+    a. You may use this effect to swap with an enemy, and when you swap with an ally it does not cost movement.  

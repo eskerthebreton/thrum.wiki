@@ -3,63 +3,49 @@
 
 The numerical description of a character's general physical and mental capacities is encoded as in many other games via **Attributes**. 
 
-There are three **General Attributes**, which are **Physique (PHY)**, **Nimbleness (NIM)** and **Cognition (COG)**. 
+There are six **Attributes**, which are organized into three **Active/Offensive** attributes and three **Reactive/Defensive** attributes.
 
-Each of these contributes to two **Specific Attributes**, one of which is more proactive or offense oriented, and one of which is more reactive or defense oriented. 
-
-* Physique contributes to **Might (MIG)** and **Endurance (END)**. 
-* Nimbleness contributes to **Finesse (FIN)** and **Reflex (REF)**. 
-* Cognition contributes to **Reasoning (REA)** and **Focus (FOC)**. 
+Both sets of three consist of one attribute traditionally associated with the three most common RPG character archetype tropes: the "tough", "tricky" and "bookish" characters, though _The THRUM_ supports many more nuanced character archetypes that are mechanically rewarded by mixing and matching these.
 
 <figure>
 <img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP802174.jpg" width=50%></img>  
 </figure>
 
+## Active/Offensive Attributes
 
-## Physique (PHY)
+### Power (POW)
 
-**Physique (PHY)** is a catch-all for the elements of physical and athletic prowess pertaining to the exertion of and resistance to force. Its corresponding active/offensive specific attribute 
-is **Might (MIG)**. Its corresponding reactive/defensive specific attribute is **Endurance (END)**.
-
-### Might (MIG)
-
-**Might (MIG)** is the active/offensive component of Physique, describing a character's ability to apply physical force. Might is the primary attribute for the [Brawling](Brawling), [Archery](Archery) and [Animism](Animism) Combat Arts, as well as the [Struction](Struction), [Athletics](Athletics), and [Leadership](Leadership) Utility Arts.
-
-### Endurance (END)
-
-**Endurance (END)** is the passive/defensive component of Physique, describing a character's ability to resist or withstand physical assault, and engage in sustained activity. It determines the modifer for withstanding harm via **Resilience** and avoiding becoming incapacitated from **Fatigue**. It is also the secondary attribute for the [Brawling](Brawling), [Dueling](Dueling), and [Infusion](Infusion) Combat Arts, and the [Struction](Struction), [Craft](Craft) and [Research](Research) Utility Arts.
-
-<figure>
-<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/29_100_515_76208.jpg" width=50%></img>  
-</figure>
-
-## Nimbleness (NIM)
-
-**Nimbleness (NIM)** is the general attribute describing a character's ability to act and react with precision. Its corresponding active/offensive specific attribute is **Finesse (FIN)**. Its corresponding reactive/defensive specific attribute is **Reflex (REF)**.
+**Power (POW)** is the active/offensive attribute describing a character's ability to apply physical force. Power is the primary attribute for the [Brawling](Brawling), [Archery](Archery) and [Animism](Animism) Combat Arts, as well as the [Struction](Struction), [Athletics](Athletics), and [Leadership](Leadership) Utility Arts. It is also associated with upgrades to [Combat Abilities](Combat-Abilities-by-Art) that enhance the effect of Criticals.
 
 ### Finesse (FIN)
 
-**Finesse (FIN)** is the active/offensive specific component of Nimbleness, describing a character's capacity to employ precise movement, hand-eye coordination, and subtlety. It is the primary attribute for the [Dueling](Dueling), [Ninjutsu](Ninjutsu) and [Mesmerism](Mesmerism) Combat Arts, as well as the [Craft](Craft), [Stealth](Stealth), and [Influence](Influence) Utility Arts.
+**Finesse (FIN)** is the active/offensive attribute describing a character's capacity to employ precise movement, hand-eye coordination, and subtlety. It is the primary attribute for the [Dueling](Dueling), [Ninjutsu](Ninjutsu) and [Mesmerism](Mesmerism) Combat Arts, as well as the [Craft](Craft), [Stealth](Stealth), and [Influence](Influence) Utility Arts. It is also associated with upgrades to Combat Abilities that enhance the impact of Status effects.
 
-### Reflex (REF)
+### Reasoning (REA)
 
-**Reflex (REF)** is the passive/defensive specific component of Nimbleness, governing a character's ability to react instinctively both in and out of combat. It determines a character's **Initiative** and **Evasion** modifiers in combat. It is also the secondary attribute governing the [Archery](Archery), [Ninjutsu](Ninjutsu) and [Kineticism](Kineticism) Combat Arts, and the [Athletics](Athletics), [Stealth](Stealth), and [Problem-Solving](Problem-Solving) Utility Arts.
+**Reasoning (REA)** is the active/offensive attribute describing a character's ability to synthesize information and predict the consequences of actions. It is the primary attribute for the [Infusion](Infusion), [Kineticism](Kineticism), and [Elementalism](Elementalism) Combat Arts, and for the [Research](Research), [Problem-Solving](Problem-Solving), and [Reconnaissance](Reconnaissance) Utility Arts. It is also associated with upgrades to Combat Abilities that enhance their Range and Area, as well as Stress effects.
 
 <figure>
 <img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/dp/original/DP808303.jpg" width=50%></img>  
 </figure>
 
-## Cognition (COG)
+## Reactive/Defensive Attributes
 
-**Cognition (COG)** is the general attribute describing a character's mental faculties for taking in and processing information. Its corresponding active/offensive specific attribute is **Reasoning (REA)**. Its corresponding reactive/defensive specific attribute is **Focus (FOC)**.
+### Endurance (END)
 
-### Reasoning (REA)
+**Endurance (END)** is the passive/defensive attribute describing a character's ability to resist or withstand physical assault, and engage in sustained activity. It determines the modifer for shrugging off physical blows via **Resilience** and avoiding becoming incapacitated from **Fatigue**, characteristics prototypically valued by the [Brawling](Brawling), [Dueling](Dueling), and [Infusion](Infusion) Combat Arts. It is the Reactive attribute associated with the [Struction](Struction), [Craft](Craft) and [Research](Research) Utility Arts.
 
-**Reasoning (REA)** The ability to synthesize information and predict the consequences of actions. It is the primary attribute for the [Infusion](Infusion), [Kineticism](Kineticism), and [Elementalism](Elementalism) Combat Arts, and for the [Research](Research), [Problem-Solving](Problem-Solving), and [Reconnaissance](Reconnaissance) Utility Arts.
+### Reflex (REF)
+
+**Reflex (REF)** is the passive/defensive attribute describing a character's ability to react instinctively both in and out of combat. It determines a character's **Initiative** and **Evasion** modifiers in combat. It is prototypically valued by the [Archery](Archery), [Ninjutsu](Ninjutsu) and [Kineticism](Kineticism) Combat Arts, and is the Reactive Attribute associated with the [Athletics](Athletics), [Stealth](Stealth), and [Problem-Solving](Problem-Solving) Utility Arts.
 
 ### Focus (FOC)
 
-**Focus (FOC)** describes the force of a character's mental resolve, and capacity to exert mental effort over a short period of time. It determines a character's capacity for withstanding mental attacks via **Resolve** in combat, and to avoid becoming incapacitated from **Stress**. It is also the secondary attribute associated with the [Animism](Animism), [Mesmerism](Mesmerism), and [Elementalism](Elementalism) Combat Arts, and with the [Leadership](Leadership), [Influence](Influence), and [Reconnaissance](Reconnaissance) Utility Arts.
+**Focus (FOC)** is the passive/defensive describes the force of a character's mental resolve, and capacity to exert mental effort over a short period of time. It determines a character's capacity for withstanding mental attacks via **Resolve** in combat, and to avoid becoming incapacitated from **Stress**, which is particularly important for practicioners of the [Animism](Animism), [Mesmerism](Mesmerism), and [Elementalism](Elementalism) Combat Arts. It is also the Reactive Attribute associted with the [Leadership](Leadership), [Influence](Influence), and [Reconnaissance](Reconnaissance) Utility Arts.
+
+<figure>
+<img style="display: block; width=50%" src="https://images.metmuseum.org/CRDImages/as/original/29_100_515_76208.jpg" width=50%></img>  
+</figure>
 
 ## Derived Attributes
 
@@ -79,9 +65,8 @@ There are three basic defensive reactions taken in combat: **Resilience**, **Eva
 
 ### Tolerance
 
-The **END** and **FOC** modifiers also determine a character's **Maximum Fatigue Tolerance** and **Maximum Stress Tolerance** respectively (see Incapacity and Death), 
-which start out equal to **2 plus the corresponding modifier**. These represent the amount of Fatigue and Stress Load that a character can take on during combat before they start to risk adverse 
-consequences.
+The **END** and **FOC** modifiers also determine a character's **Maximum Fatigue Tolerance** and **Maximum Stress Tolerance** respectively (see Incapacity and Death).
+These represent the amount of Fatigue and Stress Load that a character can take on during combat before they start to risk adverse consequences. By default, Maximum Fatigue Tolerance is equal to 2 plus the END modifier, while Maximum Stress Tolerance is equal to 2 plus the FOC modifier.
 
 <figure>
 <img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP143140.jpg" width=100%></img>  
@@ -101,7 +86,7 @@ Several Utility Abilities cost **Effort** to use. All characters start with an *
 
 ## Combat and Utility Arts Training
 
-In addition to their "fundamental" attributes, much of what characters do is also influenced by their level of specific training in the nine Combat Arts and the nine Utility Arts. When characters take actions associated with one of these arts, the modifier they use is a combination of the primary and secondary attributes associated with that Art as well as their specific training in it. The [Combat and Utility Arts](Combat-and-Utility-Arts) are described in detail in the next section.
+In addition to their "fundamental" attributes, much of what characters do is also influenced by their level of specific training in the nine Combat Arts and the nine Utility Arts. When characters take actions associated with one of these arts, the modifier they use is a combination of their overall character level, the Primary Attribute associated with that Art, and their Training Level in the Art. The [Combat and Utility Arts](Combat-and-Utility-Arts) are described in detail in the next section.
 
 **Previous:** [Resources and Reputation](Resources-and-Reputation) | **Next:** [Combat and Utility Arts](Combat-And-Utility-Arts) |
 ----------------------------------|-----------------------------:|

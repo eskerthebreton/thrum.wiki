@@ -7,37 +7,50 @@
 
 ## Precision Slash
 
-**Type:** Action (Physical Attack)  
+**Type:** Action (Physical Attack, Finisher)  
 **Range:** 1  
 **Target:** One enemy  
-**Succeed:** Deal **Fatigue**  
-**Effect:** The target gains +[Tier] **Bleed**  
-**Critical:** Deal **Fatigue** again
+**Succeed:** Deal **2 Fatigue**  
+**Effect:** The target gains **+[1] Bleed**  
+**Critical:** Deal an additional **[1] Fatigue**  
+**Upgrades:**  
+    a. Add half your POW to Fatigue you deal on a Critical  
+    b. Increase the Bleed stacks by half your FIN  
 
 ## Pressure Points
 
-**Type:** Action (Physical Attack)  
+**Type:** Action (Physical Attack, Finisher)  
 **Range:** 1  
 **Target:** One enemy  
-**Succeed:** Deal **Fatigue**   
-**Critical:** Deal 2 Fatigue instead and the target also gains +1 **Vulnerable**  
-**Effect:** The target gains +[Tier] **Dazed**.  
+**Succeed:** Deal **2 Fatigue**   
+**Critical:** Deal an additional **[1] Fatigue**  
+**Effect:** The target gains **+[1] Dazed**.  
+**Upgrades:**  
+    a. Add half your POW to Fatigue you deal on a Critical  
+    b. Increase the Dazed stacks by half your FIN  
+
 
 ## Whirling Slice
 
 **Type:** Action (Physical Attack)  
 **Range:** 1  
-**Target:** 1+[Tier] enemies within range  
-**Succeed:** Deal **Fatigue**  
-**Critical:** You may move the target 1 space to an unoccupied space within range
+**Target:** Up to **[2]** enemies within range  
+**Succeed:** Deal **[1] Fatigue**  
+**Critical:** You may move the target 1 space to an unoccupied space within range  
+**Upgrades:**  
+    a. Add half your POW to the damage you deal on a Success  
+    b. The maximum number of targets increases by half your FIN  
 
 ## Parry and Riposte
 
 **Type:** Stance  
 **Range:** 1  
 **Trigger:** An enemy in range targets you with an attack.  
-**Effect:** You may contest using Dueling, resolving as with Resilience. If you do, end this stance. If your contesting roll is a **Critical**, make a Physical Attack against 
-the triggering enemy, dealing **Fatigue** on a success.  
+**Effect:** You may add your Dueling Training Level to your defense roll. If you do, end this stance. If your contesting roll is a **Critical**, make a Physical Attack against 
+the triggering enemy, dealing **[1] Fatigue** on a Success.  
+**Upgrades:**  
+    a. Add half your POW to the damage you deal on a Success  
+    b. Increase the bonus to your defense roll by an amount equal to half your FIN  
 
 ## Pivot
 
@@ -48,7 +61,9 @@ the triggering enemy, dealing **Fatigue** on a success.
 ## Press Advantage
 
 **Type:** Passive  
-**Effect:** Your attacks that target an enemy suffering a **Status** are at +1 Boon
+**Effect:** Your attacks that target an enemy suffering a **Status** are at **+[1]** Boons  
+**Upgrades:**  
+    a. Gain additional Boons equal to half your REA  
 
 ## Long Reach
 

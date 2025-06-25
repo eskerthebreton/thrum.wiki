@@ -11,7 +11,7 @@ The order of events in combat is as follows:
 
 1. **NPC Placement:** The GM places NPCs on the combat map
 2. **Initiative**: All characters (both sides) roll 2d6 adding their Initiative modifier
-3. **Round Zero:** PCs select starting positions within the designated **Deployment Zone**, and take initial **Stances**
+3. **Round Zero:** PCs select starting positions within the designated **Starting Area**, and take initial **Stances**
 4. **Rounds 1+:** PC and NPC turns occur in descending order of rolled initiative, each consisting of a **Move**, **Action** and **Stance**. This repeats until either:
 
     * All PCs are incapacitated or removed from combat
@@ -36,7 +36,7 @@ A player (or the GM) can choose to delay acting in a round until a specified poi
 
 ### Round Zero
 
-At the start of combat a special **Round Zero** occurs, in which characters take no actions, but on their turn can position themselves within the **Deployment Zone** designated by the GM, and enter a **[Stance](#The-Structure-of-a-Turn)**
+At the start of combat a special **Round Zero** occurs, in which characters take no actions, but on their turn can position themselves within the **Starting Area** designated by the GM, and enter a **[Stance](#The-Structure-of-a-Turn)**
 
 ## The Structure of a Turn
 
@@ -200,16 +200,15 @@ When a ability deals Fatigue or Stress, the target receives +1 to their **Fatigu
 
 At the start of a character's turn, if their **Stress Load** exceeds their **Stress Tolerance**, they make a **[Panic Roll](#Panic-Rolls)**. 
 
-When a character's **Fatigue Load** increases as a result of an enemy ability, if the resulting value is greater than that character's **Fatigue Tolerance**, an **[Incapacity Roll](#Incapacity-Rolls)** is made to determine whether the target becomes **Incapacitated** or can stay on their feet. 
+When a character's **Fatigue Load** exceeds their **Fatigue Tolerance**, they are **Exhausted** until their Fatigue Load no longer Exceeds their Tolerance. Exhausted characters have **+1 Bane** on all offensive rolls, and must make an **[Incapacity Roll](#Incapacity-Rolls)** after they take an Action, unless the Action removes Exhaustion. Attacks with the **Finisher** tag trigger Incapacity Rolls immediately after the attack resolves if their target is Exhausted.
 
 ### Panic Rolls
 
 A character making a **Panic Roll** rolls 2d6 and adds their **Resolve** modifier. The total must exceed (not tie) the character's **Stress Load**, or else the following occur:
 
 * They are **[Stunned](Conditions#Stunned)**  
-* Their Stress Load is added to their Fatigue Load  
+* Their Stress Load is added to their Fatigue Load (and then reset to zero)  
 * Their **Stress Tolerance** decreases by 1  
-* Their Stress Load is reset to zero
 
 ### Incapacity Rolls
 
@@ -217,9 +216,9 @@ A character making an **Incapacity Roll** rolls 2d6 and adds their **Resilience*
 
 ### Incapacitated
 
-An Incapacitated character cannot move, act, or take stances until they are no longer Incapacitated.
+Upon becoming Incapacitated, the character's current Stance immediately ends, and they cannot move, act, or take stances until they are no longer Incapacitated. Statuses and Buffs remain, and Statuses with a parameter tick down at the end of the character's turns as normal.
 
-Upon becoming Incapacitated, and at the end of each of their turns while Incapacitated, the character's **Fatigue Tolerance** and **Fatigue Load**  are both decreased by 1. 
+Upon becoming Incapacitated, and at the end of each of their turns while Incapacitated, the character's **Fatigue Tolerance** and **Fatigue Load** are both decreased by 1. 
 
 ### Wounds and Defeat
 
