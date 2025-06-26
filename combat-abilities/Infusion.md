@@ -10,7 +10,7 @@
 **Type:** Action  
 **Effect:** Make a Basic Attack against a valid target resolved using Infusion. If the target is adjacent to you, the Attack loses the Ranged tag for this use and gains Finisher.   
 **Critical:** Deal **[1]** additional Fatigue  
-**Effect:** Choose of the following to apply to the target: **+1 Burning**, +1 **Slowed**, +1 **Blinded** or +1 **Dazed**. If the attack was a Success, choose **[1]** additional times (you may choose the same one more than once)  
+**Effect:** Choose of the following to apply to the target: **+1 Burning**, +1 **Slowed**, +1 **Blinded** or +1 **Shocked**. If the attack was a Success, choose **[1]** additional times (you may choose the same one more than once)  
 **Upgrades:**  
     a. Add half your POW to Fatigue you deal on a Critical  
     b. Add half your FIN to the additional Status stacks you deal on a Success  
@@ -20,7 +20,7 @@
 **Type:** Action  
 **Range:** 0  
 **Target:** Area [2]  
-**Effect:** Choose one of the following statuses: **Burning**, **Slowed**, **Blinded**, **Dazed**. All characters in the area (including Self) receive +**[1]** of that status.  
+**Effect:** Choose one of the following statuses: **Burning**, **Slowed**, **Blinded**, **Shocked**. All characters in the area (including Self) receive +**[1]** of that status.  
 **Upgrades:**  
     a. Increase the area by half your REA  
     b. Increase the number of Status stacks on characters other than you by half your FIN  
@@ -56,7 +56,7 @@ If you Critically Succeed, push them up to **[2]** spaces instead. The attack ot
 
 **Type:** Passive  
 **Range:** **[1]**  
-**Effect:** Whenever you or one of your allies afflicts an enemy within Range with one of the following statuses: **Burning**, **Slowed**, **Blinded**, **Dazed**, 
+**Effect:** Whenever you or one of your allies afflicts an enemy within Range with one of the following statuses: **Burning**, **Slowed**, **Blinded**, **Shocked**, 
 you may replace that application of the status with a different status from the same list.  
 **Upgrades:**  
     a. Increase the range by half your REA  
@@ -64,6 +64,6 @@ you may replace that application of the status with a different status from the 
 ## Resonance
 
 **Type:** Passive  
-**Effect:** Whenever you are suffering from **Burning**, **Slowed**, **Blinded** or **Dazed**, you may apply **[1]** stacks of that status as part of a successful attack. If you are suffering from more than one, you may only apply one of them. This is in addition to any statuses the attack applies normally (and the stacks add together if the same status applies more than once and has a parameter).  
+**Effect:** Whenever you are suffering from **Burning**, **Slowed**, **Blinded** or **Shocked**, you may apply **[1]** stacks of that status as part of a successful attack. If you are suffering from more than one, you may only apply one of them. This is in addition to any statuses the attack applies normally (and the stacks add together if the same status applies more than once and has a parameter).  
 **Upgrades:**   
     a. Increase the number of Status stacks you apply by half your FIN  

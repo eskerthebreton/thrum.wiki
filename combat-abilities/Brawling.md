@@ -57,7 +57,7 @@
 **Type:** Stance  
 **Range:** 3  
 **Trigger:** An enemy within range targets one of your allies with an attack.  
-**Effect:** You may move up to half your speed to any space adjacent to the triggering enemy and end this stance. The target may redirect the triggering ability to you (this does not count as a new instance of targeting for the purpose of this or other triggered effects). If they don't, they gain **+1 Weakened**.
+**Effect:** You may move up to half your speed to any space adjacent to the triggering enemy and end this stance. If the attack does not target an Area, the target may redirect the triggering ability from the ally to you (this does not count as a new instance of targeting for the purpose of this or other triggered effects). If the attack targets multiple characters, only one of the targets is replaced. If the attack targets an Area or the attacker chooses not to retarget to you, they gain **+1 Weakened**.
 
 ## Indefatigable
 

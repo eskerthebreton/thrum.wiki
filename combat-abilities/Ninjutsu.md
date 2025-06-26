@@ -12,7 +12,7 @@
 **Target:** One enemy  
 **Special:** You have **+1 Boon** on the attack for each stack of **Mark** on the target  
 **Succeed:** Deal **2 Fatigue** plus additional Fatigue equal to the number of stacks of **Mark** on the target. If the target becomes Incapacitated, clear all stacks of **Mark** and become **Hidden**. Otherwise, reduce the target's **Mark** by one.  
-**Critical:** If the target becomes Incapacitated, apply **+[1] Mark** to another target in range. Otherwise, the target retains all **Mark** instead of reducing it.  
+**Critical:** If the target becomes Incapacitated on the same turn you use this ability, apply **+[1] Mark** to another target in range. Otherwise, the target retains all **Mark** instead of reducing it.  
 **Upgrades:**  
     a. Add half your FIN to the number of stacks of Mark you apply on a Critical  
 
@@ -21,13 +21,14 @@
 **Type:** Action (Physical Attack)  
 **Range:** 1  
 **Target:** One enemy  
-**Effect:** The target is **Scouted** and **+[1] Weakened**  
+**Effect:** The target is **Scouted** and **+[1] Hamstrung**  
 **Succeed:** The target takes **1 Fatigue** and **+[1] Bleeding**  
 **Critical** Deal an additional **[1] Fatigue**  
-**Effect:** You may move up to half your speed (round up) (plus **[FIN/2]** additional spaces) after this ability resolves, hit or miss.  
+**Effect:** You may move up to half your speed (round up) (plus **[0]** additional spaces) after this ability resolves, hit or miss.  
 **Upgrades:**  
-    a. Add half your FIN to the number of stacks of Weakened and Bleeding  
+    a. Add half your FIN to the number of stacks of Hamstrung and Bleeding  
     b. Add half your POW to the additional Fatigue you deal on a Critical  
+    c. Add half your FIN to the maximum spaces you may move after the attack  
     
 ## Flashbang
 

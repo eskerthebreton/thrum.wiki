@@ -103,7 +103,7 @@ contested by the environment, which has an opposition level equal to the differe
 
 ### Difficult Terrain
 
-Moving into a space designated as **Difficult Terrain** costs +1 square of movement.
+Exiting a space designated as **Difficult Terrain** costs +1 square of movement.
 
 ## Action Types and Properties
 

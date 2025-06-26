@@ -11,8 +11,8 @@
 **Range:** 1  
 **Target:** One enemy  
 **Succeed:** Deal **2 Fatigue**  
-**Effect:** The target gains **+[1] Bleed**  
 **Critical:** Deal an additional **[1] Fatigue**  
+**Effect:** The target gains **+[1] Bleed**  
 **Upgrades:**  
     a. Add half your POW to Fatigue you deal on a Critical  
     b. Increase the Bleed stacks by half your FIN  
@@ -24,11 +24,10 @@
 **Target:** One enemy  
 **Succeed:** Deal **2 Fatigue**   
 **Critical:** Deal an additional **[1] Fatigue**  
-**Effect:** The target gains **+[1] Dazed**.  
+**Effect:** The target gains **+[1] Hamstrung**  
 **Upgrades:**  
     a. Add half your POW to Fatigue you deal on a Critical  
-    b. Increase the Dazed stacks by half your FIN  
-
+    b. Increase the Hamstrung stacks by half your FIN  
 
 ## Whirling Slice
 

@@ -23,9 +23,9 @@
 **Range:** 4  
 **Target:** One enemy  
 **Success:** The target is **Disoriented** and gains +**[1] Slowed**  
-**Critical:** Deal **[2] Stress**  
+**Overexert:** Deal **[2] Stress**  
 **Upgrades:**  
-    a. Add half your REA to the additional Stress you deal on a Critical  
+    a. Add half your REA to the additional Stress you deal when using Overexert  
     a. Add half your FIN to the stacks of Slowed  
 
 ## Puppet
@@ -35,7 +35,7 @@
 **Target:** One character in range. If the target is an ally the attack automatically Succeeds.  
 **Success:** The target makes a **Basic Attack** against a valid target, resolved using your Mesmerism.  
 **Overexert:** You may direct the target to use a different action you have access to instead of a **Basic Attack**  
-**Critical:** If the target is an enemy, deal **[2+REA/2] Stress**  
+**Critical:** If the target is an enemy, deal **[2] Stress**  
 **Upgrades:**  
     a. Add half your REA to the additional Stress you deal on a Critical  
 

@@ -17,10 +17,6 @@ When the affected character takes **Fatigue** or **Stress**, they take an additi
 
 The affected character has **+1 Bane** on **Incapacity Rolls**.
 
-### Dazed X
-
-The affected character has **+1 Bane** on all rolls made to defend against attacks.
-
 ### Blinded X
 
 Abilities used by the affected character have their range halved (rounded up) and attacks targeting enemies in nonadjacent spaces are at **+1 Bane**.
@@ -37,6 +33,10 @@ The affected character has **+1 Bane** on **Panic Rolls**
 
 The affected character has -2 Speed and cannot use **Evasion**
 
+### Hamstrung X
+
+If the affected character makes an Attack, they become **Dazed**
+
 ### Weakened X
 
 The affected character has **+1 Bane** on all offensive rolls.
@@ -50,6 +50,10 @@ At the end of the affected character's turn, they gain **+1 Mark** and this effe
 ### Mark X 
 
 Does not have any inherent effect, but some offensive abilities behave differently against targets with this condition. Does not count as a status and unlike statuses this does not tick down on its own at the end of the affected character's turns.
+
+### Dazed 
+
+The affected character has **+1 Bane** on rolls made to defend against attacks. When the affected character takes Fatigue or Stress from an enemy ability, this effect ends.
 
 ### Immobilized 
 
@@ -80,6 +84,10 @@ The following conditions cannot be directly applied by Abilities, but have speci
 ### Exhausted
 
 Characters are Exhausted whenever their Fatigue Load exceeds their Fatigue Tolerance. The effect of Exhausted is the same as the effect of Weakened (+1 Bane on all offensive rolls), except whereas multiple Weakness stacks extend the duration of the effect, being both Weakened and Exhausted results in +2 Banes.
+
+### Exhausted
+
+Characters are Frazzled whenever their Stress Load exceeds their Stress Tolerance. The effect of Frazzled is the same as the effect of Dazed (+1 Bane on all defensive rolls), except whereas multiple Dazed stacks extends the duration of the effect, being both Dazed and Frazzled results in +2 Banes.
 
 ### Incapacitated
 

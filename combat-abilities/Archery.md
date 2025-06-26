@@ -43,7 +43,7 @@
 **Critical:** Deal an additional **[1]** Fatigue and push the target up to an additional **[1]** spaces  
 **Upgrades:**  
     a. Add half your POW to the additional Fatigue you deal on a Critical  
-    b. Add half your REA to the distance pushed and the additional distance pushed on a Critical
+    b. Add half your REA to the distance pushed and the additional distance pushed on a Critical  
 
 ## Prepared Shot
 
