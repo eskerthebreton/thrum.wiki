@@ -18,14 +18,14 @@ Creating a new character at Level 1 involves the following mechanically impactfu
 
 1. Allocating **1** Attribute Point each to two different Attributes
 2. Allocating **2** additional Attribute Points
-3. Allocating **Utility Training** points (start with 3)
-4. Allocating **Combat Training** points (start with 3)
-5. Allocating **Utility Ability** (start with 4) to select **Utility Abilities**
-6. Allocating **Combat Ability** (start with 4) to select and/or upgrade **Combat Abilities**
+3. Allocating **3** **Utility Training** points
+4. Allocating **3** **Combat Training** points
+5. Allocating **4** **Utility Ability Points** to select **Utility Abilities**
+6. Allocating **4** **Combat Ability Points** to select and/or upgrade **Combat Abilities**
 
 ### Alternative Level 0 Start
 
-If the table is new to TTRPGs and/or wants a simplified start, they can start with characters at **Level 0**, leveling up to Level 1 after the first session or two. To start at Level 0, reduce the number of **Combat Abilities** and **Utility Abilities** selected by 1 each. Characters then gain their fourth Ability for each of these types when they become Level 1.
+If the table is new to TTRPGs and/or wants a simplified start, they can start with characters at **Level 0**, leveling up to Level 1 after the first session or two, independent of Arc objectives. To start at Level 0, reduce the number of **Combat Abilities** and **Utility Abilities** selected by 1 each. Characters then gain their fourth Ability for each of these types when they become Level 1.
 
 ### Starting at Higher Levels
 
@@ -82,9 +82,13 @@ Some [Combat Abilities](Combat-Abilities-by-Art) list **Upgrades** in the abilit
 
 It costs 1 Ability Point to Upgrade an ability that has previously been selected, and the maximum number of Upgrades a character can apply to any single ability is equal to half their Training Level in the corresponding Art.
 
-### Combat Masteries
+### Special Combat Abilities
 
-At higher levels, characters gain access to **Combat Masteries**. These are powerful and broad-based Passive abilities that allow a character to enhance their abilities in a particular Combat Art, either by doubling down on the core characteristics of that Art or by spicing them up with characteristics from another Art. These are listed for each Art under [Combat Masteries](Combat-Masteries).
+At specified higher levels (see [**Leveling Up**](#Leveling-Up)), charaters gain access to two special types of Combat Abilities: [**Nova Abilities**](Nova-Abilities) and [Combat Masteries](Combat-Masteries). These do not use normal Combat Ability Points to select, but are each granted or upgraded using points dedicated to that type of Ability.
+
+**Nova Abilities** are particularly strong Actions that can be used only occasionally. Each Combat Art has one associated Nova Ability, and each one has its own requirements for use: some can be used at any time during a fight but only once per Combat, others "charge up" passively each round, and others charge up when a specific trigger occurs during combat. Of those that charge up, some require a certain charge level to be used, and others can be used with any charge level but become stronger the greater the charge. When a character gains a Nova Ability Point, it can be spent either to select a new Nova Ability or to upgrade an existing one.
+
+**Combat Masteries** are powerful and broad-based Passive abilities that allow a character to enhance their abilities in a particular Combat Art, either by doubling down on the core characteristics of that Art or by spicing them up with characteristics from another Art.
 
 ## Worked Example
 
@@ -151,6 +155,8 @@ Sid can choose any three Combat Abilities divided in any way they like between *
 Characters can raise modifiers and gain and upgrade abilities as they level up. The table below indicates the cumulative number of Attribute Points and Training Points a character should have by any given level. Whenever a level-up grants more than one new Attribute Point, these must split across at least two _different_ Attributes. 
 
 Except at Level 0, the number Combat Ability Points (APs) is always equal to one more than the total Combat Training level, and likewise for Utility APs.
+
+At levels 3, 9 and 12, characters gain a [**Nova Ability Point**](Nova-Abilities).
 
 At levels 6 and 12 characters gain a [**Combat Mastery**](Combat-Masteries).
 
