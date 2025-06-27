@@ -155,7 +155,7 @@ Except at Level 0, the number Combat Ability Points (APs) is always equal to one
 At levels 6 and 12 characters gain a [**Combat Mastery**](Combat-Masteries).
 
 Level | Attribute Points    | Utility Training   | Combat Training  | Utility APs | Combat APs | Combat MPs |  Nova APs
-:----:|:-------------------:|:------------------:|:----------------:|:-----------:|:----------:|:-----------:-----------  
+:----:|:-------------------:|:------------------:|:----------------:|:-----------:|:----------:|:----------:|:-----------  
    0  |     **4**           |        **3**       |      **3**       |     **3**   |     **3**  |        -   |     -  
    1  |     **4**           |        **3**       |      **3**       |     **4**   |     **4**  |        -   |     -  
    2  |       4             |          3         |      **4**       |       4     |     **5**  |        -   |     -  
