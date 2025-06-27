@@ -150,23 +150,25 @@ Sid can choose any three Combat Abilities divided in any way they like between *
 
 Characters can raise modifiers and gain and upgrade abilities as they level up. The table below indicates the cumulative number of Attribute Points and Training Points a character should have by any given level. Whenever a level-up grants more than one new Attribute Point, these must split across at least two _different_ Attributes. 
 
-Except at Level 0, the number Combat Ability Points is always equal to one more than the total Combat Training level, and likewise for Utility Ability points.
+Except at Level 0, the number Combat Ability Points (APs) is always equal to one more than the total Combat Training level, and likewise for Utility APs.
 
-Level | Attribute Points    | Utility Training   | Combat Training  | Utility APs | Combat APs
-:----:|:-------------------:|:------------------:|:----------------:|:-----------:|:-----------:  
-   0  |     **4**           |        **3**       |      **3**       |     **3**   |     **3**   
-   1  |     **4**           |        **3**       |      **3**       |     **4**   |     **4**   
-   2  |       4             |          3         |      **4**       |       4     |     **5**   
-   3  |     **5**           |        **4**       |        4         |     **5**   |       5     
-   4  |       5             |          4         |      **5**       |       5     |     **6**   
-   5  |     **7**           |        **5**       |        5         |     **6**   |       6     
-   6  |       7             |          5         |      **6**       |       6     |     **7**   
-   7  |     **8**           |        **6**       |        6         |     **7**   |       7     
-   8  |       8             |          6         |      **7**       |       7     |     **8**   
-   9  |    **10**           |        **7**       |        7         |     **8**   |       8     
-  10  |      10             |          7         |      **8**       |       8     |     **9**   
-  11  |    **11**           |        **8**       |        8         |     **9**   |       9     
-  12  |      11             |          8         |        8         |       9     |       9     
+At levels 6 and 12 characters gain a [**Combat Mastery**](Combat-Masteries).
+
+Level | Attribute Points    | Utility Training   | Combat Training  | Utility APs | Combat APs | Combat MPs |  Nova APs
+:----:|:-------------------:|:------------------:|:----------------:|:-----------:|:----------:|:-----------:-----------  
+   0  |     **4**           |        **3**       |      **3**       |     **3**   |     **3**  |        -   |     -  
+   1  |     **4**           |        **3**       |      **3**       |     **4**   |     **4**  |        -   |     -  
+   2  |       4             |          3         |      **4**       |       4     |     **5**  |        -   |     -  
+   3  |     **5**           |        **4**       |        4         |     **5**   |       5    |        -   |     1  
+   4  |       5             |          4         |      **5**       |       5     |     **6**  |        -   |     1  
+   5  |     **7**           |        **5**       |        5         |     **6**   |       6    |        -   |     1  
+   6  |       7             |          5         |      **6**       |       6     |     **7**  |        1   |     1  
+   7  |     **8**           |        **6**       |        6         |     **7**   |       7    |        1   |     1  
+   8  |       8             |          6         |      **7**       |       7     |     **8**  |        1   |     1  
+   9  |    **10**           |        **7**       |        7         |     **8**   |       8    |        1   |     2  
+  10  |      10             |          7         |      **8**       |       8     |     **9**  |        1   |     2  
+  11  |    **11**           |        **8**       |        8         |     **9**   |       9    |        1   |     2  
+  12  |      11             |          8         |        8         |       9     |       9    |        2   |     3  
 
 **Previous:** [Conditions](Character-Creation-and-Progression) | **Next:** [Combat Abilities by Art](Combat-Abilities-by-Art) |
 ----------------------------------|-----------------------------:|
