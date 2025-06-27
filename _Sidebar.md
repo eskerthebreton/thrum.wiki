@@ -36,8 +36,8 @@
 * [Leadership](Leadership)
 * [Influence](Influence)
 * [Reconnaissance](Reconnaissance)
-### [Combat Masteries (Partial)](Combat-Masteries)  
 ### [Nova Abilities (TBD)](Nova-Abilities)  
+### [Combat Masteries (Partial)](Combat-Masteries)  
 ## Allies and Adversaries  
 ### [Faction Overview](Faction-Overview)  
 ### [Encounter Building](Encounter-Building)  
