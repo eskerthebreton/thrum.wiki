@@ -36,7 +36,7 @@
 * [Leadership](Leadership)
 * [Influence](Influence)
 * [Reconnaissance](Reconnaissance)
-### [Nova Abilities (TBD)](Nova-Abilities)  
+### [Nova Abilities](Nova-Abilities)  
 ### [Combat Masteries (Partial)](Combat-Masteries)  
 ## Allies and Adversaries  
 ### [Faction Overview](Faction-Overview)  
