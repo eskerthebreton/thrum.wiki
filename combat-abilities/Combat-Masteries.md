@@ -187,5 +187,5 @@ Whenever you take Stress from your own Mesmerism ability, you may deal 1 Stress 
 
 ### Essence of Mesmerism
 
-**Previous:** [Nova Abilities](Nova-Abilities) | **Next:** [Faction Overview](Faction Overview) |
+**Previous:** [Nova Abilities](Nova-Abilities) | **Next:** [Faction Overview](Faction-Overview) |
 ----------------------------------|-----------------------------:|
