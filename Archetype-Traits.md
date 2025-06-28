@@ -12,7 +12,7 @@ Gain +1 POW. Gain +1 to your Struction, Athletics, and Leadership Training Level
 
 Gain +1 FIN. Gain +1 to your Craft, Stealth and Influence Training Level
 
-### The Advisor
+### The Sage
 
 Gain +1 REA. Gain +1 to your Research, Problem-Solving and Reconnaissance Training Level
 
