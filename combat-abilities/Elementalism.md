@@ -62,8 +62,8 @@
 ## Living Spark
 
 **Type:** Passive  
-**Range:** **[2]**
-**Effect:** Whenever a character in Range loses the **Burning** condition without using the **Recover** action, you may apply **+[1] Burning** to another character within half this ability's Range (rounded up) of them.
+**Range:** **[2]**  
+**Effect:** Whenever a character in Range loses the **Burning** condition without using the **Recover** action, you may apply **+[1] Burning** to another character within half this ability's Range (rounded up) of them.  
 **Upgrades:**  
     a. Add half your REA to the Range  
     b. Increase the stacks of Burning on the new target by half your FIN  
