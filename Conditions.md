@@ -85,9 +85,9 @@ The following conditions cannot be directly applied by Abilities, but have speci
 
 Characters are Exhausted whenever their Fatigue Load exceeds their Fatigue Tolerance. The effect of Exhausted is the same as the effect of Weakened (+1 Bane on all offensive rolls), except whereas multiple Weakness stacks extend the duration of the effect, being both Weakened and Exhausted results in +2 Banes.
 
-### Exhausted
+### Frayed
 
-Characters are Frazzled whenever their Stress Load exceeds their Stress Tolerance. The effect of Frazzled is the same as the effect of Dazed (+1 Bane on all defensive rolls), except whereas multiple Dazed stacks extends the duration of the effect, being both Dazed and Frazzled results in +2 Banes.
+Characters are Frayed whenever their Stress Load exceeds their Stress Tolerance. The effect of Frayed is the same as the effect of Dazed (+1 Bane on all defensive rolls), except whereas multiple Dazed stacks extends the duration of the effect, being both Dazed and Frazzled results in +2 Banes.
 
 ### Incapacitated
 

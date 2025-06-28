@@ -202,11 +202,9 @@ Unlike in many other games, characters do not have hit points (or a health pool)
 
 When a ability deals Fatigue or Stress, the target receives +1 to their **Fatigue Load** or **Stress Load** respectively. These load scores start out at 0, and are reset to 0 when combat ends.
 
-At the start of a character's turn, if their **Stress Load** exceeds their **Stress Tolerance**, they make a **[Panic Roll](#Panic-Rolls)**. 
+### Frayed
 
-### Exhausted
-
-When a character's **Fatigue Load** exceeds their **Fatigue Tolerance**, they are **Exhausted** until their Fatigue Load no longer Exceeds their Tolerance. Exhausted characters have **+1 Bane** on all offensive rolls, and must make an **[Incapacity Roll](#Incapacity-Rolls)** after they take an Action, unless the Action removes Exhaustion. Attacks with the **Finisher** tag trigger Incapacity Rolls immediately after the attack resolves if their target is Exhausted.
+When a character's **Stress Load** exceeds their **Stress Tolerance**, they are **Frayed** until their Stress Load no longer Exceeds their Tolerance. Frayed characters have **+1 Bane** on all defensive rolls. If a character is Frayed when they start their turn, they must make a **[Panic Roll](#Panic-Rolls)**. 
 
 ### Panic Rolls
 
@@ -215,6 +213,10 @@ A character making a **Panic Roll** rolls 2d6 and adds their **Resolve** modifie
 * They are **[Stunned](Conditions#Stunned)**  
 * Their Stress Load is added to their Fatigue Load (and then reset to zero)  
 * Their **Stress Tolerance** decreases by 1  
+
+### Exhausted
+
+When a character's **Fatigue Load** exceeds their **Fatigue Tolerance**, they are **Exhausted** until their Fatigue Load no longer Exceeds their Tolerance. Exhausted characters have **+1 Bane** on all offensive rolls, and must make an **[Incapacity Roll](#Incapacity-Rolls)** after they take an Action, unless the Action removes Exhaustion. Attacks with the **Finisher** tag trigger Incapacity Rolls immediately after the attack resolves if their target is Exhausted.
 
 ### Incapacity Rolls
 
