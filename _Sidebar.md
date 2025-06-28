@@ -9,14 +9,14 @@
 ### [Basic Utility Abilities](Basic-Utility-Abilities)  
 ## Player Characters  
 ### [Character Attributes](Character-Attributes)  
-### [Arts and Archetypes](Combat-And-Utility-Arts)  
+### [Arts and Archetypes](Arts-and-Archetypes)  
 ## Combat  
 ### [Rules of Combat](Combat-Flow)  
 ### [Basic Combat Abilities](Basic-Combat-Abilities)  
 ### [Conditions](Conditions)  
 ## Making a Character  
 ### [Character Creation and Progression](Character-Creation-and-Progression)  
-### [Archetype Traits](Archetype Traits)  
+### [Archetype Traits](Archetype-Traits)  
 ### [Utility Abilities by Art](Utility-Abilities-by-Art)  
 * [Struction](Struction)
 * [Craft](Craft)
