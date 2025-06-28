@@ -1,4 +1,4 @@
-Nova Abilities has an associated cost in **Potential**. Potential is earned when a specific trigger occurs as specified in the ability.
+Nova Abilities have an associated cost in **Potential**. Potential is earned when a specific trigger occurs as specified in the ability.
 
 Potential has the following rules:
 
