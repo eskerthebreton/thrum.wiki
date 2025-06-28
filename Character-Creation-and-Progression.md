@@ -1,4 +1,4 @@
-**Previous:** [Conditions](Conditions) | **Next:** [Archetype Traits](Archetype Traits) |
+**Previous:** [Conditions](Conditions) | **Next:** [Archetype Traits](Archetype-Traits) |
 ----------------------------------|-----------------------------:|
 
 <figure>
@@ -184,5 +184,5 @@ Level |  Archetype Traits   |   Attribute Pts     | Utility TPs  | Combat TPs  |
   11  |       2             |        **8**        |     **8**    |      8      |     **9**   |       9    |        1   |     2  
   12  |       2             |        **9**        |     **9**    |    **9**    |       9     |       9    |        2   |     3  
 
-**Previous:** [Conditions](Conditions) | **Next:** [Archetype Traits](Archetype-Traits) |
+**Previous:** [Conditions](Conditions) | **Next:** [Archetype-Traits](Archetype-Traits) |
 ----------------------------------|-----------------------------:|
