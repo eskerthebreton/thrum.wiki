@@ -158,29 +158,31 @@ Sid can choose any three Combat Abilities divided in any way they like between *
 
 ## Leveling Up
 
-Characters can raise modifiers and gain and upgrade abilities as they level up. The table below indicates the cumulative number of Attribute Points and Training Points a character should have by any given level. Whenever a level-up grants more than one new Attribute Point, these must split across at least two _different_ Attributes. 
+Characters can raise modifiers and gain and upgrade abilities as they level up. The table below indicates the cumulative number of Attribute Points and Training Points a character should have by any given level. The number of Attribute Points does not include the bonuses granted as part of the Archetype Traits.
 
-Except at Level 0, the number Combat Ability Points (APs) is always equal to one more than the total Combat Training level, and likewise for Utility APs.
+Except at Level 0, the number Combat Ability Points (APs) is always equal to one more than the total Combat Training Points (TPs), and likewise for Utility APs and TPs.
 
 At levels 3, 9 and 12, characters gain a [**Nova Ability Point**](Nova-Abilities).
 
+At level 5, characters choose a second set of [**Archetype Trait**](Archetype-Traits) or upgrade their existing ones (they can make this choice separately for Combat and Utility Archetypes).
+
 At levels 6 and 12 characters gain a [**Combat Mastery**](Combat-Masteries).
 
-Level | Attribute Points    | Utility Training   | Combat Training  | Utility APs | Combat APs | Combat MPs |  Nova APs
-:----:|:-------------------:|:------------------:|:----------------:|:-----------:|:----------:|:----------:|:-----------  
-   0  |     **2**           |        **3**       |      **3**       |     **3**   |     **3**  |        -   |     -  
-   1  |     **2**           |        **3**       |      **3**       |     **4**   |     **4**  |        -   |     -  
-   2  |       3             |          3         |      **4**       |       4     |     **5**  |        -   |     -  
-   3  |     **4**           |        **4**       |        4         |     **5**   |       5    |        -   |     1  
-   4  |       4             |          4         |      **5**       |       5     |     **6**  |        -   |     1  
-   5  |     **6**           |        **5**       |        5         |     **6**   |       6    |        -   |     1  
-   6  |       7             |          5         |      **6**       |       6     |     **7**  |        1   |     1  
-   7  |     **8**           |        **6**       |        6         |     **7**   |       7    |        1   |     1  
-   8  |       8             |          6         |      **7**       |       7     |     **8**  |        1   |     1  
-   9  |    **10**           |        **7**       |        7         |     **8**   |       8    |        1   |     2  
-  10  |      10             |          7         |      **8**       |       8     |     **9**  |        1   |     2  
-  11  |    **11**           |        **8**       |        8         |     **9**   |       9    |        1   |     2  
-  12  |      11             |          8         |        8         |       9     |       9    |        2   |     3  
+Level |  Archetype Traits   |   Attribute Pts     | Utility TPs  | Combat TPs  | Utility APs | Combat APs | Combat MPs |  Nova APs
+:----:|:-------------------:|:-------------------:|:------------:|:-----------:|:-----------:|:----------:|:----------:|:-----------  
+   0  |     **1**           |        **2**        |     **3**    |    **3**    |     **3**   |     **3**  |        -   |     -  
+   1  |     **1**           |        **2**        |     **3**    |    **3**    |     **4**   |     **4**  |        -   |     -  
+   2  |       1             |          3          |       3      |    **4**    |       4     |     **5**  |        -   |     -  
+   3  |       1             |        **4**        |     **4**    |      4      |     **5**   |       5    |        -   |     1  
+   4  |       1             |          4          |       4      |    **5**    |       5     |     **6**  |        -   |     1  
+   5  |     **2**           |          4          |     **5**    |      5      |     **6**   |       6    |        -   |     1  
+   6  |       2             |          4          |       5      |    **6**    |       6     |     **7**  |        1   |     1  
+   7  |       2             |        **5**        |     **6**    |      6      |     **7**   |       7    |        1   |     1  
+   8  |       2             |          5          |       6      |    **7**    |       7     |     **8**  |        1   |     1  
+   9  |       2             |        **7**        |     **7**    |      7      |     **8**   |       8    |        1   |     2  
+  10  |       2             |          7          |       7      |    **8**    |       8     |     **9**  |        1   |     2  
+  11  |       2             |        **8**        |     **8**    |      8      |     **9**   |       9    |        1   |     2  
+  12  |       2             |        **9**        |     **9**    |    **9**    |       9     |       9    |        2   |     3  
 
 **Previous:** [Conditions](Conditions) | **Next:** [Archetype Traits](Archetype-Traits) |
 ----------------------------------|-----------------------------:|
