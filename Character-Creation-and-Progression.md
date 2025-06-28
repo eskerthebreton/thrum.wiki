@@ -53,7 +53,7 @@ In addition, **Speed** and **Maximum Effort** start at 4 regardless of Attribute
 
 ## Utility and Combat Training
 
-Each Training point is used to raise the **Training Level** for a Utility or Combat Art. Level 1 characters start with 3 Utility Training points and 3 Combat Training points. See [Combat and Utility Arts](Combat-and-Utility-Arts) for a table listing the Arts and the Attributes they depend on.
+Each Training point is used to raise the **Training Level** for a Utility or Combat Art. Level 1 characters start with 3 Utility Training points and 3 Combat Training points. See [Arts and Archetypes](Arts-and-Archetypes) for a table listing the Arts and the Attributes they depend on.
 
 ### Modifiers for Utility Arts
 
