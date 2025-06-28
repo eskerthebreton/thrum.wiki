@@ -9,7 +9,7 @@ New characters select a Utility Archetype Trait and a Combat Archetype Trait. Up
 
 Gain +1 POW. Gain +1 to your Struction, Athletics, and Leadership Training Level
 
-### The Specialist
+### The Artist
 
 Gain +1 FIN. Gain +1 to your Craft, Stealth and Influence Training Level
 
