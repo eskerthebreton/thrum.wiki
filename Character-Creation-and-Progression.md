@@ -16,12 +16,12 @@ A dynamic character sheet is available here for
 
 Creating a new character at Level 1 involves the following mechanically impactful steps (in addition to purely narrative choices like name, background, etc.)
 
-1. Allocating **1** Attribute Point each to two different Attributes
-2. Allocating **2** additional Attribute Points
-3. Allocating **3** **Utility Training** points
-4. Allocating **3** **Combat Training** points
-5. Allocating **4** **Utility Ability Points** to select **Utility Abilities**
-6. Allocating **4** **Combat Ability Points** to select and/or upgrade **Combat Abilities**
+1. Select 1 [**Archetype Trait**](Archetype-Traits) each from the Combat and Utility lists  
+2. Allocate **2** **Attribute Points**
+3. Allocate **3** **Utility Training** points
+4. Allocate **3** **Combat Training** points
+5. Allocate **4** **Utility Ability Points** to select **Utility Abilities**
+6. Allocate **4** **Combat Ability Points** to select and/or upgrade **Combat Abilities**
 
 ### Alternative Level 0 Start
 
@@ -31,12 +31,13 @@ If the table is new to TTRPGs and/or wants a simplified start, they can start wi
 
 For a one shot or campaign beginning with more powerful characters, consult the table under [Leveling Up](#Leveling-Up) for the number of points of each type.
 
+## Archetype Traits
+
+Archetype Traits are broad-based passive benefits that grant +1 to an Attribute as well as another benefit.
+
 ## Attribute Points
 
 Attribute Points are used to raise the modifiers for **Power (POW)**, **Endurance (END)**, **Finesse (FIN)**, **Reflex (REF)**, **Reasoning (REA)** and **Focus (FOC)**. 
-The first two Attribute points must be used to raise different attributes; the next two can be used to raise any attributes in any combination.
-
-It is generally advisable to allocate at least one Attribute point at character creation to one of the three "defensive" Attributes (**END**, **REF**, **FOC**).
 
 ### Calculating Derived Attributes
 
@@ -94,13 +95,15 @@ At specified higher levels (see [**Leveling Up**](#Leveling-Up)), charaters gain
 
 Suppose Sid is creating a Level 1 character, and the concept they have in mind is a rakish Swashbuckler type that has a little bit of magic.
 
+### Archetype Traits
+
+Sid's character concept is rakish, so they go with The Rake for their Utility Archetype. For their Combat Archetype Trait they take The Skirmisher to help them get to targets and away from threats. These Traits grant them +1 to FIN and REF, respectively.
+
 ### Attributes
 
-Sid wants their character to be light on their feet, but figure they'll probably be in the thick of danger, so they want to be able to take some hits.
+Sid figures they will need to be able to take some hits when they can't avoid getting hit, so they put +1 in **END**. They also want to get their **FIN** to 2 for their combat offense, so they put their other +1 there.
 
-They start by adding 1 to **Finesse (FIN)** and **Endurance (END)**, and then add an additional point to **FIN**, and one to **Reflex (REF)**. 
-
-Their specific attributes are then:
+Their specific attributes between Archetype Traits and Attribute Point allocation are then:
 
 * +0 for **POW** 
 * +1 for **END** 
@@ -138,9 +141,12 @@ They also have +2 in Ninjutsu and Mesmerism (both of which have **FIN** as their
 
 Sid decides they want their character to be quick witted, good with their hands, and versatile, so they allocate their Utility Arts points to three different Arts: Influence, representing their capacity to deftly navigate social interactions, Craft, representing their manual dexterity, and Problem Solving, because they will use their wits to get into and out of trouble.
 
-* **Influence** is governed by **FIN** and **FOC**, so they have a +1 there (half of 3 rounded down: 2 from **FIN**, 0 from FOC, 1 from Training)
-* **Craft** is governed by **FIN** and **REF**, so they have a +2 there (half of 4: 2 from **FIN** 1 from **REF**, and 1 from Training)
-* **Problem Solving** is governed by **REA** and **REF**. They have +1 there (half of 2: 1 from **REF** and 1 from Training)
+They already had +1 to their Training Levels for Influence and Craft (as well as Stealth) from The Rake Utility Archetype, so these now have total Training Level of 2 while Stealth and Problem-Solving have a Training Level of 1.
+
+* **Influence** is governed by **FIN** and **FOC**, so they have a +2 there (half of 4: 2 from **FIN**, 0 from FOC, 2 from Training)
+* **Craft** is governed by **FIN** and **END**, so they have a +2 there (half of 5 rounded down: 2 from **FIN** 1 from **END**, and 2 from Training)
+* **Problem Solving** is governed by **REA** and **REF**. They have +1 there (half of 2: 0 from **REA**, 1 from **REF** and 1 from Training)
+* **Stealth** is governed by **FIN** and **REF**. They have +1 there (half of 4: 2 from **FIN**, 1 from **REF** and 1 from Training)
 
 ### Ability Choices
 
@@ -162,12 +168,12 @@ At levels 6 and 12 characters gain a [**Combat Mastery**](Combat-Masteries).
 
 Level | Attribute Points    | Utility Training   | Combat Training  | Utility APs | Combat APs | Combat MPs |  Nova APs
 :----:|:-------------------:|:------------------:|:----------------:|:-----------:|:----------:|:----------:|:-----------  
-   0  |     **4**           |        **3**       |      **3**       |     **3**   |     **3**  |        -   |     -  
-   1  |     **4**           |        **3**       |      **3**       |     **4**   |     **4**  |        -   |     -  
-   2  |       4             |          3         |      **4**       |       4     |     **5**  |        -   |     -  
-   3  |     **5**           |        **4**       |        4         |     **5**   |       5    |        -   |     1  
-   4  |       5             |          4         |      **5**       |       5     |     **6**  |        -   |     1  
-   5  |     **7**           |        **5**       |        5         |     **6**   |       6    |        -   |     1  
+   0  |     **2**           |        **3**       |      **3**       |     **3**   |     **3**  |        -   |     -  
+   1  |     **2**           |        **3**       |      **3**       |     **4**   |     **4**  |        -   |     -  
+   2  |       3             |          3         |      **4**       |       4     |     **5**  |        -   |     -  
+   3  |     **4**           |        **4**       |        4         |     **5**   |       5    |        -   |     1  
+   4  |       4             |          4         |      **5**       |       5     |     **6**  |        -   |     1  
+   5  |     **6**           |        **5**       |        5         |     **6**   |       6    |        -   |     1  
    6  |       7             |          5         |      **6**       |       6     |     **7**  |        1   |     1  
    7  |     **8**           |        **6**       |        6         |     **7**   |       7    |        1   |     1  
    8  |       8             |          6         |      **7**       |       7     |     **8**  |        1   |     1  
