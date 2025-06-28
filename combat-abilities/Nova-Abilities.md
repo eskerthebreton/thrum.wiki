@@ -95,7 +95,7 @@ Potential has the following rules:
 
 ## Elementalism
 
-### Lightning Storm
+### Smite Them In The Fields and Streets
 
 **Type:** Action (Special Attack, Finisher)  
 **Potential:** Gain 1 Potential each time you take Stress from one of your own abilities (such as by paying an Overexert cost)  
