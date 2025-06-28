@@ -18,8 +18,8 @@ Creating a new character at Level 1 involves the following mechanically impactfu
 
 1. Select 1 [**Archetype Trait**](Archetype-Traits) each from the Combat and Utility lists  
 2. Allocate **2** **Attribute Points**
-3. Allocate **3** **Utility Training** points
-4. Allocate **3** **Combat Training** points
+3. Allocate **3** **Utility Training Points**
+4. Allocate **3** **Combat Training Points**
 5. Allocate **4** **Utility Ability Points** to select **Utility Abilities**
 6. Allocate **4** **Combat Ability Points** to select and/or upgrade **Combat Abilities**
 
