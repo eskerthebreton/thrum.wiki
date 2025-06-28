@@ -1,3 +1,6 @@
+**Previous:** [Combat Abilities by Art](Combat-Abilities-by-Art) | **Next:** [Combat Masteries](Combat-Masteries) |
+----------------------------------|-----------------------------:|
+
 Nova Abilities have an associated cost in **Potential**. Potential is earned when a specific trigger occurs as specified in the ability.
 
 Potential has the following rules:
@@ -104,3 +107,6 @@ Potential has the following rules:
 **Effect:** Targets are **+1 Shocked** and **+1 Burning**  
 **Success:** Targets take **1 Fatigue** and **1 Stress**  
 **Critical:** Targets take double the **Fatigue** and **Stress** instead  
+
+**Previous:** [Combat Abilities by Art](Combat-Abilities-by-Art) | **Next:** [Combat Masteries](Combat-Masteries) |
+----------------------------------|-----------------------------:|

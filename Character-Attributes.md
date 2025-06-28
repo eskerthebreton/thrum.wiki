@@ -1,4 +1,4 @@
-**Previous:** [Resources and Reputation](Resources-and-Reputation) | **Next:** [Combat and Utility Arts](Combat-And-Utility-Arts) |
+**Previous:** [Resources and Reputation](Resources-and-Reputation) | **Next:** [Arts-and-Archetypes](Arts-and-Archetypes) |
 ----------------------------------|-----------------------------:|
 
 The numerical description of a character's general physical and mental capacities is encoded as in many other games via **Attributes**. 
@@ -86,7 +86,7 @@ Several Utility Abilities cost **Effort** to use. All characters start with an *
 
 ## Combat and Utility Arts Training
 
-In addition to their "fundamental" attributes, much of what characters do is also influenced by their level of specific training in the nine Combat Arts and the nine Utility Arts. When characters take actions associated with one of these arts, the modifier they use is a combination of their overall character level, the Primary Attribute associated with that Art, and their Training Level in the Art. The [Combat and Utility Arts](Combat-and-Utility-Arts) are described in detail in the next section.
+In addition to their "fundamental" attributes, much of what characters do is also influenced by their level of specific training in the nine Combat Arts and the nine Utility Arts. When characters take actions associated with one of these arts, the modifier they use is a combination of their overall character level, the Primary Attribute associated with that Art, and their Training Level in the Art. The [Combat and Utility Arts](Arts-and-Archetypes) are described in detail in the next section.
 
-**Previous:** [Resources and Reputation](Resources-and-Reputation) | **Next:** [Combat and Utility Arts](Combat-And-Utility-Arts) |
+**Previous:** [Resources and Reputation](Resources-and-Reputation) | **Next:** [Arts and Archetypes](Arts-and-Archetypes) |
 ----------------------------------|-----------------------------:|

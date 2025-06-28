@@ -1,4 +1,4 @@
-**Previous:** [Combat Abilities by Art](Combat-Abilities-by-Art) | **Next:** [Faction Overview](Faction-Overview) |
+**Previous:**  [Archetype Traits](Archetype-Traits) | **Next:** [Combat Abilities by Art](Combat-Abilities-by-Art) |
 ----------------------------------|-----------------------------:|
 
 <figure>
@@ -25,6 +25,8 @@ The abilities available for selection within each Utility Art are on the pages l
 
 ## [Reconnaissance](Reconnaissance)
 
-**Previous:** [Combat Abilities by Art](Combat-Abilities-by-Art) | **Next:** [Faction Overview](Faction-Overview) |
+**Previous:**  [Archetype Traits](Archetype-Traits) | **Next:** [Combat Abilities by Art](Combat-Abilities-by-Art) |
 ----------------------------------|-----------------------------:|
+
+
 

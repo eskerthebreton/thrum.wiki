@@ -1,4 +1,4 @@
-**Previous:** [Conditions](Character-Creation-and-Progression) | **Next:** [Combat Abilities by Art](Combat-Abilities-by-Art) |
+**Previous:** [Conditions](Conditions) | **Next:** [Archetype Traits](Archetype Traits) |
 ----------------------------------|-----------------------------:|
 
 <figure>
@@ -182,5 +182,5 @@ Level | Attribute Points    | Utility Training   | Combat Training  | Utility AP
   11  |    **11**           |        **8**       |        8         |     **9**   |       9    |        1   |     2  
   12  |      11             |          8         |        8         |       9     |       9    |        2   |     3  
 
-**Previous:** [Conditions](Character-Creation-and-Progression) | **Next:** [Combat Abilities by Art](Combat-Abilities-by-Art) |
+**Previous:** [Conditions](Conditions) | **Next:** [Archetype Traits](Archetype-Traits) |
 ----------------------------------|-----------------------------:|

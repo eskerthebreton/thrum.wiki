@@ -1,4 +1,4 @@
-**Previous:** [Character Creation and Progression](Character-Creation-and-Progression) | **Next:** [Utility Abilities by Art](Utility-Abilities-by-Art) |
+**Previous:** [Utility Abilities by Art](Utility-Abilities-by-Art) | **Next:** [Nova Abilities](Nova-Abilities-by-Art) |
 ----------------------------------|-----------------------------:|
 
 <figure>
@@ -25,5 +25,5 @@ The abilities available for selection within each Combat Art are on the pages li
 
 ## [Elementalism](Elementalism)
 
-**Previous:** [Character Creation and Progression](Character-Creation-and-Progression) | **Next:** [Utility Abilities by Art](Utility-Abilities-by-Art) |
+**Previous:** [Utility Abilities by Art](Utility-Abilities-by-Art) | **Next:** [Nova Abilities](Nova-Abilities-by-Art) |
 ----------------------------------|-----------------------------:|

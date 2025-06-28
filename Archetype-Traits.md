@@ -1,3 +1,6 @@
+**Previous:** [Character Creation and Progression](Character-Creation-and-Progression) | **Next:** [Utility Abilities By Art](Utility-Abilities-by-Art) |
+----------------------------------|-----------------------------:|
+
 ## Combat Archetypes
 
 ### The Sentry
@@ -25,3 +28,6 @@ Gain +1 FIN. Gain +1 to your Craft, Stealth and Influence Training Level
 ### The Intellectual
 
 Gain +1 REA. Gain +1 to your Research, Problem-Solving and Reconnaissance Training Level
+
+**Previous:** [Character Creation and Progression](Character-Creation-and-Progression) | **Next:** [Utility Abilities By Art](Utility-Abilities-by-Art) |
+----------------------------------|-----------------------------:|
