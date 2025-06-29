@@ -29,10 +29,12 @@
 
 **Type:** Action (Terrain Effect)  
 **Range:** 0  
-**Target:** Area 3  
+**Target:** Area [3]  
 **Effect:** While the effect is present, you may spend 4 spaces of movement or your Action to teleport to any space in the area from anywhere on the battlefield. Your allies may teleport in this way as well (using their own movement or action) if they are adjacent to you, or may teleport from the area to any space adjacent to you.
 **Upgrades:**   
-    a. Teleporting costs only 2 spaces of movement  
+    a. Increase the Area by half your REA  
+    b. Teleporting costs only 2 spaces of movement  
+    c. The area is no longer considered a Terrain Effect for the purpose of limits on simultaneous active Terrain Effects  
 
 ## Force Armor
 
@@ -41,7 +43,8 @@
 **Effect:** Push the enemy up to **[1]** spaces away from you (each space pushed must be in the same direction and must increase the distance between you).   
 If you Critically Succeed, push them up to **[2]** spaces instead. The attack otherwise resolves as normal based on the rolls involved.  
 **Upgrades:**  
-    a. Increase the distance pushed on a Success by half your REA and the distance pushed on a Critical by your full modifier
+    a. Increase the distance pushed on a Success by half your REA and the distance pushed on a Critical by your full REA  
+    b. If you have not used the effect since your last turn, you may add half your FOC to your Resilience roll  
 
 ## Magnetic Armor
 
@@ -50,7 +53,8 @@ If you Critically Succeed, push them up to **[2]** spaces instead. The attack ot
 **Trigger:** An enemy attempts to exit a space in range for the first time on their turn, or an enemy ability would move an ally out of an adjacent square.  
 **Effect:** The enemy attempting to move is **+[1] Slowed** and does not move, or the ally is **Immobilized** until the end of the current turn.  
 **Upgrades:**  
-    a. Increase the stacks of Slowed by half your FIN modifier  
+    a. Increase the stacks of Slowed by half your FIN  
+    b. Deal Fatigue to the triggering enemy equal to half your POW  
 
 ## Transmuter
 
@@ -60,10 +64,12 @@ If you Critically Succeed, push them up to **[2]** spaces instead. The attack ot
 you may replace that application of the status with a different status from the same list.  
 **Upgrades:**  
     a. Increase the range by half your REA  
+    b. If the target was already suffering from the chosen status, you may deal **1 Stress** to them in addition to the other effects  
 
 ## Resonance
 
 **Type:** Passive  
-**Effect:** Whenever you are suffering from **Burning**, **Slowed**, **Blinded** or **Shocked**, you may apply **[1]** stacks of that status as part of a successful attack. If you are suffering from more than one, you may only apply one of them. This is in addition to any statuses the attack applies normally (and the stacks add together if the same status applies more than once and has a parameter).  
+**Effect:** Whenever you are suffering from **Burning**, **Slowed**, **Blinded** or **Shocked**, you may apply **[1]** stacks of that status as part of a successful attack. If you are suffering from more than one, you apply at most **[1]** of them. This is in addition to any statuses the attack applies normally (and the stacks add together if the same status applies more than once and has a parameter).  
 **Upgrades:**   
     a. Increase the number of Status stacks you apply by half your FIN  
+    b. Increase the maximum number of different statuses you can propagate by half your REA  

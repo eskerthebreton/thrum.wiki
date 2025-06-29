@@ -38,7 +38,7 @@
 **Critical:** You may move the target 1 space to an unoccupied space within range  
 **Upgrades:**  
     a. Add half your POW to the damage you deal on a Success  
-    b. The maximum number of targets increases by half your FIN  
+    b. The maximum number of targets increases by half your REA  
 
 ## Parry and Riposte
 
@@ -54,15 +54,19 @@ the triggering enemy, dealing **[1] Fatigue** on a Success.
 ## Pivot
 
 **Type:** Stance  
-**Trigger:** You or an adjacent character are targeted with an ability  
+**Trigger:** You or an adjacent character are targeted with an attack  
 **Effect:** End this stance and enter any **Basic Stance** of your choice. If the stance has an effect that shares a trigger with this one, you may carry it out immediately.
+**Upgrades:**  
+    a. If the Stance would normally end after triggering, you may stay in it or enter a different Basic Stance instead  
+    b. If the Stance grants a Boon to your Defense Roll, gain an additional Boon for the attack triggering this ability  
 
 ## Press Advantage
 
 **Type:** Passive  
-**Effect:** Your attacks that target an enemy suffering a **Status** are at **+[1]** Boons  
+**Effect:** Your attacks that target an enemy suffering at least one **Status** are at **+[1]** Boons  
 **Upgrades:**  
-    a. Gain additional Boons equal to half your REA  
+    a. Gain additional Boons equal to half your FIN  
+    b. In addition, when you get a Critical against an enemy with one or more Statuses, add +1 additional stack. If the target has more than one, add +1 to up to half your FIN of them  
 
 ## Long Reach
 

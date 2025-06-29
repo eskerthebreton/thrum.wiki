@@ -36,6 +36,7 @@
 **Effect:** Target is **Hastened**  
 **Upgrades:**  
     a. You may apply the effect to a second target   
+    b. After using this ability, you gain the benefit of the **Dodge** Basic Stance until the start of your next turn (in addition to your actual Stance)  
 
 ## Orthogonal Incidence
 
@@ -53,15 +54,20 @@
 **Effect:** Gain **Aura [1]** and indicate an orientation: clockwise or counterclockwise. Whenever a character moves into any space in the aura, they are pushed one space in a cardinal direction in the indicated orientation unless they spend an extra space of movement to resist this effect. Movement triggered by this effect does not trigger this effect. You cannot be targeted by enemies in this aura unless they are orthogonally adjacent to you.  
 **Upgrades:**  
     a. Increase the size of the Aura by half your REA  
+    b. Ranged attacks targeting you from 3 or more spaces away are at **+1 Bane** while you are in this Stance  
 
 ## Relay
 
 **Type:** Passive  
 **Effect:** Allies may bounce abilities off of your space as if they were originating from you. You must be in range of their ability and they must have an unobstructed path to you.  
+**Upgrades:**  
+    a. Abilities bounced off of you may ignore Cover  
+    b. When an ability is bounced off of you you may move 1 before the attack. Use your new position to determine whether the target is in range.  
 
 ## Newtonian Mechanics
 
 **Type:** Passive  
 **Effect:** Whenever you target a creature or area with an ability using an action, you may move yourself **[1]** spaces further away from that creature (or from the closest space in the area).  
 **Upgrades:**  
-    a. Increase the distance you move by half your FIN  
+    a. Increase the distance you move by half your REA  
+    a. You may move the target 1 as well in the opposite direction you move, after the ability resolves (in addition to any movement the ability applies normally)  

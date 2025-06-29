@@ -54,6 +54,7 @@ Some Animism abilities refer to a **Minion**. This is a creature that counts as 
 **Success:** Deal **[1] Fatigue**  
 **Upgrades:**  
     a. Increase the Fatigue on a success by half your POW  
+    b. On a Critical, apply **Slowed** equal to half your FIN  
 
 ## Bolster
 
@@ -63,7 +64,7 @@ Some Animism abilities refer to a **Minion**. This is a creature that counts as 
 **Effect:** The minion has **Aura [1]**. You and your allies have +**[1]** to all defensive rolls while in the aura.  
 **Upgrades:**  
     a. Increase the size of the Aura by half your REA  
-    a. Increase the bonus to defensive rolls by half your FOC  
+    b. Increase the bonus to defensive rolls by half your FOC  
 
 ## Channel Will
 
@@ -71,8 +72,12 @@ Some Animism abilities refer to a **Minion**. This is a creature that counts as 
 **Effect:** When you take the **Basic Attack** or **Resuscitate** actions or the **Assist** or **Protect** stances, you may use your **Minion**'s space instead of your own for the purpose of determining whether a target is in Range. You may also select targets for other abilities you have as if you were in your Minion's space, but if they have a Range greater than **[1]**, they are treated as if they had a Range of **[1]** instead (this does not apply to basic actions and stances).  
 **Upgrades:**  
     a. Increase the maximum Range of channeled non-Basic abilities by half your REA  
+    b. When you use a Basic Ability in this way, you may reduce your **Stress Load** by 1  
 
 ## Soul Bond
 
 **Type:** Passive  
 **Effect:** When your minion would disappear as a result of taking Fatigue or Stress, you may prevent it from disappearing by taking **Stress**
+**Upgrades:**  
+    a. If an ally adjacent to your minion would take **Fatigue** or **Stress**, you may reduce the amount they take by 1 by taking **Stress**  
+    b. When you would take **Fatigue** or **Stress** while you have a minion in play, you may reduce the amount you take by 1 by removing your minion from play

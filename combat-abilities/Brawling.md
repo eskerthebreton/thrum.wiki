@@ -51,6 +51,7 @@
 **Critical:** The target is **Immobilized** until the end of the turn.  
 **Upgrades:**  
     a. Add half your POW to the Fatigue you deal on a Success  
+    b. Enemy movement may trigger the effect when they exit a square within 2 instead of needing to be adjacent, provided they are moving further away from you  
 
 ## Pounce
 
@@ -58,6 +59,9 @@
 **Range:** 3  
 **Trigger:** An enemy within range targets one of your allies with an attack.  
 **Effect:** You may move up to half your speed to any space adjacent to the triggering enemy and end this stance. If the attack does not target an Area, the target may redirect the triggering ability from the ally to you (this does not count as a new instance of targeting for the purpose of this or other triggered effects). If the attack targets multiple characters, only one of the targets is replaced. If the attack targets an Area or the attacker chooses not to retarget to you, they gain **+1 Weakened**.
+**Upgrades:**  
+    a. You may deal **Fatigue** to the triggering enemy equal to half your POW  
+    b. Instead of moving normally as part of the triggered effect, you may **Teleport** a number of spaces equal to 2 + half your REA  
 
 ## Indefatigable
 
@@ -65,10 +69,12 @@
 **Effect:** Increase your **Maximum Fatigue Tolerance** by **[1]**  
 **Upgrades:**  
     a. Further increase your Maximum Fatigue Tolerance by half your END   
+    a. Further increase your Maximum Fatigue Tolerance by 1   
 
 ## Adrenaline
 
 **Type:** Passive  
-**Effect:** When you are dealt **Fatigue** and are not incapacitated, you may end or ignore one **Status** of your choice affecting (or that would effect) you. While your Fatigue Load exceeds your Fatigue Tolerance you have **+[1] Boons** on **Panic Rolls**
+**Effect:** When you are dealt **Fatigue**, you may end or ignore one **Status** of your choice affecting (or that would effect) you. While you are **Exhausted** you have **+[1] Boons** on **Panic Rolls**
 **Upgrades:**  
-    a. Increase the number of Boons this ability grants to Panic Rolls by half your REA
+    a. Increase the number of Boons this ability grants to Panic Rolls by half your REA  
+    b. When you take Fatigue, you may choose to reduce your **Stress Load** by 1 instead of ending or ignoring a Status

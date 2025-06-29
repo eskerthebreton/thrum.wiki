@@ -71,6 +71,7 @@
 ## Deep Freeze
 
 **Type:** Passive  
-**Effect:** Whenever a character enters any space in a Terrain Effect you created for the first time on a turn, you may make a Mental Attack against them. If you succeed they gain **+[1] Slowed**  
+**Effect:** Whenever an enemy enters any space in a Terrain Effect you created for the first time on a turn, you may make a Mental Attack against them. On a Success they gain **+[1] Slowed**  
 **Upgrades:**  
     a. Add half your FIN to the stacks of Slowed  
+    b. On a Critical, deal **Fatigue** equal to half your POW  

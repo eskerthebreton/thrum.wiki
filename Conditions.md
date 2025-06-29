@@ -9,10 +9,6 @@
 
 Some statuses have a parameter X. When an ability says something like "the target gains **+1 [status]**", X is incremented, or set to the number listed if the target was not suffering from that status already. The parameter X is reduced by 1 at the end of the target's turn, after any other "end of turn" effects resolve.
 
-### Vulnerable X
-
-When the affected character takes **Fatigue** or **Stress**, they take an additional X **Fatigue** or **Stress** (respectively) and this status ends.
-
 ### Bleed X
 
 The affected character has **+1 Bane** on **Incapacity Rolls**.
@@ -27,25 +23,25 @@ The affected character takes **Fatigue** at the end of their turn. If they take 
 
 ### Shocked X
 
-The affected character has **+1 Bane** on **Panic Rolls**
+The affected character has **+1 Bane** on **Panic Rolls**.
 
 ### Slowed X 
 
-The affected character has -2 Speed and cannot use **Evasion**
+The affected character has -2 Speed and cannot use **Evasion**.
 
 ### Hamstrung X
 
-If the affected character makes an Attack, they become **Dazed**
+If the affected character makes an Attack, they become **Dazed**.
+
+### Vulnerable X
+
+When the affected character takes **Fatigue** or **Stress**, they take an additional X **Fatigue** or **Stress** (respectively) and this status ends.
 
 ### Weakened X
 
 The affected character has **+1 Bane** on all offensive rolls.
 
 ## Other Conditions
-
-### Scouted 
-
-At the end of the affected character's turn, they gain **+1 Mark** and this effect ends. 
 
 ### Mark X 
 
@@ -83,15 +79,15 @@ The following conditions cannot be directly applied by Abilities, but have speci
 
 ### Exhausted
 
-Characters are Exhausted whenever their Fatigue Load exceeds their Fatigue Tolerance. The effect of Exhausted is the same as the effect of Weakened (+1 Bane on all offensive rolls), except whereas multiple Weakness stacks extend the duration of the effect, being both Weakened and Exhausted results in +2 Banes.
+Characters are Exhausted whenever their Fatigue Load exceeds their Fatigue Tolerance. Exhausted characters have **+1 Bane** on all Offensive rolls.
 
 ### Frayed
 
-Characters are Frayed whenever their Stress Load exceeds their Stress Tolerance. The effect of Frayed is the same as the effect of Dazed (+1 Bane on all defensive rolls), except whereas multiple Dazed stacks extends the duration of the effect, being both Dazed and Frazzled results in +2 Banes.
+Characters are Frayed while their Stress Load exceeds their Stress Tolerance. Frayed characters have **+1 Bane** on all Defensive rolls.
 
 ### Incapacitated
 
-Incapacitated is a special condition that only results from failing an Incapacity Roll. Upon becoming Incapacitated, any current Stance ends, and Incapacitated characters cannot move, act or take stances until they are no longer incapacitated. 
+Incapacitated is a special condition that only results from failing an [Incapacity Roll](Combat-Flow#Incapacity-Rolls). Upon becoming Incapacitated, any current Stance ends, and Incapacitated characters cannot Move, take Actions or take Stances until they are [no longer Incapacitated](Combat-Flow#Ending-Incapacity). 
 
 **Next:** [Character Creation and Progression](Character-Creation)
 
