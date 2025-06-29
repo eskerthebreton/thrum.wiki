@@ -19,7 +19,7 @@ Gain +1 REA. Gain +1 to your Research, Problem-Solving and Reconnaissance Traini
 
 ## Combat Archetypes
 
-### The Binder
+### The Loomer
 
 Gain +1 END. Spaces orthogonally adjacent to you are Difficult Terrain for your enemies  
 **Upgrade:** Gain +1 END. Extend the effect to diagonally adjacent spaces as well
