@@ -95,7 +95,7 @@ Potential has the following rules:
 
 ## Animism
 
-### The Lightness of Beings
+### The Unbearable Light of Beings
 
 **Type:** Action (Buff)  
 **Potential:** Gain 1 Potential at the end of each round  
@@ -108,7 +108,7 @@ Potential has the following rules:
 
 ## Mesmerism
 
-### The Unbearable 
+### Mass Hysteria!
 
 **Type:** Action (Mental Attack)  
 **Potential:** Gain 1 Potential each time you deal **Stress**  
