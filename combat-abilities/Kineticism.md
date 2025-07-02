@@ -10,9 +10,9 @@
 
 **Type:** Action (Physical Attack)  
 **Range:** 4  
-**Target:** One character in range and a second character within 4 who shares a row or column with the first target. If neither target is an enemy, the attack automatically Succeeds.  
-**Effect:** Propel one or both targets closer to each other along the line until they are adjacent  
-**Succeed:** You may deal up to **[2] Fatigue** split however you wish between the the targets  
+**Target:** One character in range and a second character within 4 who shares a row or column with the first target  
+**Effect:** Propel one or both targets closer to each other along the line until they are adjacent or until they collide with another character or terrain +2 or more above their starting position  
+**Succeed:** You may deal up to **[2] Fatigue** split however you wish between the targets and any other character they collided with  
 **Critical:** You may cause one of the targets to become **Dazed**  
 **Upgrades:**  
     a. Add half your POW to the Fatigue you deal on a Success  

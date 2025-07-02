@@ -1,29 +1,29 @@
-**Previous:** [Utility Abilities by Art](Utility-Abilities-by-Art) | **Next:** [Nova Abilities](Nova-Abilities-by-Art) |
+**Previous:** [Utility Abilities by Art](Utility-Abilities-by-Art) | **Next:** [Nova Abilities](Nova-Abilities) |
 ----------------------------------|-----------------------------:|
 
 <figure>
 <img style="display: block;" src="https://images.metmuseum.org/CRDImages/as/original/DP144009.jpg" width=100%></img>  
 </figure>
 
-The abilities available for selection within each Combat Art are on the pages linked below. See [Combat and Utility Arts](Combat-and-Utility-Arts) for a general overview of the nine combat arts, including theprimary and secondary attributes each one depends on.
+The abilities available for selection within each Combat Art are on the pages linked below. See [Combat and Utility Arts](Arts-and-Archetypes) for a general overview of the nine combat arts, including the attributes each one depends on.
 
-## [Brawling](Brawling)
+### [Brawling](Brawling)
 
-## [Dueling](Dueling)
+### [Dueling](Dueling)
 
-## [Infusion](Infusion)
+### [Infusion](Infusion)
 
-## [Archery](Archery)
+### [Archery](Archery)
 
-## [Ninjutsu](Ninjutsu)
+### [Ninjutsu](Ninjutsu)
 
-## [Kineticism](Kineticism)
+### [Kineticism](Kineticism)
 
-## [Animism](Animism)
+### [Animism](Animism)
 
-## [Mesmerism](Mesmerism)
+### [Mesmerism](Mesmerism)
 
-## [Elementalism](Elementalism)
+### [Elementalism](Elementalism)
 
-**Previous:** [Utility Abilities by Art](Utility-Abilities-by-Art) | **Next:** [Nova Abilities](Nova-Abilities-by-Art) |
+**Previous:** [Utility Abilities by Art](Utility-Abilities-by-Art) | **Next:** [Nova Abilities](Nova-Abilities) |
 ----------------------------------|-----------------------------:|
