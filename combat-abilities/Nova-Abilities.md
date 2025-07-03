@@ -40,7 +40,7 @@ Nova Abilities have the following Training Level prerequisites in the associated
 
 **Type:** Action (Physical Attack, Finisher)  
 **Potential:** You roll doubles  
-**Cost:** X  
+**Cost:** X (Max: 6)  
 **Target:** Line $\infty$  
 **Effect:** Make a Physical Attack with Finisher against all Enemies in the Area, and Teleport to the end of the Line  
 **Success:** Deal **2 Fatigue** and **+1 Bleed**  
@@ -122,7 +122,7 @@ Nova Abilities have the following Training Level prerequisites in the associated
 
 **Type:** Action (Mental Attack)  
 **Potential:** You deal **Stress**  
-**Cost:** X  
+**Cost:** X (Max: 6)  
 **Target:** All Enemies  
 **Success:** Deal the lesser of **X or 2 Stress**  
 **Effect:** Targets must immediately make a **Panic Roll** regardless of their current Stress level, adding X to the number they need to roll to succeed  
