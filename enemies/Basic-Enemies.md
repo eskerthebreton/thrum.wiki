@@ -14,26 +14,26 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Resilience:** +1+[Tier]  
 **Evasion:** +0  
 **Resolve** +0  
-**Fatigue Tolerance:** 3+[Tier]/2  
-**Stress Tolerance:** 1  
+**Fatigue Tolerance:** 4+[Tier]/2  
+**Stress Tolerance:** 2  
 
 ### Actions
 
-#### _Biff (Physical Attack, Range 1, One enemy)_
+#### _Biff (Physical Attack, Range 1, Finisher, One enemy)_
 
-**Success:** Deal **Fatigue**  
-**Critical:** Deal 2 Fatigue instead. (Tier 1+: target is **Stunned**)  
+**Success:** Deal **2 Fatigue**  
+**Critical:** Deal 3 Fatigue instead. (Tier 1+: target is **Stunned**)  
 **Effect:** Target is **+1 Dazed**  
 
 #### _Shove (Physical Attack, Range 1, One enemy)_
 
 **Effect:** Push the target up to 1+[Tier] space(s) in any direction then move up to 2 in the same direction  
-**Success:** Deal **Fatigue**  
-**Critical:** Deal 2 Fatigue instead  
+**Success:** Deal **2 Fatigue**  
+**Critical:** Deal 3 Fatigue instead  
 
 #### _Bottle Toss (Physical Attack, Ranged, Range 3, One Enemy)_
 
-**Success:** Deal **Fatigue**  
+**Success:** Deal **2 Fatigue**  
 
 ### Stances
 
@@ -55,21 +55,21 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Resilience**: +0  
 **Evasion:** +1+[Tier]  
 **Resolve:**  +0  
-**Fatigue Tolerance:** 1+[Tier]/2  
-**Stress Tolerance:** 1  
+**Fatigue Tolerance:** 2+[Tier]/2  
+**Stress Tolerance:** 2  
 
 ### Actions
 
 #### _Plink (Physical Attack, Ranged, Range 6, One enemy)_
 
-**Success:** Deal **Fatigue**  
-**Critical:** Deal 2 Fatigue instead
+**Success:** Deal **2 Fatigue**  
+**Critical:** Deal 3 Fatigue instead
 
 ### Stances
 
 #### _Hide_
 
-**Effect:** Become **Hidden**. [Tier 1+] Gain **+1 Boon** on attacks while Hidden
+**Effect:** Become **Hidden**. Attacks gain Finisher while Hidden. [Tier 1+] Gain **+1 Boon** on attacks while Hidden
 
 ### Passives
 
@@ -86,8 +86,8 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Resilience:** +0  
 **Evasion:** +1  
 **Resolve:** +1  
-**Fatigue Tolerance:** 1  
-**Stress Tolerance:** 2+[Tier]  
+**Fatigue Tolerance:** 2  
+**Stress Tolerance:** 3+[Tier]  
 
 ### Actions
 
@@ -95,10 +95,11 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 **Overexert:** Increase the Area to 4  
 **Success:** Deal **Fatigue**
+**Critical:** Deal **2 Fatigue**
 
 #### _Hit and Run (Physical Attack, Range 1, One Enemy)_
 
-**Success:** Deal **Fatigue**  
+**Success:** Deal **2 Fatigue**  
 **Effect:** Move up to half speed  
 
 ### Stances
@@ -127,11 +128,11 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 
 ### Actions
 
-#### _Berserk (Physical Attack, Range 1, One Enemy)_
+#### _Berserk (Physical Attack, Range 1, Finisher, One Enemy)_
 
 **Effect:** The Berserker may rush up to X spaces to get in range before attacking, where X is their current Fatigue Load. Each step of this movement must get them closer to their target. If the Berserker has at least 2 Fatigue Load, both the Berserker and the target are **+1 Vulnerable**
-**Success:** Deal **Fatigue**  
-**Critical:** Deal 2 Fatigue instead  
+**Success:** Deal **2 Fatigue**  
+**Critical:** Deal **4 Fatigue** instead  
 **Effect:** The target is **+1 Dazed**  
 
 ### Stances
@@ -155,23 +156,22 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Evasion:** +2  
 **Resolve:** +0  
 **Fatigue Tolerance:** 2  
-**Stress Tolerance:** 2  
+**Stress Tolerance:** 3  
 
 ### Actions
 
 #### _Haunt (Mental Attack, Range 1, One Enemy)_
 
 **Effect:** If the target has no allies within range 2, it is **Disoriented** until the end of its next turn.  
-**Success:** Deal **Stress**   
-**Critical:** Deal 2 **Stress** instead
+**Success:** Deal **2 Stress**   
+**Critical:** The target is **+1 Shocked**
 **Effect:** The Haunter moves up to half its speed and is **Hidden**
 
 #### _Scurrying Claw (Physical Attack, Range 1, One Enemy)_
 
 **Special:** May be taken before the Haunter's Move  
 **Effect:** Target is **+1 Blinded**  
-**Success:** Deal **Fatigue**  
-**Critical:** Deal 2 **Fatigue** instead  
+**Success:** Deal **2 Fatigue**  
 
 ### Stances
 
@@ -194,8 +194,8 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Resilience:** +0  
 **Evasion:** +1  
 **Resolve:** +2  
-**Fatigue Tolerance:** 2  
-**Stress Tolerance:** 3  
+**Fatigue Tolerance:** 3  
+**Stress Tolerance:** 4  
 
 ### Actions
 
@@ -206,6 +206,7 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 #### _Bagpipes (Mental Attack, Range 4, Area 2+[Tier])_
 
 **Success:** Deal **Stress**  
+**Critical:** Deal **2 Stress** instead  
 
 ### Passives
 
@@ -226,15 +227,15 @@ The stat blocks in this section represent combat archetypes -- collections of ab
 **Resilience:** +0  
 **Evasion:** +1  
 **Resolve:** +1  
-**Fatigue Tolerance:** 2  
+**Fatigue Tolerance:** 3  
 **Stress Tolerance:** 3  
 
 ### Actions
 
 #### _Grenadi (Physical Attack, Range 3, One Enemy)_
 
-**Effect:** Inflict **+(1+X) Burning** where X is the Bandolier count (see **Bandoli**) and reset the Bandolier count to 0  
-**Success:** Deal **Fatigue**  
+**Effect:** Inflict **+(1+X) Burning** where X is the Bandolier count (see **Bandoli**). Reset the Bandolier count to 0.  
+**Success:** Deal **2 Fatigue**  
 
 #### _Smokebomb (Terrain Effect, Range 0, Area 3)_
 
@@ -256,7 +257,7 @@ When the area appears and when the Grenadier moves into it on its turn it is **H
 **Resilience:** +0  
 **Evasion:** +2  
 **Resolve:** +0  
-**Fatigue Tolerance:** 2  
+**Fatigue Tolerance:** 3  
 **Stress Tolerance:** 2  
 
 ### Actions
@@ -265,7 +266,7 @@ When the area appears and when the Grenadier moves into it on its turn it is **H
 
 **Special:** The Trapper can have up to three instances of this Terrain Effect in play at once  
 **Trigger:** An enemy moves into the area  
-**Effect:** The enemy takes **Fatigue** and **+1 Bleed**. They are **Immobilized** until the end of their next turn or until they forego an Action or a Stance to free themselves. This terrain effect ends once it is triggered.
+**Effect:** The enemy takes **2 Fatigue** and **+1 Bleed**. They are **Immobilized** until the end of their next turn or until they forego an Action or a Stance to free themselves. This terrain effect ends once it is triggered.
 
 #### _Grappling Hook (Physical Attack, Range 4+X, One Character)_
 
@@ -294,7 +295,7 @@ When the area appears and when the Grenadier moves into it on its turn it is **H
 **Resilience:** +0  
 **Evasion:** +0  
 **Resolve:** +1  
-**Fatigue Tolerance:** 2  
+**Fatigue Tolerance:** 3  
 **Stress Tolerance:** 3  
 
 ### Actions
@@ -306,13 +307,13 @@ When the area appears and when the Grenadier moves into it on its turn it is **H
 
 #### _Hurl Shrapnel (Physical Attack, Range 3, One Enemy)_
 
-**Success:** Deal **Fatigue**  
+**Success:** Deal **2 Fatigue**  
 
 #### _Overload (Mental Attack, Aura X)_
 
 **Special:** The parameter X is equal to the Charge Level  
 **Effect:** Take **Stress** and become **+1 Vulnerable**. Reset the Charge Level to 0  
-**Success:** Deal **Stress** and **+1 Vulnerable**.   
+**Success:** Deal **2 Stress** and **+1 Vulnerable**.   
 **Critical:** Deal an additional **Stress**  
 
 ### Stances
