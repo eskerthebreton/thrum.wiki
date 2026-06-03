@@ -9,7 +9,7 @@
 
 A dynamic character sheet is available here for
 * [Libre Office Calc](https://github.com/eskerthebreton/thrum/raw/refs/heads/main/resources/character-sheet.ods)
-* [Google Sheets](https://docs.google.com/spreadsheets/d/1KlwDzXosNBAaMIQ05s5Y1bYYJMslLys7aHclYAKE8xc)
+* [Google Sheets](https://docs.google.com/spreadsheets/d/1NeoNFo8I03WEFA9QepamH0A6GzV5p6lDqUFAKGHy0ao)
 * Excel (at least on Windows) messes up some formatting (Windows uses a different line break convention, so ability descriptions don't display properly), but with some judicious Find and Replace it can probably be addressed.
 
 ## Steps to Create a Character
